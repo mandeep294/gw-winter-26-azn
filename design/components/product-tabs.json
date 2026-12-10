@@ -1,0 +1,31 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-tabs",
+  "title": "Product tabs",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".product-tabs-bar",
+      "description": "full-width tab bar, sticky once scrolled past"
+    },
+    {
+      "part": "tab",
+      "selector": ".product-tabs-tab",
+      "description": "one therapy-area tab (row); panels are the following `tab-panel` sections"
+    }
+  ],
+  "properties": [
+    {
+      "name": "label",
+      "type": "text",
+      "required": true,
+      "description": "one row per tab",
+      "part": "tab"
+    }
+  ]
+}

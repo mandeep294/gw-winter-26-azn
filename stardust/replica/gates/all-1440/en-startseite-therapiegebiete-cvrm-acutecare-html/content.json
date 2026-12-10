@@ -1,0 +1,5832 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T11:14:42.925Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/acutecare.html",
+  "at": "2026-12-10T11:14:42.855Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6761,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1283,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite/therapiegebiete/cvrm/acutecare.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-05c981a58a > a.cmp-image__link",
+    "x": 130,
+    "y": 59,
+    "w": 120,
+    "h": 17,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-05c981a58a > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.cmp-megamenu__item.cmp-megamenu__item--level-0 > div.cmp-megamenu__content > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 130,
+    "y": 91,
+    "w": 41,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 201,
+    "y": 91,
+    "w": 94,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 325,
+    "y": 91,
+    "w": 46,
+    "h": 17,
+    "text": "cvrm",
+    "href": "/en/startseite/therapiegebiete/cvrm.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item.cmp-breadcrumb__item--active > span.cmp-breadcrumb--current-pagelink",
+    "x": 401,
+    "y": 91,
+    "w": 69,
+    "h": 17,
+    "text": "Acute Care"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-e4247ca5e2 > img.cmp-image__image.cmp-image--desktop",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 250,
+    "text": "",
+    "file": "acutecare-teaser"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-e4247ca5e2 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "acute care"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "text": "Acute Care"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-2f9b60a881 > h2.cmp-title__text.cmp-title__text--h2",
+    "x": 130,
+    "y": 404,
+    "w": 1180,
+    "h": 50,
+    "level": 2,
+    "text": "life-threatening, uncontrolled bleeding"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-2f9b60a881 > h2.cmp-title__text.cmp-title__text--h2 > span",
+    "x": 130,
+    "y": 401,
+    "w": 806,
+    "h": 56,
+    "text": "Life-threatening, uncontrolled bleeding"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-f82185a83d > p",
+    "x": 130,
+    "y": 506,
+    "w": 1180,
+    "h": 72,
+    "text": "Around take anticoagulants every day. The main reasons for this treatment are an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-f82185a83d > p",
+    "x": 130,
+    "y": 578,
+    "w": 1180,
+    "h": 72,
+    "text": "Various classes of active substances are available for anticoagulation: (DOACs) "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-f82185a83d > p",
+    "x": 130,
+    "y": 650,
+    "w": 1180,
+    "h": 48,
+    "text": "Despite the positive benefit/risk ratio for DOACs, major bleeds occur and withou"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-af514002db > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 738,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "schewiz"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-af514002db > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 154,
+    "y": 918,
+    "w": 339,
+    "h": 34,
+    "level": 4,
+    "text": "switzerland"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 154,
+    "y": 918,
+    "w": 339,
+    "h": 34,
+    "text": "Switzerland"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 154,
+    "y": 968,
+    "w": 339,
+    "h": 48,
+    "text": "Around 1% of Swiss people take anticoagulants every day"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-7b92215183 > img.cmp-image__image.cmp-image--desktop",
+    "x": 527,
+    "y": 738,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "mortalit"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-7b92215183 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 551,
+    "y": 918,
+    "w": 339,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 551,
+    "y": 918,
+    "w": 339,
+    "h": 34,
+    "text": "Mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 551,
+    "y": 968,
+    "w": 339,
+    "h": 48,
+    "text": "The mortality rate after major bleeds is 17.7%"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-9186323f89 > img.cmp-image__image.cmp-image--desktop",
+    "x": 923,
+    "y": 738,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "hemostate"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-9186323f89 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 947,
+    "y": 918,
+    "w": 339,
+    "h": 34,
+    "level": 4,
+    "text": "haemostasis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 947,
+    "y": 918,
+    "w": 339,
+    "h": 34,
+    "text": "Haemostasis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 947,
+    "y": 968,
+    "w": 339,
+    "h": 48,
+    "text": "Without effective haemostasis, mortality increases by a factor of 3.6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-e0fee97653 > p",
+    "x": 130,
+    "y": 1080,
+    "w": 1180,
+    "h": 48,
+    "text": "The bleeding site of patients with atrial fibrillation who were hospitalized due"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.image > div#image-1df4955db2 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 1168,
+    "w": 1180,
+    "h": 567,
+    "text": "patient-image",
+    "file": "graph1"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-7b99237245 > p",
+    "x": 130,
+    "y": 1775,
+    "w": 1180,
+    "h": 49,
+    "text": "include age (over 65 years), untreated high blood pressure, severe liver or kidn"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.image > div#image-60f4b7b1bc > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 1864,
+    "w": 1180,
+    "h": 570,
+    "text": "anzahal-graph",
+    "file": "graph2"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-61c2a0b5aa > p",
+    "x": 130,
+    "y": 2454,
+    "w": 1180,
+    "h": 20,
+    "text": "Adapted from Held C et al. Eur Heart J. 2015;36(20):1264-1272; Hankey GJ et al. "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-ba4b6765f9 > p",
+    "x": 130,
+    "y": 2514,
+    "w": 1180,
+    "h": 24,
+    "text": "DOAC-related major gastrointestinal bleeding is associated with a significant ri"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.image > div#image-6544d14f85 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 2578,
+    "w": 1180,
+    "h": 567,
+    "text": "anzahal-graph",
+    "file": "graph3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-63db8c0202 > p",
+    "x": 130,
+    "y": 3165,
+    "w": 1180,
+    "h": 40,
+    "text": "Adapted from Milling TJ Jr, et al. Am Emerg Med 2018;36:396-402; 2. Coleman CI, "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-db502919b9 > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 3285,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "symptome-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-db502919b9 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 3285,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 3285,
+    "w": 126,
+    "h": 34,
+    "text": "Symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 3335,
+    "w": 575,
+    "h": 24,
+    "text": "Symptoms of a may include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3363,
+    "w": 555,
+    "h": 24,
+    "text": "black or tarry stools"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3387,
+    "w": 555,
+    "h": 24,
+    "text": "bright red blood in vomit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3411,
+    "w": 555,
+    "h": 24,
+    "text": "lower abdominal cramps"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3435,
+    "w": 555,
+    "h": 24,
+    "text": "blood in the stool"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3459,
+    "w": 555,
+    "h": 24,
+    "text": "dizziness or fainting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3483,
+    "w": 555,
+    "h": 24,
+    "text": "fatigue"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3507,
+    "w": 555,
+    "h": 24,
+    "text": "pallor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3531,
+    "w": 555,
+    "h": 24,
+    "text": "shortness of breath"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3555,
+    "w": 555,
+    "h": 24,
+    "text": "weakness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 3591,
+    "w": 575,
+    "h": 24,
+    "text": "Possible signs of an include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3619,
+    "w": 555,
+    "h": 24,
+    "text": "headache"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3643,
+    "w": 555,
+    "h": 24,
+    "text": "nausea, vomiting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3667,
+    "w": 555,
+    "h": 24,
+    "text": "impairment of consciousness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3691,
+    "w": 555,
+    "h": 24,
+    "text": "lethargy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3715,
+    "w": 555,
+    "h": 24,
+    "text": "motor deficits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3739,
+    "w": 555,
+    "h": 24,
+    "text": "speech disorders"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 3763,
+    "w": 555,
+    "h": 24,
+    "text": "seizures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 3799,
+    "w": 575,
+    "h": 48,
+    "text": "In the event of an acute bleed, patients may go into shock, which can lead to a "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-9a2d46df5f > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 3907,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "diagnose-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-9a2d46df5f > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 735,
+    "y": 3907,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 735,
+    "y": 3907,
+    "w": 119,
+    "h": 34,
+    "text": "Diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 3957,
+    "w": 575,
+    "h": 96,
+    "text": "A structured assessment based on a risk score (e.g. the HAS-BLED score) is recom"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 4053,
+    "w": 575,
+    "h": 96,
+    "text": "There is no characteristic clinical sign of internal bleeding, so the patient's "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 4149,
+    "w": 575,
+    "h": 24,
+    "text": "Imaging procedures are crucial in the diagnosis of bleeds. An intracranial"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--left > div#text-6488f5e719 > p",
+    "x": 130,
+    "y": 4188,
+    "w": 1180,
+    "h": 24,
+    "text": "bleed can be confirmed by either a non-contrast CT or an MRI. Gastrointestinal e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-0392ba80fc > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 4272,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "behandlung-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-0392ba80fc > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 4272,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 4272,
+    "w": 121,
+    "h": 34,
+    "text": "Treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 4322,
+    "w": 575,
+    "h": 72,
+    "text": "Thanks to the short half-life of DOACs, the anticoagulant effect decreases rapid"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 4394,
+    "w": 575,
+    "h": 72,
+    "text": "However, it should be noted that in emergency patients treated with a DOAC, the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 4466,
+    "w": 575,
+    "h": 72,
+    "text": "In the event of minor bleeds during treatment with DOACs, delayed administration"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--left > div#text-930ceae3b9 > p",
+    "x": 130,
+    "y": 4553,
+    "w": 1180,
+    "h": 48,
+    "text": "The management of moderate to severe bleeding includes both basic measures and s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-efe5205dcb > ul > li",
+    "x": 150,
+    "y": 4621,
+    "w": 1160,
+    "h": 24,
+    "text": "Mechanical compression, surgical/interventional procedure"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-efe5205dcb > ul > li",
+    "x": 150,
+    "y": 4645,
+    "w": 1160,
+    "h": 24,
+    "text": "Fluid replacement and haemodynamic support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-efe5205dcb > ul > li",
+    "x": 150,
+    "y": 4669,
+    "w": 1160,
+    "h": 24,
+    "text": "Blood products or transfusion of blood components"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-efe5205dcb > p",
+    "x": 130,
+    "y": 4705,
+    "w": 1180,
+    "h": 24,
+    "text": "Other measures include giving specific antidotes or procoagulants for life-threa"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.image > div#image-a4360e6ea3 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 4785,
+    "w": 1180,
+    "h": 567,
+    "text": "ttr",
+    "file": "img-acutecare"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-faeebb3405 > p",
+    "x": 130,
+    "y": 5392,
+    "w": 1180,
+    "h": 40,
+    "text": "computed tomography; direct oral anticoagulant; scoring system for estimating th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-71056b867d > p > b",
+    "x": 130,
+    "y": 5450,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5488,
+    "w": 1160,
+    "h": 20,
+    "text": "Coagulation care, Swiss foundation for patients receiving anticoagulants. Availa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 682,
+    "y": 5490,
+    "w": 315,
+    "h": 15,
+    "text": "https://www.coagulationcare.ch/blutverduennung.html",
+    "href": "/blutverduennung.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5508,
+    "w": 1160,
+    "h": 40,
+    "text": "Jürgen Bauer, Cornel C. Sieber. Antikoagulation bei älteren Menschen. Schweiz Me"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 5530,
+    "w": 566,
+    "h": 15,
+    "text": "https://smf.swisshealthweb.ch/fiieadmin/assets/smf/2004/fms.2004.05279/fms-2004-",
+    "href": "/fileadmin/assets/SMF/2004/fms.2004.05279/fms-2004-05279.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5548,
+    "w": 1160,
+    "h": 40,
+    "text": "Roland Fath, Notfallmanagement: Direkte Antikoagulation aufheben. Dtsch Arztebl "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 5550,
+    "w": 1113,
+    "h": 35,
+    "text": "https://www.aerzteblatt.de/archiv/212290/notfallmanagement-direkte-antikoagulati",
+    "href": "/archiv/212290/Notfallmanagement-Direkte-Antikoagulation-aufheben"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5588,
+    "w": 1160,
+    "h": 20,
+    "text": "Chen A, et al. Direct Oral Anticoagulant Use: A Practical Guide to Common Clinic"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5608,
+    "w": 1160,
+    "h": 40,
+    "text": "Heidbuchel H, et al. Updated European Heart Rhythm Association Practical Guide o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5648,
+    "w": 1160,
+    "h": 20,
+    "text": "Deitelzweig S, et al. Incremental economic burden associated with major bleeding"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5668,
+    "w": 1160,
+    "h": 20,
+    "text": "Gómez-Outes A, et al. Meta-Analysis of Reversal Agents for Severe Bleeding Assoc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5688,
+    "w": 1160,
+    "h": 20,
+    "text": "Habert JS. Minimizing bleeding risk in patients receiving direct oral anticoagul"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5708,
+    "w": 1160,
+    "h": 40,
+    "text": "Nicholas L.J. Chornenki, Roupen Odabashiain, Jenneke Lenteejens, Fabian Stucki, "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5748,
+    "w": 1160,
+    "h": 40,
+    "text": "NIH, National Institute of Diabetes and Digestive and Kidney Diseases. Symptoms "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 5750,
+    "w": 1059,
+    "h": 35,
+    "text": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal",
+    "href": "/health-information/digestive-diseases/gastrointestinal-bleeding/symptoms-causes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5788,
+    "w": 1160,
+    "h": 20,
+    "text": "Tenny S, Thorell W. Intracranial Hemorrhage. Stand: 17.02.2024. Available online"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 627,
+    "y": 5790,
+    "w": 285,
+    "h": 15,
+    "text": "https://www.ncbi.nlm.nih.gov/books/nbk470242/",
+    "href": "/books/NBK470242/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5808,
+    "w": 1160,
+    "h": 40,
+    "text": "Rosemann A, et al. Neue/Direkte orale Antikoagulantien (DOAK). IHAMZ-Guideline, "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 5830,
+    "w": 375,
+    "h": 15,
+    "text": "https://guidelines.fmh.ch/downloads/19190258/download-de.pdf",
+    "href": "/downloads/19190258/download-de.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5848,
+    "w": 1160,
+    "h": 20,
+    "text": "Gunasekaran K, et al. A Review of the Incidence Diagnosis and Treatment of Spont"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-676296d35d > ol > li",
+    "x": 150,
+    "y": 5868,
+    "w": 1160,
+    "h": 60,
+    "text": "Lindhoff-Last E, Birschmann I, Kuhn J, Lindau S, Konstantinides S, Grottke O, No"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--mobile-center > div#title-c242a8eab4 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 5996,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-c242a8eab4 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 5994,
+    "w": 439,
+    "h": 43,
+    "text": "Useful product information"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-c64d33d69c > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 6076,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "useful-product-info"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 6076,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 130,
+    "y": 6315,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#vivo-id-wrap > p",
+    "x": 1064,
+    "y": 6697,
+    "w": 246,
+    "h": 24,
+    "text": "CH-9812-Revision date 05/2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-af2899e61c > a.cmp-image__link",
+    "x": 130,
+    "y": 6462,
+    "w": 165,
+    "h": 20,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-af2899e61c > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 6438,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-64c18f9b11 > p",
+    "x": 130,
+    "y": 6494,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a.CookieReportsLink",
+    "x": 571,
+    "y": 6440,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 6488,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 6536,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 6584,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 6440,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 6488,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 6536,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 164,
+    "controls": 25,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/acutecare",
+  "at": "2026-12-10T11:14:40.298Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6800,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "text": "our medicines"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "label": "trigger",
+    "value": "our medicines",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "text": "therapeutic areas"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "label": "trigger",
+    "value": "therapeutic areas",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "enter search term"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "enter search term",
+    "value": "enter search term",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 315,
+    "y": 91,
+    "w": 43,
+    "h": 17,
+    "text": "cvrm",
+    "href": "/en/startseite/therapiegebiete/cvrm.html"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 387,
+    "y": 86,
+    "w": 69,
+    "h": 28,
+    "label": "current",
+    "value": "acute care",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 387,
+    "y": 86,
+    "w": 69,
+    "h": 28,
+    "text": "Acute Care"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 250,
+    "text": "",
+    "file": "media_15926d8d008581d49d5ec300a424679ba2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#acute-care",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "acute care"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.tb-space-md > div.default-content-wrapper > h2#life-threatening-uncontrolled-bleeding",
+    "x": 130,
+    "y": 404,
+    "w": 1180,
+    "h": 70,
+    "level": 2,
+    "text": "life-threatening, uncontrolled bleeding"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-like > div.social-actions-button",
+    "x": 1182,
+    "y": 474,
+    "w": 36,
+    "h": 32,
+    "text": "like"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-share > div.social-actions-button",
+    "x": 1274,
+    "y": 474,
+    "w": 36,
+    "h": 32,
+    "text": "share"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-save > div.social-actions-button",
+    "x": 1228,
+    "y": 474,
+    "w": 36,
+    "h": 32,
+    "text": "save"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.tb-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 506,
+    "w": 1180,
+    "h": 72,
+    "text": "Around take anticoagulants every day. The main reasons for this treatment are an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.tb-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 578,
+    "w": 1180,
+    "h": 72,
+    "text": "Various classes of active substances are available for anticoagulation: (DOACs) "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.tb-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 650,
+    "w": 1180,
+    "h": 48,
+    "text": "Despite the positive benefit/risk ratio for DOACs, major bleeds occur and withou"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 738,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_1c7aee886d037ecc389e4d983e6ad11b75"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#switzerland",
+    "x": 154,
+    "y": 918,
+    "w": 339,
+    "h": 34,
+    "level": 4,
+    "text": "switzerland"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 154,
+    "y": 968,
+    "w": 339,
+    "h": 48,
+    "text": "Around 1% of Swiss people take anticoagulants every day"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 527,
+    "y": 738,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_1ddfe623d795d66cf2e44617ef88209c05"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#mortality",
+    "x": 551,
+    "y": 918,
+    "w": 339,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 551,
+    "y": 968,
+    "w": 339,
+    "h": 48,
+    "text": "The mortality rate after major bleeds is 17.7%"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 923,
+    "y": 738,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_157625a1463918a777a60a0e6463945539"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#haemostasis",
+    "x": 947,
+    "y": 918,
+    "w": 339,
+    "h": 34,
+    "level": 4,
+    "text": "haemostasis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 947,
+    "y": 968,
+    "w": 339,
+    "h": 48,
+    "text": "Without effective haemostasis, mortality increases by a factor of 3.6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.tb-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 1080,
+    "w": 1180,
+    "h": 48,
+    "text": "The bleeding site of patients with atrial fibrillation who were hospitalized due"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 130,
+    "y": 1168,
+    "w": 1180,
+    "h": 567,
+    "text": "patient-image",
+    "file": "media_1dbb4b5cb25d1dc29bf36d53176e5bad4f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.tb-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 1775,
+    "w": 1180,
+    "h": 48,
+    "text": "include age (over 65 years), untreated high blood pressure, severe liver or kidn"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 130,
+    "y": 1863,
+    "w": 1180,
+    "h": 570,
+    "text": "anzahal-graph",
+    "file": "media_1b6974e9d78880e001e56607acaccea051"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item.references-item-first > p",
+    "x": 130,
+    "y": 2453,
+    "w": 1180,
+    "h": 20,
+    "text": "Adapted from Held C et al. Eur Heart J. 2015;36(20):1264-1272; Hankey GJ et al. "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.tb-space > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 2529,
+    "w": 1180,
+    "h": 24,
+    "text": "DOAC-related major gastrointestinal bleeding is associated with a significant ri"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 130,
+    "y": 2593,
+    "w": 1180,
+    "h": 567,
+    "text": "anzahal-graph",
+    "file": "media_109b482ebb0e7be5e073b89b2fc999ab9a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item.references-item-first > p",
+    "x": 130,
+    "y": 3200,
+    "w": 1180,
+    "h": 40,
+    "text": "Adapted from Milling TJ Jr, et al. Am Emerg Med 2018;36:396-402; 2. Coleman CI, "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 3316,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "media_14b1438a12a6227b0d63064006cbe5da27"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#symptoms",
+    "x": 130,
+    "y": 3316,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 3366,
+    "w": 575,
+    "h": 24,
+    "text": "Symptoms of a may include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3394,
+    "w": 555,
+    "h": 24,
+    "text": "black or tarry stools"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3418,
+    "w": 555,
+    "h": 24,
+    "text": "bright red blood in vomit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3442,
+    "w": 555,
+    "h": 24,
+    "text": "lower abdominal cramps"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3466,
+    "w": 555,
+    "h": 24,
+    "text": "blood in the stool"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3490,
+    "w": 555,
+    "h": 24,
+    "text": "dizziness or fainting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3514,
+    "w": 555,
+    "h": 24,
+    "text": "fatigue"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3538,
+    "w": 555,
+    "h": 24,
+    "text": "pallor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3562,
+    "w": 555,
+    "h": 24,
+    "text": "shortness of breath"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3586,
+    "w": 555,
+    "h": 24,
+    "text": "weakness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 3622,
+    "w": 575,
+    "h": 24,
+    "text": "Possible signs of an include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3650,
+    "w": 555,
+    "h": 24,
+    "text": "headache"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3674,
+    "w": 555,
+    "h": 24,
+    "text": "nausea, vomiting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3698,
+    "w": 555,
+    "h": 24,
+    "text": "impairment of consciousness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3722,
+    "w": 555,
+    "h": 24,
+    "text": "lethargy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3746,
+    "w": 555,
+    "h": 24,
+    "text": "motor deficits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3770,
+    "w": 555,
+    "h": 24,
+    "text": "speech disorders"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 3794,
+    "w": 555,
+    "h": 24,
+    "text": "seizures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 3830,
+    "w": 575,
+    "h": 48,
+    "text": "In the event of an acute bleed, patients may go into shock, which can lead to a "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 3938,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "media_15075bbc7725d6ed6ed7de91012515051d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#diagnosis",
+    "x": 735,
+    "y": 3938,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 3988,
+    "w": 575,
+    "h": 96,
+    "text": "A structured assessment based on a risk score (e.g. the HAS-BLED score) is recom"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 4084,
+    "w": 575,
+    "h": 96,
+    "text": "There is no characteristic clinical sign of internal bleeding, so the patient's "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 4180,
+    "w": 575,
+    "h": 24,
+    "text": "Imaging procedures are crucial in the diagnosis of bleeds. An intracranial"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.desktop-space > div.media-text-row-text > p",
+    "x": 130,
+    "y": 4219,
+    "w": 1180,
+    "h": 24,
+    "text": "bleed can be confirmed by either a non-contrast CT or an MRI. Gastrointestinal e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 4303,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "media_19308befb02973386f2f32ad6268963bd8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#treatment",
+    "x": 130,
+    "y": 4303,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 4353,
+    "w": 575,
+    "h": 72,
+    "text": "Thanks to the short half-life of DOACs, the anticoagulant effect decreases rapid"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 4425,
+    "w": 575,
+    "h": 72,
+    "text": "However, it should be noted that in emergency patients treated with a DOAC, the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 4497,
+    "w": 575,
+    "h": 72,
+    "text": "In the event of minor bleeds during treatment with DOACs, delayed administration"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 4584,
+    "w": 1180,
+    "h": 48,
+    "text": "The management of moderate to severe bleeding includes both basic measures and s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 4636,
+    "w": 1160,
+    "h": 24,
+    "text": "Mechanical compression, surgical/interventional procedure"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 4660,
+    "w": 1160,
+    "h": 24,
+    "text": "Fluid replacement and haemodynamic support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 4684,
+    "w": 1160,
+    "h": 24,
+    "text": "Blood products or transfusion of blood components"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 4720,
+    "w": 1180,
+    "h": 24,
+    "text": "Other measures include giving specific antidotes or procoagulants for life-threa"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 130,
+    "y": 4784,
+    "w": 1180,
+    "h": 567,
+    "text": "ttr",
+    "file": "media_1fb09c6a93843182f2e04f811c412a494b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item.references-item-first > p",
+    "x": 130,
+    "y": 5391,
+    "w": 1180,
+    "h": 40,
+    "text": "computed tomography; direct oral anticoagulant; scoring system for estimating th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item > p > strong",
+    "x": 130,
+    "y": 5449,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5487,
+    "w": 1160,
+    "h": 20,
+    "text": "Coagulation care, Swiss foundation for patients receiving anticoagulants. Availa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 682,
+    "y": 5489,
+    "w": 315,
+    "h": 15,
+    "text": "https://www.coagulationcare.ch/blutverduennung.html",
+    "href": "/blutverduennung.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5507,
+    "w": 1160,
+    "h": 40,
+    "text": "Jürgen Bauer, Cornel C. Sieber. Antikoagulation bei älteren Menschen. Schweiz Me"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 5529,
+    "w": 566,
+    "h": 15,
+    "text": "https://smf.swisshealthweb.ch/fiieadmin/assets/smf/2004/fms.2004.05279/fms-2004-",
+    "href": "/fileadmin/assets/SMF/2004/fms.2004.05279/fms-2004-05279.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5547,
+    "w": 1160,
+    "h": 40,
+    "text": "Roland Fath, Notfallmanagement: Direkte Antikoagulation aufheben. Dtsch Arztebl "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 5549,
+    "w": 1113,
+    "h": 35,
+    "text": "https://www.aerzteblatt.de/archiv/212290/notfallmanagement-direkte-antikoagulati",
+    "href": "/archiv/212290/Notfallmanagement-Direkte-Antikoagulation-aufheben"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5587,
+    "w": 1160,
+    "h": 20,
+    "text": "Chen A, et al. Direct Oral Anticoagulant Use: A Practical Guide to Common Clinic"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5607,
+    "w": 1160,
+    "h": 40,
+    "text": "Heidbuchel H, et al. Updated European Heart Rhythm Association Practical Guide o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5647,
+    "w": 1160,
+    "h": 20,
+    "text": "Deitelzweig S, et al. Incremental economic burden associated with major bleeding"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5667,
+    "w": 1160,
+    "h": 20,
+    "text": "Gómez-Outes A, et al. Meta-Analysis of Reversal Agents for Severe Bleeding Assoc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5687,
+    "w": 1160,
+    "h": 20,
+    "text": "Habert JS. Minimizing bleeding risk in patients receiving direct oral anticoagul"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5707,
+    "w": 1160,
+    "h": 40,
+    "text": "Nicholas L.J. Chornenki, Roupen Odabashiain, Jenneke Lenteejens, Fabian Stucki, "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5747,
+    "w": 1160,
+    "h": 40,
+    "text": "NIH, National Institute of Diabetes and Digestive and Kidney Diseases. Symptoms "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 5749,
+    "w": 1059,
+    "h": 35,
+    "text": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal",
+    "href": "/health-information/digestive-diseases/gastrointestinal-bleeding/symptoms-causes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5787,
+    "w": 1160,
+    "h": 20,
+    "text": "Tenny S, Thorell W. Intracranial Hemorrhage. Stand: 17.02.2024. Available online"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 627,
+    "y": 5789,
+    "w": 285,
+    "h": 15,
+    "text": "https://www.ncbi.nlm.nih.gov/books/nbk470242/",
+    "href": "/books/NBK470242/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5807,
+    "w": 1160,
+    "h": 40,
+    "text": "Rosemann A, et al. Neue/Direkte orale Antikoagulantien (DOAK). IHAMZ-Guideline, "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 5829,
+    "w": 375,
+    "h": 15,
+    "text": "https://guidelines.fmh.ch/downloads/19190258/download-de.pdf",
+    "href": "/downloads/19190258/download-de.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5847,
+    "w": 1160,
+    "h": 20,
+    "text": "Gunasekaran K, et al. A Review of the Incidence Diagnosis and Treatment of Spont"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 5867,
+    "w": 1160,
+    "h": 60,
+    "text": "Lindhoff-Last E, Birschmann I, Kuhn J, Lindau S, Konstantinides S, Grottke O, No"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title-center.section > div.default-content-wrapper > h3#useful-product-information",
+    "x": 130,
+    "y": 6035,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 6115,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "media_135fb566cea78ce3ca960249bd79ffcb6d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-content > div.cta-band-description > p",
+    "x": 130,
+    "y": 6115,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-action > p.button-wrapper > a.button.primary",
+    "x": 130,
+    "y": 6354,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.approval-code.block > div.approval-code-text > p",
+    "x": 1064,
+    "y": 6736,
+    "w": 246,
+    "h": 24,
+    "text": "CH-9812-Revision date 05/2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 130,
+    "y": 6477,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 6477,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 130,
+    "y": 6534,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 6479,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 6527,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 6575,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 6623,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 6479,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 6527,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 6575,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 168,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 60,
+    "textHidden": 0,
+    "image": 12,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"acute care\" (y 209) has no origin heading",
+   "text": "acute care"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"life-threatening, uncontrolled bleeding\" (y 404) has no origin heading",
+   "text": "life-threatening, uncontrolled bleeding"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"useful product information\" (y 6035) has no origin heading",
+   "text": "useful product information"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"home\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "home"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"therapy areas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "therapy areas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"cvrm\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "cvrm"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"like\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "like"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"share\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "share"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"save\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "save"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.coagulationcare.ch/blutverduennung.html\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.coagulationcare.ch/blutverduennung.html"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://smf.swisshealthweb.ch/fiieadmin/assets/smf/2004/fms.2004.05279/fms-2004-\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://smf.swisshealthweb.ch/fiieadmin/assets/smf/2004/fms.2004.05279/fms-2004-"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.aerzteblatt.de/archiv/212290/notfallmanagement-direkte-antikoagulati\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.aerzteblatt.de/archiv/212290/notfallmanagement-direkte-antikoagulati"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.ncbi.nlm.nih.gov/books/nbk470242/\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.ncbi.nlm.nih.gov/books/nbk470242/"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://guidelines.fmh.ch/downloads/19190258/download-de.pdf\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://guidelines.fmh.ch/downloads/19190258/download-de.pdf"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"discover now\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "discover now"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 60 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 60,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 12 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 12,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 13,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 18,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1289,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 201,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 325,
+    "y": 91,
+    "w": 43,
+    "h": 17
+   },
+   {
+    "x": 401,
+    "y": 91,
+    "w": 69,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 278,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 401,
+    "w": 806,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 508,
+    "w": 59,
+    "h": 20
+   },
+   {
+    "x": 189,
+    "y": 508,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 398,
+    "y": 508,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 633,
+    "y": 508,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 637,
+    "y": 508,
+    "w": 330,
+    "h": 20
+   },
+   {
+    "x": 968,
+    "y": 508,
+    "w": 332,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 532,
+    "w": 582,
+    "h": 20
+   },
+   {
+    "x": 712,
+    "y": 532,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 716,
+    "y": 532,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 721,
+    "y": 532,
+    "w": 572,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 556,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 435,
+    "y": 556,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 441,
+    "y": 556,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 501,
+    "y": 556,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 697,
+    "y": 556,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 921,
+    "y": 556,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 580,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 661,
+    "y": 580,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 862,
+    "y": 580,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 1122,
+    "y": 580,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 1286,
+    "y": 580,
+    "w": 20,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 604,
+    "w": 497,
+    "h": 20
+   },
+   {
+    "x": 627,
+    "y": 604,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 633,
+    "y": 604,
+    "w": 658,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 628,
+    "w": 1034,
+    "h": 20
+   },
+   {
+    "x": 1164,
+    "y": 628,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 1169,
+    "y": 628,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 652,
+    "w": 521,
+    "h": 20
+   },
+   {
+    "x": 651,
+    "y": 652,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 978,
+    "y": 652,
+    "w": 7,
+    "h": 12
+   },
+   {
+    "x": 985,
+    "y": 652,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 676,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 305,
+    "y": 676,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 554,
+    "y": 676,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 728,
+    "y": 676,
+    "w": 351,
+    "h": 20
+   },
+   {
+    "x": 1079,
+    "y": 676,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 253,
+    "y": 919,
+    "w": 140,
+    "h": 32
+   },
+   {
+    "x": 203,
+    "y": 970,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 226,
+    "y": 994,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 416,
+    "y": 994,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 666,
+    "y": 919,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 573,
+    "y": 970,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 697,
+    "y": 994,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 738,
+    "y": 994,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1041,
+    "y": 919,
+    "w": 152,
+    "h": 32
+   },
+   {
+    "x": 964,
+    "y": 970,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 994,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 1217,
+    "y": 994,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1082,
+    "w": 994,
+    "h": 20
+   },
+   {
+    "x": 1124,
+    "y": 1082,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1106,
+    "w": 549,
+    "h": 20
+   },
+   {
+    "x": 679,
+    "y": 1106,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1780,
+    "w": 145,
+    "h": 16
+   },
+   {
+    "x": 275,
+    "y": 1777,
+    "w": 1031,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1802,
+    "w": 330,
+    "h": 20
+   },
+   {
+    "x": 460,
+    "y": 1802,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2456,
+    "w": 49,
+    "h": 15
+   },
+   {
+    "x": 179,
+    "y": 2456,
+    "w": 642,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2516,
+    "w": 765,
+    "h": 20
+   },
+   {
+    "x": 895,
+    "y": 2515,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 3167,
+    "w": 54,
+    "h": 15
+   },
+   {
+    "x": 184,
+    "y": 3167,
+    "w": 1117,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3187,
+    "w": 761,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3286,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 3337,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 248,
+    "y": 3337,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 419,
+    "y": 3337,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 519,
+    "y": 3337,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 3365,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3389,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3413,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3437,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3461,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3485,
+    "w": 53,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3509,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3533,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3557,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3593,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 285,
+    "y": 3593,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 421,
+    "y": 3593,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 484,
+    "y": 3593,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 3621,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3645,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3669,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3693,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3717,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3741,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3765,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3801,
+    "w": 560,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3825,
+    "w": 517,
+    "h": 20
+   },
+   {
+    "x": 647,
+    "y": 3825,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 3908,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 3959,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 3983,
+    "w": 532,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4007,
+    "w": 565,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4031,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 1268,
+    "y": 4031,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 4055,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4079,
+    "w": 536,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4103,
+    "w": 542,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4127,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 1028,
+    "y": 4127,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 4151,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4190,
+    "w": 1004,
+    "h": 20
+   },
+   {
+    "x": 1134,
+    "y": 4190,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 4273,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 4324,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4348,
+    "w": 575,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4372,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 331,
+    "y": 4372,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 4396,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4420,
+    "w": 546,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4444,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 220,
+    "y": 4444,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 4468,
+    "w": 506,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4492,
+    "w": 575,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4516,
+    "w": 378,
+    "h": 20
+   },
+   {
+    "x": 508,
+    "y": 4516,
+    "w": 18,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 4555,
+    "w": 1117,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4579,
+    "w": 722,
+    "h": 20
+   },
+   {
+    "x": 852,
+    "y": 4579,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 4623,
+    "w": 445,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 4647,
+    "w": 351,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 4671,
+    "w": 389,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4707,
+    "w": 852,
+    "h": 20
+   },
+   {
+    "x": 982,
+    "y": 4707,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 5394,
+    "w": 20,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5394,
+    "w": 141,
+    "h": 15
+   },
+   {
+    "x": 291,
+    "y": 5394,
+    "w": 42,
+    "h": 15
+   },
+   {
+    "x": 332,
+    "y": 5394,
+    "w": 146,
+    "h": 15
+   },
+   {
+    "x": 478,
+    "y": 5394,
+    "w": 66,
+    "h": 15
+   },
+   {
+    "x": 544,
+    "y": 5394,
+    "w": 375,
+    "h": 15
+   },
+   {
+    "x": 919,
+    "y": 5394,
+    "w": 24,
+    "h": 15
+   },
+   {
+    "x": 942,
+    "y": 5394,
+    "w": 178,
+    "h": 15
+   },
+   {
+    "x": 1120,
+    "y": 5394,
+    "w": 29,
+    "h": 15
+   },
+   {
+    "x": 1148,
+    "y": 5394,
+    "w": 117,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 5414,
+    "w": 52,
+    "h": 15
+   },
+   {
+    "x": 182,
+    "y": 5414,
+    "w": 39,
+    "h": 15
+   },
+   {
+    "x": 221,
+    "y": 5414,
+    "w": 168,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 5450,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5490,
+    "w": 532,
+    "h": 15
+   },
+   {
+    "x": 682,
+    "y": 5490,
+    "w": 315,
+    "h": 15
+   },
+   {
+    "x": 996,
+    "y": 5490,
+    "w": 186,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5510,
+    "w": 727,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5530,
+    "w": 566,
+    "h": 15
+   },
+   {
+    "x": 716,
+    "y": 5530,
+    "w": 185,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5550,
+    "w": 703,
+    "h": 15
+   },
+   {
+    "x": 853,
+    "y": 5550,
+    "w": 411,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5570,
+    "w": 150,
+    "h": 15
+   },
+   {
+    "x": 300,
+    "y": 5570,
+    "w": 185,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5590,
+    "w": 801,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5610,
+    "w": 1131,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5630,
+    "w": 120,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5650,
+    "w": 1080,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5670,
+    "w": 980,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5690,
+    "w": 819,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5710,
+    "w": 1143,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5730,
+    "w": 901,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5750,
+    "w": 735,
+    "h": 15
+   },
+   {
+    "x": 885,
+    "y": 5750,
+    "w": 325,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5770,
+    "w": 310,
+    "h": 15
+   },
+   {
+    "x": 460,
+    "y": 5770,
+    "w": 183,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5790,
+    "w": 477,
+    "h": 15
+   },
+   {
+    "x": 627,
+    "y": 5790,
+    "w": 285,
+    "h": 15
+   },
+   {
+    "x": 912,
+    "y": 5790,
+    "w": 183,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5810,
+    "w": 991,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5830,
+    "w": 375,
+    "h": 15
+   },
+   {
+    "x": 525,
+    "y": 5830,
+    "w": 183,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5850,
+    "w": 1090,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5870,
+    "w": 1138,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5890,
+    "w": 1142,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5910,
+    "w": 881,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 5994,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 6078,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 6102,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 6126,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 6326,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1064,
+    "y": 6699,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 6496,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 6520,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 6440,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 6488,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 6536,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 6584,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 6440,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 6488,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 6536,
+    "w": 132,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 1213,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 315,
+    "y": 91,
+    "w": 43,
+    "h": 17
+   },
+   {
+    "x": 387,
+    "y": 91,
+    "w": 69,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 278,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 401,
+    "w": 806,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 508,
+    "w": 59,
+    "h": 20
+   },
+   {
+    "x": 189,
+    "y": 508,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 398,
+    "y": 508,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 633,
+    "y": 508,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 637,
+    "y": 508,
+    "w": 330,
+    "h": 20
+   },
+   {
+    "x": 968,
+    "y": 508,
+    "w": 332,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 532,
+    "w": 582,
+    "h": 20
+   },
+   {
+    "x": 712,
+    "y": 532,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 716,
+    "y": 532,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 721,
+    "y": 532,
+    "w": 572,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 556,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 435,
+    "y": 556,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 441,
+    "y": 556,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 501,
+    "y": 556,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 697,
+    "y": 556,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 921,
+    "y": 556,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 580,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 661,
+    "y": 580,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 862,
+    "y": 580,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 1122,
+    "y": 580,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 1286,
+    "y": 580,
+    "w": 20,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 604,
+    "w": 497,
+    "h": 20
+   },
+   {
+    "x": 627,
+    "y": 604,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 633,
+    "y": 604,
+    "w": 658,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 628,
+    "w": 1034,
+    "h": 20
+   },
+   {
+    "x": 1164,
+    "y": 628,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 1169,
+    "y": 628,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 652,
+    "w": 521,
+    "h": 20
+   },
+   {
+    "x": 651,
+    "y": 652,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 978,
+    "y": 652,
+    "w": 7,
+    "h": 12
+   },
+   {
+    "x": 985,
+    "y": 652,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 676,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 305,
+    "y": 676,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 554,
+    "y": 676,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 728,
+    "y": 676,
+    "w": 351,
+    "h": 20
+   },
+   {
+    "x": 1079,
+    "y": 676,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 253,
+    "y": 919,
+    "w": 140,
+    "h": 32
+   },
+   {
+    "x": 203,
+    "y": 970,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 226,
+    "y": 994,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 416,
+    "y": 994,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 666,
+    "y": 919,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 573,
+    "y": 970,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 697,
+    "y": 994,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 738,
+    "y": 994,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1041,
+    "y": 919,
+    "w": 152,
+    "h": 32
+   },
+   {
+    "x": 964,
+    "y": 970,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 994,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 1217,
+    "y": 994,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1082,
+    "w": 994,
+    "h": 20
+   },
+   {
+    "x": 1124,
+    "y": 1082,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1106,
+    "w": 545,
+    "h": 20
+   },
+   {
+    "x": 675,
+    "y": 1106,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1777,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 305,
+    "y": 1777,
+    "w": 951,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1801,
+    "w": 415,
+    "h": 20
+   },
+   {
+    "x": 545,
+    "y": 1801,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2455,
+    "w": 49,
+    "h": 15
+   },
+   {
+    "x": 179,
+    "y": 2455,
+    "w": 642,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2531,
+    "w": 765,
+    "h": 20
+   },
+   {
+    "x": 895,
+    "y": 2530,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 3202,
+    "w": 51,
+    "h": 15
+   },
+   {
+    "x": 181,
+    "y": 3202,
+    "w": 1120,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3222,
+    "w": 761,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3317,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 3368,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 248,
+    "y": 3368,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 419,
+    "y": 3368,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 519,
+    "y": 3368,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 3396,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3420,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3444,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3468,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3492,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3516,
+    "w": 53,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3540,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3564,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3588,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3624,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 285,
+    "y": 3624,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 421,
+    "y": 3624,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 484,
+    "y": 3624,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 3652,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3676,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3700,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3724,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3748,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3772,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3796,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3832,
+    "w": 560,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3856,
+    "w": 517,
+    "h": 20
+   },
+   {
+    "x": 647,
+    "y": 3856,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 3939,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 3990,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4014,
+    "w": 532,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4038,
+    "w": 565,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4062,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 1268,
+    "y": 4062,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 4086,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4110,
+    "w": 536,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4134,
+    "w": 542,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 4158,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 1028,
+    "y": 4158,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 4182,
+    "w": 549,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4221,
+    "w": 1004,
+    "h": 20
+   },
+   {
+    "x": 1134,
+    "y": 4221,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 4304,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 4355,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4379,
+    "w": 575,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4403,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 331,
+    "y": 4403,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 4427,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4451,
+    "w": 546,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4475,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 220,
+    "y": 4475,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 4499,
+    "w": 506,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4523,
+    "w": 575,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4547,
+    "w": 378,
+    "h": 20
+   },
+   {
+    "x": 508,
+    "y": 4547,
+    "w": 18,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 4586,
+    "w": 1117,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4610,
+    "w": 722,
+    "h": 20
+   },
+   {
+    "x": 852,
+    "y": 4610,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 4638,
+    "w": 445,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 4662,
+    "w": 351,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 4686,
+    "w": 389,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4722,
+    "w": 852,
+    "h": 20
+   },
+   {
+    "x": 982,
+    "y": 4722,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 5393,
+    "w": 20,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5393,
+    "w": 141,
+    "h": 15
+   },
+   {
+    "x": 291,
+    "y": 5393,
+    "w": 39,
+    "h": 15
+   },
+   {
+    "x": 329,
+    "y": 5393,
+    "w": 149,
+    "h": 15
+   },
+   {
+    "x": 479,
+    "y": 5393,
+    "w": 66,
+    "h": 15
+   },
+   {
+    "x": 544,
+    "y": 5393,
+    "w": 375,
+    "h": 15
+   },
+   {
+    "x": 919,
+    "y": 5393,
+    "w": 24,
+    "h": 15
+   },
+   {
+    "x": 943,
+    "y": 5393,
+    "w": 178,
+    "h": 15
+   },
+   {
+    "x": 1120,
+    "y": 5393,
+    "w": 26,
+    "h": 15
+   },
+   {
+    "x": 1146,
+    "y": 5393,
+    "w": 120,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 5413,
+    "w": 52,
+    "h": 15
+   },
+   {
+    "x": 182,
+    "y": 5413,
+    "w": 36,
+    "h": 15
+   },
+   {
+    "x": 218,
+    "y": 5413,
+    "w": 171,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 5449,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5489,
+    "w": 532,
+    "h": 15
+   },
+   {
+    "x": 682,
+    "y": 5489,
+    "w": 315,
+    "h": 15
+   },
+   {
+    "x": 996,
+    "y": 5489,
+    "w": 186,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5509,
+    "w": 727,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5529,
+    "w": 566,
+    "h": 15
+   },
+   {
+    "x": 716,
+    "y": 5529,
+    "w": 185,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5549,
+    "w": 703,
+    "h": 15
+   },
+   {
+    "x": 853,
+    "y": 5549,
+    "w": 411,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5569,
+    "w": 150,
+    "h": 15
+   },
+   {
+    "x": 300,
+    "y": 5569,
+    "w": 185,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5589,
+    "w": 801,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5609,
+    "w": 1131,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5629,
+    "w": 120,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5649,
+    "w": 1080,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5669,
+    "w": 980,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5689,
+    "w": 819,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5709,
+    "w": 1143,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5729,
+    "w": 901,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5749,
+    "w": 735,
+    "h": 15
+   },
+   {
+    "x": 885,
+    "y": 5749,
+    "w": 325,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5769,
+    "w": 310,
+    "h": 15
+   },
+   {
+    "x": 460,
+    "y": 5769,
+    "w": 183,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5789,
+    "w": 477,
+    "h": 15
+   },
+   {
+    "x": 627,
+    "y": 5789,
+    "w": 285,
+    "h": 15
+   },
+   {
+    "x": 912,
+    "y": 5789,
+    "w": 183,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5809,
+    "w": 991,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5829,
+    "w": 375,
+    "h": 15
+   },
+   {
+    "x": 525,
+    "y": 5829,
+    "w": 183,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5849,
+    "w": 1090,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5869,
+    "w": 1138,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5889,
+    "w": 1142,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 5909,
+    "w": 881,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 6033,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 6117,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 6141,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 6165,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 6365,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1064,
+    "y": 6738,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 6536,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 6560,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 6479,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 6527,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 6575,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 6623,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 6479,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 6527,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 6575,
+    "w": 132,
+    "h": 20
+   }
+  ]
+ }
+}

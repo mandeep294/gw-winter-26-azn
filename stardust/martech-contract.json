@@ -1,0 +1,72 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-10T06:37:46.116Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.myastrazeneca.ch"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "CookieReports",
+   "src": "https://policy.cookiereports.com/b50c8635_panel-en-gb.js",
+   "attrs": {},
+   "groups": null,
+   "event": null,
+   "enabled": false,
+   "from": "stardust/current/pages/en-startseite-html.html <script src=\"//policy.cookiereports.com/b50c8635_panel-en-gb.js\"> (rendered DOM, all 15 pages); banner #CookieReportsBannerAZ"
+  },
+  "model": "owner-decision",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": null
+ },
+ "routes": [
+  {
+   "id": "tealium",
+   "vendor": "Tealium",
+   "src": "https://tags.tiqcdn.com/utag/astrazeneca/ch-weseportal/prod/utag.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [],
+ "tagManagers": [
+  "Tealium"
+ ],
+ "dataLayers": [
+  "utag_data"
+ ],
+ "tagNotes": {
+  "Tealium": {
+   "rules": [],
+   "dataElements": [
+    {
+     "name": "utag_data",
+     "selectors": [],
+     "source": "window.utag_data (page settings object, 6/6 archetypes)",
+     "from": "stardust/current/_dynamics.json finding a-cms-app-settings-object-utag-data"
+    }
+   ],
+   "notes": [
+    {
+     "text": "utag.js (tags.tiqcdn.com/utag/astrazeneca/ch-weseportal/prod) is injected by page script, not in server HTML; library not saved by spec-martech, its rules are not read. The owner rewrites any path- or selector-based rule in Tealium iQ for the new pages.",
+     "from": "stardust/current/pages/en-startseite-html.html <script src=\"//tags.tiqcdn.com/utag/astrazeneca/ch-weseportal/prod/utag.js\">"
+    }
+   ]
+  }
+ },
+ "rewrite": {
+  "library": null,
+  "rules": [],
+  "dataElements": [],
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": null
+}

@@ -1,0 +1,59 @@
+{
+  "org": "aemcoder",
+  "site": "63d55235",
+  "blocks": [
+    "accordion",
+    "approval-code",
+    "back-to-top",
+    "breadcrumb",
+    "contact-form",
+    "data-table",
+    "feature-card-trio",
+    "in-page-nav",
+    "media-text-row",
+    "page-hero",
+    "product-cards",
+    "product-info-cta-band",
+    "product-tabs",
+    "references",
+    "resource-cards",
+    "social-actions"
+  ],
+  "variants": 27,
+  "templates": [
+    "Article",
+    "En startseite contact us",
+    "En startseite",
+    "En startseite produkte",
+    "En startseite therapiegebiete cvrm diabetes",
+    "En startseite therapiegebiete onkologie haematologie"
+  ],
+  "pages": [
+    "/en/startseite/therapiegebiete/cvrm/acutecare",
+    "/en/startseite/contact-us",
+    "/en/startseite",
+    "/en/startseite/produkte",
+    "/en/startseite/therapiegebiete/cvrm/diabetes",
+    "/en/startseite/therapiegebiete/onkologie/haematologie",
+    "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+    "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+    "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+    "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+    "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+    "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+    "/en/startseite/therapiegebiete/ri/asthma",
+    "/en/startseite/therapiegebiete/ri/copd",
+    "/en/startseite/therapiegebiete/ri/lupus"
+  ],
+  "rows": [
+    {
+      "title": "Blocks",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks.json"
+    },
+    {
+      "title": "Templates",
+      "path": "https://content.da.live/aemcoder/63d55235/library/templates.json"
+    }
+  ],
+  "at": "2026-12-10T12:13:38.201Z"
+}

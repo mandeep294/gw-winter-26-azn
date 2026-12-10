@@ -1,0 +1,29 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-92890fd",
+  "title": "media-text-row",
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "body",
+      "type": "richtext",
+      "required": true
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "required": true
+    },
+    {
+      "name": "image-side",
+      "type": "select",
+      "options": [
+        "default"
+      ]
+    }
+  ]
+}

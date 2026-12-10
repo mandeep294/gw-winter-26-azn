@@ -1,0 +1,108 @@
+/* social-actions — article layer .social-actions (cmp-socialFeatures: like / save / share) */
+.social-actions {
+  display: grid;
+  padding: 0 16px;
+}
+
+.social-actions .social-actions-list {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-actions .social-actions-item {
+  margin: 0;
+  padding: 0;
+}
+
+.social-actions .social-actions-item-share {
+  order: 3;
+}
+
+.social-actions .social-actions-button {
+  display: block;
+  margin: 0;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+.social-actions .social-actions-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.social-actions .social-actions-icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  color: var(--text-color-interaction);
+  font-family: var(--font-icon);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+  vertical-align: baseline;
+  -webkit-font-smoothing: antialiased;
+}
+
+.social-actions .social-actions-item-like .social-actions-icon::before {
+  content: "\e91d";
+}
+
+.social-actions .social-actions-item-save .social-actions-icon::before {
+  content: "\e91b";
+}
+
+.social-actions .social-actions-item-share .social-actions-icon {
+  font-size: 18px;
+}
+
+.social-actions .social-actions-item-share .social-actions-icon::before {
+  content: "\e915";
+}
+
+/* the article intro this block sits in (title, actions, lead text): the source's
+   .title--t-space-md / .social-actions + .text spacing and sup size (styles/ has no rule; see
+   stardust/rollout/foundation-requests.md) */
+main .section.social-actions-container .default-content-wrapper:has(+ .social-actions-wrapper) {
+  padding-top: var(--space-md);
+}
+
+main .section.social-actions-container .social-actions-wrapper + .default-content-wrapper {
+  margin-top: var(--text-gap);
+}
+
+main .section.social-actions-container :is(sup, sub) {
+  font-size: 10px;
+  line-height: 0;
+}
+
+@media (width >= 768px) {
+  .social-actions {
+    padding: 0;
+  }
+
+  .social-actions .social-actions-list {
+    justify-content: flex-end;
+    justify-self: end;
+  }
+
+  .social-actions .social-actions-item-share .social-actions-icon {
+    font-size: 20px;
+  }
+}

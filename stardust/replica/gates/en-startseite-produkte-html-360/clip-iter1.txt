@@ -1,0 +1,5 @@
+clip-probe http://localhost:8791/en-startseite-produkte-html-proposed.html @ 360px — docH 2231, 40 text nodes, 30 controls (HTTP 200, chrome)
+  🔴 CONTROL CLIPPED        ×1     in section.teaser.teaser--home-hero  div.cmp-teaser > div.cmp-teaser__content > h2.cmp-teaser__title > a  "want to know more about our products?"  cut 30px
+  🔴 CONTROL CLIPPED        ×1     in section.teaser.teaser--home-hero  div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__action-container > a.button-primary.cmp-teaser__action-link  "contact us"  cut 29px
+Clipped: 2 (text clipped 0, text hidden 0, controls hidden 0, controls clipped 2; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 2)
+json → stardust/replica/gates/en-startseite-produkte-html-360/clip-iter1.json

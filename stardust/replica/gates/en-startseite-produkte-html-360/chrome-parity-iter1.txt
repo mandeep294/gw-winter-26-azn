@@ -1,0 +1,17 @@
+chrome-parity: --live-cache stardust/replica/gates/en-startseite-produkte-html-360/chrome-live.json was probed for a different url/width/regions/overlay state — re-probing live
+[live-session] waiting to pace live navigations to www.myastrazeneca.ch (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.myastrazeneca.ch/en/startseite/produkte.html
+  build: http://localhost:8791/en-startseite-produkte-html-proposed.html
+
+■ header: 1 delta(s) — 1 paired of 1/1 texts, 1/1 icons
+  region live:  .cmp-experiencefragment--customMenu — given by --region, box 0,29 360×57
+  region build: .cmp-experiencefragment--customMenu — given by --region, box 0,29 360×57
+  ICON         icon #0: signature "astrazeneca-logo.svg" → "az-logo.svg"
+
+■ footer: 1 delta(s) — 8 paired of 8/8 texts, 1/1 icons
+  region live:  div.experiencefragment.cmp-experiencefragment--footerSocial — auto-detected (no usable <footer> landmark), box 0,1770 360×461; selector #container-dbd2d303b2 > div:nth-of-type(5)
+  region build: footer.experiencefragment.cmp-experiencefragment--footerSocial — outermost <footer>, box 0,1770 360×461; selector body > div > div > footer
+  ICON         icon #0: signature "astrazeneca-logo.svg" → "az-logo.svg"
+
+✗ 2 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

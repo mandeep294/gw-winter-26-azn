@@ -1,0 +1,54 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "contact-form",
+  "title": "Contact form",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "form",
+      "selector": ".contact-form-form",
+      "description": "static form (no backend connected)"
+    },
+    {
+      "part": "field",
+      "selector": ".contact-form-group",
+      "description": "label, control, validation message"
+    },
+    {
+      "part": "buttons",
+      "selector": ".contact-form-buttons",
+      "description": "Send (Clear Form hidden as on the source)"
+    },
+    {
+      "part": "notice",
+      "selector": ".contact-form-notice",
+      "description": "no-backend notice shown after a submit"
+    }
+  ],
+  "properties": [
+    {
+      "name": "label",
+      "type": "richtext",
+      "required": true,
+      "part": "field"
+    },
+    {
+      "name": "config",
+      "type": "text",
+      "required": true,
+      "description": "type (text|textarea|select|checkbox|submit|reset|error|notice), name, required",
+      "part": "field"
+    },
+    {
+      "name": "placeholder",
+      "type": "text",
+      "required": false,
+      "description": "placeholder, options list (select) or checkbox value",
+      "part": "field"
+    }
+  ]
+}

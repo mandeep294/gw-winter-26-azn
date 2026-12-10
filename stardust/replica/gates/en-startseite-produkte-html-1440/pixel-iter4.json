@@ -1,0 +1,98 @@
+{
+  "a": "stardust/replica/gates/en-startseite-produkte-html-1440/live.png",
+  "b": "stardust/replica/gates/en-startseite-produkte-html-1440/build.png",
+  "compared": {
+    "width": 1440,
+    "height": 1794,
+    "mode": "overlap"
+  },
+  "heightDelta": 54,
+  "differingPixels": 270843,
+  "pct": 10.48,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/en-startseite-produkte-html-1440/diff-iter4.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 34.9
+    },
+    {
+      "y0": 1500,
+      "y1": 1794,
+      "pct": 1.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.98,
+    "differingPixels": 79381,
+    "compared": {
+      "width": 1440,
+      "height": 1848,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 894,
+        "shift": -54,
+        "cumulative": -54
+      }
+    ],
+    "maxOffset": 54,
+    "totalShift": 54,
+    "insertedRows": 0,
+    "deletedRows": 54,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10.8,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 34.9
+      },
+      {
+        "y0": 1500,
+        "y1": 1848,
+        "pct": 0.2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/en-startseite-produkte-html-1440/diff-iter4-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 54,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 54px total — −54px at y=894 (bound 8px)"
+}

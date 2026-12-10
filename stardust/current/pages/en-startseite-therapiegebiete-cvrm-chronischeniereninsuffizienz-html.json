@@ -1,0 +1,686 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-10T06:14:42.888Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-10T06:14:42.888Z",
+  "finalUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+  "title": "Chronic Kidney Disease (CKD) - Symptoms, Diagnosis & Treatment",
+  "description": "HCP overview: chronic kidney disease (CKD) stages, kidney disease symptoms, testing, and interventions to reduce kidney failure risk.",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": "https://www.myastrazeneca.ch//content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/cvrm/chronic-kidney-disease/chronischeniereninsuffizienz-thumb.jpg",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Chronic kidney disease"
+    },
+    {
+      "tag": "h2",
+      "text": "The most important information on chronic kidney disease"
+    },
+    {
+      "tag": "h4",
+      "text": "Mortality"
+    },
+    {
+      "tag": "h4",
+      "text": "Secondary disease"
+    },
+    {
+      "tag": "h4",
+      "text": "Importance of early detection"
+    },
+    {
+      "tag": "h4",
+      "text": "Symptoms"
+    },
+    {
+      "tag": "h4",
+      "text": "Diagnosis"
+    },
+    {
+      "tag": "h4",
+      "text": "Treatment"
+    },
+    {
+      "tag": "h3",
+      "text": "Useful product information"
+    }
+  ],
+  "body": [
+    "EN",
+    "FR",
+    "IT",
+    "Our medicines Cardiovascular, Renal & Metabolism Heart Failure Forxiga® (Dapagliflozin) Chronic Kidney Disease (CKD) Forxiga® (Dapagliflozin) Type 2 diabetes Forxiga® (Dapagliflozin) Xigduo® (Dapagliflozin/Metformin HCI) Amyloidosis Wainzua® (Eplontersen) Respiratory & Immunology COPD Trixeo® (Formoterol/Glycopyrronium/Budesonid) Eosinophilic granulomatosis with polyangiitis (EGPA) Fasenra® (Benralizumab) Systemic lupus erythematosus (SLE) Saphnelo® (Anifrolumab) Asthma Fasenra® (Benralizumab) Symbicort® (Budesonid/Formoterol) Tezspire® (Tezepelumab) Oncology & Hematology Breast Cancer Lynparza® (Olaparib) Enhertu® (Trastuzumab Deruxtecan) Truqap® (Capivasertib) Hematology Calquence® (Acalabrutinib) Hepatocellular Carcinoma Imfinzi® (Durvalumab) + Imjudo® (Tremelimumab) Biliary Tract Cancer Imfinzi® (Durvalumab) Lung Cancer Enhertu® (Trastuzumab Deruxtecan) Imfinzi® (Durvalumab) Tagrisso® (Osimertinib) Ovarian Cancer Lynparza® (Olaparib) Endometrial Cancer Imfinzi® (Durvalumab) Prostate Cancer Lynparza® (Olaparib) Muscle Invasive Bladder Cancer Imfinzi® (Durvalumab) Pancreatic Cancer Lynparza® (Olaparib) Gastric Cancer & Gastroesophageal adenocarcinoma (GC/GEJC) Enhertu® (Trastuzumab Deruxtecan) Imfinzi® (Durvalumab) Tumor Agnostic Enhertu® (Trastuzumab Deruxtecan) View all Medicines",
+    "Therapeutic Areas Cardiovascular, Renal & Metabolism Acute care Chronic Kidney Disease (CKD) Diabetes Heart failure Respiratory & Immunology Asthma COPD Systemic lupus erythematosus (SLE) Oncology Breast Cancer Liver and gallbladder cancer Ovarian cancer Haematology Lung cancer",
+    "Contact us",
+    "Home",
+    "Therapy areas",
+    "CVRM",
+    "Chronic kidney disease",
+    "Chronic kidney disease",
+    "Chronic kidney disease (CKD) is a progressive disease, characterised by structural and functional changes in the kidney.1 Worldwide, more than 10% of the population are affected by chronic kidney disease, including Switzerland.2,3 Nine out of ten people with CKD are unaware that they have the disease.3 The mortality rate due to CKD increased by 41.5% between 1990 and 2017 and it is predicted that by 2040, CKD will be the 5th most common cause of death worldwide.2,4",
+    "CKD can be triggered by numerous causes, but is often a consequence of diabetes mellitus and hypertension.1,13 Approximately 1 in 3 adults with diabetes mellitus and 1 in 5 with hypertension develop CKD.6",
+    "CKD is bidirectionally linked to heart failure: A deterioration of one disease appears to accelerate the onset and progression of the other disease.7 Patients with stage 3+ CKD have double the risk of heart failure or cardiovascular-related death.8",
+    "As the disease progresses, chronic kidney disease can lead to end-stage renal failure with uraemia.9 At this stage of the disease, dialysis is unavoidable if renal failure persists for a long time.9",
+    "Mortality",
+    "CKD causes 1.2 million deaths worldwide every year10",
+    "Secondary disease",
+    "Approximately 1 in 3 adults with diabetes and 1 in 5 with hypertension develop CKD6",
+    "Importance of early detection",
+    "Early diagnosis of CKD and adequate management can delay dialysis in patients with chronic kidney disease11",
+    "Symptoms",
+    "Many patients are asymptomatic or have non-specific symptoms.12",
+    "According to KDIGO (international guideline for improving the global CKD situation), the symptoms of chronic kidney disease can be summarised as follows:13",
+    "Fatigue (70% of patients)",
+    "Poor mobility (56%)",
+    "Bone and joint pain (55%)",
+    "Drowsiness (53%)",
+    "Pain (53%)",
+    "Poor sleep (49%)",
+    "Sexual dysfunction (48%)",
+    "Muscle cramps (46%)",
+    "Heartburn (46%)",
+    "Itching (46%)",
+    "Swollen legs (45%)",
+    "Shortness of breath (42%)",
+    "Decreased appetite (42%)",
+    "Diagnosis",
+    "Chronic kidney disease is defined as “abnormalities of renal structure or function that persist for more than 3 months and have an impact on health”.13",
+    "Important laboratory parameters for the diagnosis are:13",
+    "UACR: Urine albumin-creatinine ratio; a measure of albuminuria and renal permeability; given in mg/g ≈ mg albumin in 24h urine",
+    "eGFR: estimated glomerular filtration rate; a measure of the filtration capacity of the kidney; given in ml/min/1.73 m2",
+    "If at least one of the two criteria is present for more than 3 months, the diagnosis of CKD is confirmed:13",
+    "eGFR < 60 ml/min/1.73 m2 or",
+    "ACR ≥ 30 mg/g (3 mg/mmol).",
+    "The diagnosis of CKD is often made too late or only once the symptoms are serious.12 Patients with arterial hypertension, diabetes mellitus and cardiovascular diseases should therefore be tested at least once a year for the presence of CKD.3",
+    "Treatment",
+    "Therapeutic goals in the treatment of chronic kidney disease are, on the one hand, to delay the progression of kidney disease (prevention of terminal renal insufficiency, necessity of dialysis or kidney transplant) and, on the other hand, to avoid secondary diseases.3,13",
+    "Preservation of renal function can be achieved with non-pharmacological strategies (e.g. dietary and lifestyle adjustments, avoidance of nephrotoxic medication) as well as through targeted and pharmacological interventions.1,3,13",
+    "Pharmacological therapies that alter intrarenal haemodynamics (e.g.",
+    "modulators of renin-angiotensin-aldosterone metabolism and SGLT2-inhibitors) can preserve renal function by lowering intraglomerular pressure.1 Other active substances (e.g. non-steroidal mineralocorticoid receptor antagonists) may protect the kidney through anti-inflammatory or anti-fibrotic mechanisms.1",
+    "In the end-stage of kidney failure, renal replacement therapy, either in the form of dialysis or a kidney transplant, is the life-sustaining treatment for people with kidney failure.1,13",
+    "ACR: albumin-creatinine ratio; CKD: chronic kidney disease; eGFR: estimated glomerular filtration rate; KDIGO: Kidney Disease: lmproving Global Outcomes; SGLT2i: sodium-glucose cotransporter-2 inhibitor; UACR: urine albumin-creatinine ratio.",
+    "References:",
+    "Kalantar-Zadeh K, et al. Chronic kidney disease. Lancet. 2021 Aug 28;398(10302):786-802.",
+    "Kovesdy CP. Epidemiology of chronic kidney disease: an update 2022. Kidney Int Suppl (2011). 2022 Apr;12(1):7-11.",
+    "Mark P., et al. Global, regional, and national burden of chronic kidney disease in adults, 1990–2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023. The Lancet, 2025; 406, 2461–2482.",
+    "Foreman KJ, et al. Forecasting life expectancy, years of life lost, and all-cause and cause-specific mortality for 250 causes of death: reference and alternative scenarios for 2016-40 for 195 countries and territories. Lancet. 2018 Nov 10;392(10159):2052-2090.",
+    "Senanayake S, et al. Symptom burden in chronic kidney disease; a population based cross sectional study. BMC Nephrol. 2017 Jul 10;18(1):228.",
+    "Centers for Disease Control and Prevention (CDC). Diabetes and Chronic Kidney[MS1] Disease. Available at: https:ttwww.cdc.gov/diabetes/managing/diabetes-kidney-disease.html. Last accessed: 22-6-2026.",
+    "House AA, et al. Heart failure in chronic kidney disease: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference. Kidney Int. 2019 Jun;95(6):1304-1317.",
+    "Dhingra R et al. Chronic kidney disease and the risk of heart failure in men. Circ Heart Fail. 2011;4(2):138-144.",
+    "Bello AK, et al. Complications of chronic kidney disease: current state, knowledge gaps, and strategy for action. Kidney Int Suppl (2011). 2017 Oct;7(2):122-129.",
+    "Hirst JA, et al. Prevalence of chronic kidney disease in the community using data from OxRen: a UK population-based cohort study. British Journal of General Practice. 2020 Apr 1;70(693):e285-93.",
+    "Jaeckel E et al. Früh entdecken, früh behandeln - Einsatz von SGLT-2i zur Therapie von metabolischen und kardiorenalen Erkrankungen. Diabetes Stoffw Herz 2022;31:82-90.",
+    "Webster AC, et al. Chronic Kidney Disease. Lancet. 2017 Mar 25;389(10075):1238-1252.",
+    "Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024 Apr;105(4S):S117-S314.",
+    "Healthcare professionals may request the referenced publications from AstraZeneca.",
+    "We apply our broad expertise in the areas of research and development throughout the entire lifecycle of a medication. Discover our indications or browse through all our products.",
+    "CH-12901 Revision date 05/2026",
+    "This website is intended for healthcare professionals in Switzerland only.",
+    "Cookie policy",
+    "Contact",
+    "Terms of use",
+    "Report side effects",
+    "Report quality complaint",
+    "Medical enquiries"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "EN",
+      "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+    },
+    {
+      "label": "FR",
+      "href": "/fr/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+    },
+    {
+      "label": "IT",
+      "href": "/it/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+    },
+    {
+      "label": "Contact us",
+      "href": "/en/startseite/contact-us.html"
+    },
+    {
+      "label": "Login",
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+    },
+    {
+      "label": "Home",
+      "href": "/en/startseite.html"
+    },
+    {
+      "label": "Therapy areas",
+      "href": "/en/startseite/therapiegebiete.html"
+    },
+    {
+      "label": "CVRM",
+      "href": "/en/startseite/therapiegebiete/cvrm.html"
+    },
+    {
+      "label": "https:ttwww.cdc.gov/diabetes/managing/diabetes-kidney-disease.html",
+      "href": "https://www.cdc.gov/diabetes/managing/diabetes-kidney-disease.html"
+    },
+    {
+      "label": "Discover now",
+      "href": "/en/startseite/produkte.html#tabs-f628d3cc6a-item-7198d790f2-tab"
+    },
+    {
+      "label": "Cookie policy",
+      "href": "//policy.cookiereports.com/b50c8635-en-gb.html"
+    },
+    {
+      "label": "Contact",
+      "href": "https://www.astrazeneca.ch/en/contact-us.html"
+    },
+    {
+      "label": "Terms of use",
+      "href": "https://www.astrazeneca.ch/en/terms-of-use.html"
+    },
+    {
+      "label": "Report side effects",
+      "href": "https://contactazmedical.astrazeneca.com/content/astrazeneca-champion/global/en/amp-form.html"
+    },
+    {
+      "label": "Report quality complaint",
+      "href": "mailto:Swiss-QA@astrazeneca.com"
+    },
+    {
+      "label": "Medical enquiries",
+      "href": "mailto:medinfo.ch@astrazeneca.com"
+    }
+  ],
+  "links": [
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+    "https://www.myastrazeneca.ch/fr/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+    "https://www.myastrazeneca.ch/it/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+    "https://www.myastrazeneca.ch/en/startseite.html",
+    "https://forxiga.ch/",
+    "https://www.myastrazeneca.ch/de/wainzua.html",
+    "https://www.myastrazeneca.ch/de/trixeo/uberblick.html",
+    "https://www.myastrazeneca.ch/de/fasenra/egpa/zusammenfassung.html",
+    "https://saphnelo.ch/",
+    "https://www.myastrazeneca.ch/de/fasenra/asthma/indikation.html",
+    "https://www.myastrazeneca.ch/de/symbicort.html",
+    "https://tezspire.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA.html",
+    "http://www.enhertu.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/truqap.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/calquence/calquence-overview.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/uhcc.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+    "https://imfinzi.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/tagrisso.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/mibc.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+    "https://enhertu.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/acutecare.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/asthma.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/hematology.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+    "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm.html",
+    "https://www.cdc.gov/diabetes/managing/diabetes-kidney-disease.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte.html#tabs-f628d3cc6a-item-7198d790f2-tab",
+    "https://policy.cookiereports.com/b50c8635-en-gb.html",
+    "https://www.astrazeneca.ch/en/contact-us.html",
+    "https://www.azprivacy.astrazeneca.com/europe/switzerland/ch-en/privacy-notices.html",
+    "https://www.astrazeneca.ch/en/terms-of-use.html",
+    "https://contactazmedical.astrazeneca.com/content/astrazeneca-champion/global/en/amp-form.html",
+    "mailto:Swiss-QA@astrazeneca.com",
+    "mailto:medinfo.ch@astrazeneca.com"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.myastrazeneca.ch/content/experience-fragments/intelligentcontent/portals/hcp/ch/en/Header/master/_jcr_content/root/image.coreimg.svg/1789487620440/astrazeneca-logo.svg",
+        "alt": "AstraZeneca Logo",
+        "w": 82,
+        "h": 20
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/icons/astrazeneca-logo.svg",
+        "alt": "AstraZeneca Logo",
+        "w": 82,
+        "h": 20
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/_jcr_content/root/container/container_copy/teaser.coreimg.80.1920.jpeg/1724986482428/chronic-kidney-disease-banner.jpeg",
+        "alt": "Banner Representing CKD",
+        "w": 1440,
+        "h": 250
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/cvrm/chronic-kidney-disease/banner-header-mobile.jpg",
+        "alt": "",
+        "w": 324,
+        "h": 315
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/social-sharing/mail.svg",
+        "alt": "",
+        "w": 32,
+        "h": 32
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/_jcr_content/root/container/container_1905038694/teaser.coreimg.80.1920.jpeg/1724986497262/death-mortality.jpeg",
+        "alt": "ECG Representing the Death Mortality",
+        "w": 1440,
+        "h": 582
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/cvrm/chronic-kidney-disease/mortalit-mob.jpg",
+        "alt": "",
+        "w": 2427,
+        "h": 983
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/_jcr_content/root/container/container_1905038694/teaser_copy.coreimg.80.1920.jpeg/1724986515229/secondary-disease-development.jpeg",
+        "alt": "Image Highlighting Internal Organs regarding Secondary Disease Development",
+        "w": 1440,
+        "h": 604
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/cvrm/chronic-kidney-disease/folgeerkrankung-mob.jpg",
+        "alt": "",
+        "w": 2023,
+        "h": 850
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/_jcr_content/root/container/container_1905038694/teaser_copy_1034236098.coreimg.80.1920.jpeg/1724986530845/kidney-icon-representing-the-early-detection.jpeg",
+        "alt": "Kidney Icon Representing the Early CKD Detection",
+        "w": 1440,
+        "h": 583
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/cvrm/chronic-kidney-disease/fruherkennung-mob.jpg",
+        "alt": "",
+        "w": 2021,
+        "h": 819
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/_jcr_content/root/container/container_285268105_/teaser.coreimg.80.1920.jpeg/1724986552934/ckd-symptoms-representing-graphics.jpeg",
+        "alt": "ckd-symptoms-representing-graphics.jpg",
+        "w": 898,
+        "h": 438
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/cvrm/chronic-kidney-disease/symptome-mob.jpg",
+        "alt": "",
+        "w": 360,
+        "h": 225
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/_jcr_content/root/container/container_285268105__394971269/teaser.coreimg.80.1920.jpeg/1725442365388/ckd-diagnosis-representing-graphics.jpeg",
+        "alt": "Graphics Representing CKD Diagnosis",
+        "w": 899,
+        "h": 438
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/cvrm/chronic-kidney-disease/diagnose-mob.jpg",
+        "alt": "",
+        "w": 360,
+        "h": 225
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/_jcr_content/root/container/container_285268105__1212925520/teaser.coreimg.80.1920.jpeg/1724986615076/ckd-treatment-representing-graphics.jpeg",
+        "alt": "Graphics Representing CKD Treatment",
+        "w": 898,
+        "h": 438
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/cvrm/chronic-kidney-disease/behandlung-mob.jpg",
+        "alt": "",
+        "w": 360,
+        "h": 225
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/experience-fragments/intelligentcontent/portals/hcp/ch/en/footer/master/_jcr_content/root/container/image.coreimg.svg/1724337901081/astrazeneca-logo.svg",
+        "alt": "Connessiallasalute.it",
+        "w": 82,
+        "h": 20
+      }
+    ],
+    "allImgCount": 19,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--bgColor-core-1": "#830051",
+    "--bgColor-core-2": "#4F0031",
+    "--bgColor-core-3": "#D0006F",
+    "--bgColor-secondary-1": "#F0AB00",
+    "--bgColor-secondary-2": "#9DB0AC",
+    "--bgColor-secondary-3": "#3C4242",
+    "--bgColor-supporting-1": "#EBEFEE",
+    "--bgColor-supporting-2": "#ffffff",
+    "--textColor-body-1": "#3C4242",
+    "--textColor-body-2": "#ffffff",
+    "--textColor-placeholder-1": "#B2B4B4",
+    "--textColor-placeholder-2": "#656969",
+    "--textColor-title-1": "#830051",
+    "--textColor-title-2": "#D0006F",
+    "--textColor-warning": "#D0006F",
+    "--textColor-label-1": "#8D8F8F",
+    "--textColor-label-2": "#656969",
+    "--textColor-interaction": "#D0006F",
+    "--borderColor-1": "#EBEFEE",
+    "--borderColor-2": "#D8DFDE",
+    "--borderColor-3": "#D8DADA",
+    "--borderColor-4": "#3C4242",
+    "--borderColor-5": "#ffffff",
+    "--borderColor-6": "#D0006F",
+    "--borderColor-7": "#B2B4B4",
+    "--borderColor-8": "#656969",
+    "--button-primary-bgColor": "#D0006F",
+    "--button-secondary-bgColor": "#ffffff",
+    "--button-tertiary-bgColor": "#ffffff",
+    "--button-primary-borderColor": "#D0006F",
+    "--button-secondary-borderColor": "#D0006F",
+    "--button-tertiary-borderColor": "#3C4242",
+    "--button-primary-textColor": "#ffffff",
+    "--button-secondary-textColor": "#D0006F",
+    "--button-tertiary-textColor": "#3C4242",
+    "--popup-backdrop-color": "#3C4242",
+    "--table-bgColor-1": "#C4CFCD",
+    "--tableHeader": "#D8DFDE",
+    "--tableRowBG-1": "#ffffff",
+    "--tableRowBG-2": "#EBEFEE",
+    "--tableHighlight": "#E6CCDC",
+    "--tabsOn": "#D0006F",
+    "--tabsOff": "#EBEFEE",
+    "--inpage-textColor-1": "#E366A9",
+    "--icon-color-light": "#ffffff",
+    "--icon-color-dark": "#3C4242"
+  },
+  "_signals": {
+    "filteredInterstitials": 1,
+    "distinctHeadings": 9,
+    "mainTextLen": 10265,
+    "realImageCount": 18,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 3922
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "astrazenecauklimited.tt.omtrdc.net",
+        "path": "/rest/v1/delivery",
+        "query": [
+          "client",
+          "sessionId",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://astrazenecauklimited.tt.omtrdc.net/rest/v1/delivery",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/init",
+        "query": [
+          "dh",
+          "dnt",
+          "dw",
+          "gdpr",
+          "href",
+          "ori",
+          "p",
+          "page",
+          "pxr",
+          "ref",
+          "res",
+          "ret",
+          "s",
+          "time",
+          "title",
+          "to",
+          "tz",
+          "u",
+          "url",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 13,
+        "hits": 1,
+        "example": "https://us01.rec.mouseflow.com/init",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.myastrazeneca.ch",
+        "path": "/bin/secureCookies",
+        "query": [
+          "cookieName"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.myastrazeneca.ch/bin/secureCookies",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 1,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/jcr:content.socialFeaturesPost.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/html",
+        "query": [
+          "gz",
+          "page",
+          "session",
+          "website"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://us01.rec.mouseflow.com/html",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "tags.tiqcdn.com",
+        "count": 4
+      },
+      {
+        "host": "policy.cookiereports.com",
+        "count": 2
+      },
+      {
+        "host": "rum.hlx.page",
+        "count": 1
+      },
+      {
+        "host": "cdn.mouseflow.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [
+      "aem-sites"
+    ],
+    "forms": [
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+        "hasAction": false,
+        "method": "get",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 2,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 2,
+      "thirdPartyEndpoints": 3,
+      "thirdPartyScriptHosts": 4,
+      "inlineDataBlobs": 0,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html.png",
+  "renderedHtml": "pages/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html.html",
+  "slots": {
+    "pageType": "article",
+    "headline": {
+      "value": "Chronic kidney disease",
+      "source": "census headings h1: #container-58cd07fa2e > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1"
+    },
+    "deck": {
+      "value": "The most important information on chron…",
+      "source": "census headings h2: #title-f7f3d5b49c > h2"
+    },
+    "byline": {
+      "value": null,
+      "source": "none on page — articles carry no author line"
+    },
+    "meta": {
+      "value": "CH-12901 Revision date 05/2026",
+      "source": "body text /CH-\\d+ … Revision date/ (approval-code module)"
+    },
+    "lead-image": {
+      "value": {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/_jcr_content/root/container/container_copy/teaser.coreimg.80.1920.jpeg/1724986482428/chronic-kidney-disease-banner.jpeg",
+        "alt": "Banner Representing CKD",
+        "mobile": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/cvrm/chronic-kidney-disease/banner-header-mobile.jpg"
+      },
+      "source": "media.imgs (div.teaser.teaser--home-hero)"
+    },
+    "body": {
+      "value": {
+        "sections": [
+          {
+            "level": "h2",
+            "text": "The most important information on chron…"
+          },
+          {
+            "level": "h4",
+            "text": "Mortality"
+          },
+          {
+            "level": "h4",
+            "text": "Secondary disease"
+          },
+          {
+            "level": "h4",
+            "text": "Importance of early detection"
+          },
+          {
+            "level": "h4",
+            "text": "Symptoms"
+          },
+          {
+            "level": "h4",
+            "text": "Diagnosis"
+          },
+          {
+            "level": "h4",
+            "text": "Treatment"
+          }
+        ],
+        "paragraphCount": 35,
+        "firstParagraph": "Chronic kidney disease (CKD) is a progressive disease, characterised by structural and functional changes in the kidney.1 Worldwide, more than 10% of the population are affected by chronic kidney disease, including Switzerland.2,3 Nine out of ten people with CKD are unaware that they have the disease.3 The mortality rate due to CKD increased by 41.5% between 1990 and 2017 and it is predicted that "
+      },
+      "source": "pages/<slug>.json#headings + #body"
+    },
+    "key-figures": {
+      "value": {
+        "module": "candidate-72e792b",
+        "cards": 3
+      },
+      "source": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1"
+    },
+    "media-text": {
+      "value": [
+        "Symptoms",
+        "Diagnosis",
+        "Treatment"
+      ],
+      "source": "module candidate-92890fd"
+    },
+    "references": {
+      "value": {
+        "module": "candidate-5de5354",
+        "selector": "div.text.text--small",
+        "externalLinks": 1
+      },
+      "source": "rendered DOM \"References\" + div.text.text--small"
+    },
+    "pullquotes": [],
+    "related": [
+      {
+        "kind": "cta-band",
+        "module": "candidate-1738247",
+        "title": "Useful product information",
+        "cta": "Discover now",
+        "selector": "#title-9b5e72ffab > h3"
+      }
+    ]
+  }
+}

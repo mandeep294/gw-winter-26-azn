@@ -1,0 +1,47 @@
+/* references — article layer .references (.text--small runs + .references__list) */
+.references {
+  display: flow-root;
+}
+
+.references .references-item {
+  margin: var(--text-gap) 0;
+  padding: 0 16px;
+  font-family: var(--font-medium);
+  font-size: 12px;
+  line-height: 20px;
+  overflow-wrap: anywhere;
+}
+
+.references .references-item-first {
+  margin-top: 0;
+}
+
+.references .references-item p {
+  margin: 0;
+}
+
+.references .references-item :is(ol, ul) {
+  margin: 0;
+  padding: 4px 0 10px 20px;
+  list-style-position: outside;
+}
+
+/* observed live: reference links do not change on hover (motion-observe) */
+.references .references-item a:hover {
+  color: inherit;
+}
+
+.references :is(sup, sub) {
+  font-size: 10px;
+  line-height: 0;
+}
+
+@media (width >= 768px) {
+  .references .references-item {
+    padding: 0;
+  }
+
+  .references .references-item :is(ol, ul) {
+    padding-bottom: 12px;
+  }
+}

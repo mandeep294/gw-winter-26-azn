@@ -1,0 +1,83 @@
+/* accordion — source .cmp-accordion (full-bleed rows, a 1px rule under each header) */
+main > .section > div.accordion-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.accordion .accordion-header {
+  position: relative;
+  border-bottom: 1px solid #ebefee;
+}
+
+.accordion .accordion-title {
+  display: flex;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 20px 30px 12px 16px;
+}
+
+.accordion .accordion-title :is(h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: var(--text-color-title-1);
+  font-size: 26px;
+  line-height: 34px;
+}
+
+.accordion .accordion-toggle {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.accordion .accordion-icon {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  margin-top: 10px;
+  color: var(--text-color-body-1);
+  font-size: 16px;
+  transform: translateY(-50%);
+  transition: transform 0.2s;
+}
+
+.accordion .is-open .accordion-icon {
+  transform: translateY(-50%) rotate(90deg);
+}
+
+.accordion .accordion-panel {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 20px 16px;
+  background: var(--bg-color-supporting-1);
+}
+
+.accordion .accordion-panel p {
+  margin: 0;
+}
+
+.accordion :is(sup, sub) {
+  font-size: 10px;
+  line-height: 0;
+}
+
+@media (width >= 768px) {
+  .accordion .accordion-title {
+    padding: 40px 48px 20px 16px;
+  }
+}
+
+@media (width >= 1280px) {
+  .accordion .accordion-title {
+    padding-right: 32px;
+    padding-left: 0;
+  }
+
+  .accordion .accordion-icon {
+    right: calc((100% - var(--content-max)) / 2);
+  }
+}

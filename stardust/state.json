@@ -1,0 +1,873 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-10T12:36:08Z",
+    "stardustVersion": "0.55.0"
+  },
+  "site": {
+    "originUrl": "https://www.myastrazeneca.ch",
+    "deployUrl": null,
+    "extractedAt": "2026-12-10T06:21:12.631Z",
+    "pageCap": null,
+    "totalDiscovered": 15,
+    "crawled": 15,
+    "captureGaps": []
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-10T06:21:12.631Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "en-startseite-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite.html",
+      "title": "Home | MyAstraZeneca",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:14:34.094Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-10T07:20:39Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T07:20:39Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-html.json",
+      "prototypePath": "stardust/prototypes/en-startseite-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-produkte-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+      "title": "Overview of Medical Products – Therapeutic Areas",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:14:35.948Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T07:57:50Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-produkte-html.json",
+      "prototypePath": "stardust/prototypes/en-startseite-produkte-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-contact-us-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "title": "Contact us",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:14:35.508Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T07:57:50Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-contact-us-html.json",
+      "prototypePath": "stardust/prototypes/en-startseite-contact-us-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+      "title": "Chronic Kidney Disease (CKD) - Symptoms, Diagnosis & Treatment",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:14:42.888Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/acutecare.html",
+      "title": "Acute Care",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:14:45.236Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-cvrm-acutecare-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "title": "Diabetes",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:14:45.687Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-10T07:53:51Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T07:53:51Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-cvrm-diabetes-html.json",
+      "prototypePath": "stardust/prototypes/en-startseite-therapiegebiete-cvrm-diabetes-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+      "title": "Heart Failure Overview: Symptoms & Treatment",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:14:51.626Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html",
+      "title": "Lupus Insights and Treatment Guidance – For HCPs",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:14:54.327Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-ri-lupus-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-copd-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+      "title": "COPD - Symptoms, diagnosis and treatment",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:14:58.966Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-ri-copd-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/asthma.html",
+      "title": "Asthma – Advances in Diagnosis and Care",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:15:01.247Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-ri-asthma-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "title": "Information on Liver & Gallbladder Cancer | MyAstraZeneca",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:15:04.018Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-onkologie-leberkrebs-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+      "title": "Error 404",
+      "type": "unique",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:15:05.867Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T07:57:50Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-onkologie-haematologie-html.json",
+      "prototypePath": "stardust/prototypes/en-startseite-therapiegebiete-onkologie-haematologie-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "title": "Breast Cancer Overview: Causes, Symptoms & Therapy",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:15:10.128Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-onkologie-brustkrebs-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+      "title": "Ovarian Cancer Overview: Symptoms & Treatment",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:15:12.728Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-onkologie-eierstockkrebs-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+      "title": "Lung Cancer: Symptoms, Stages & Treatment",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T06:15:14.876Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-10T08:57:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-10T12:36:08Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-onkologie-lungenkrebs-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-10T09:57:28Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/en/startseite.html",
+        "outputPath": "en/startseite.html",
+        "slug": "en-startseite-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/produkte.html",
+        "outputPath": "en/startseite/produkte.html",
+        "slug": "en-startseite-produkte-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/contact-us.html",
+        "outputPath": "en/startseite/contact-us.html",
+        "slug": "en-startseite-contact-us-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+        "outputPath": "en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+        "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/cvrm/acutecare.html",
+        "outputPath": "en/startseite/therapiegebiete/cvrm/acutecare.html",
+        "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "outputPath": "en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+        "outputPath": "en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+        "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/ri/lupus.html",
+        "outputPath": "en/startseite/therapiegebiete/ri/lupus.html",
+        "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/ri/copd.html",
+        "outputPath": "en/startseite/therapiegebiete/ri/copd.html",
+        "slug": "en-startseite-therapiegebiete-ri-copd-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/ri/asthma.html",
+        "outputPath": "en/startseite/therapiegebiete/ri/asthma.html",
+        "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+        "outputPath": "en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+        "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/onkologie/haematologie.html",
+        "outputPath": "en/startseite/therapiegebiete/onkologie/haematologie.html",
+        "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+        "outputPath": "en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+        "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+        "outputPath": "en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+        "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+        "outputPath": "en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+        "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 250,
+    "bundledAssets": [
+      "article.css",
+      "canon.css",
+      "canon.js",
+      "en-startseite-contact-us-html.css",
+      "en-startseite-contact-us-html.js",
+      "en-startseite-html.css",
+      "en-startseite-produkte-html.css",
+      "en-startseite-produkte-html.js",
+      "en-startseite-therapiegebiete-cvrm-diabetes-html.css",
+      "en-startseite-therapiegebiete-onkologie-haematologie-html.css",
+      "favicon.ico",
+      "fonts/400_Lexia_Rg.woff",
+      "fonts/Inter-Bold.woff2",
+      "fonts/Inter-Medium.woff2",
+      "fonts/Inter-Regular.woff2",
+      "fonts/icomoon.woff",
+      "media/acutecare/acute-teaser-mob.jpg",
+      "media/acutecare/acutecare-teaser.jpeg",
+      "media/acutecare/behandlung-desktop.jpeg",
+      "media/acutecare/behandlung-mobile.jpg",
+      "media/acutecare/diagnose-desktop.jpeg",
+      "media/acutecare/diagnose-mobile.jpg",
+      "media/acutecare/graph1.jpeg",
+      "media/acutecare/graph2.jpeg",
+      "media/acutecare/graph3.jpeg",
+      "media/acutecare/hemostate-mob.jpg",
+      "media/acutecare/hemostate.jpeg",
+      "media/acutecare/img-acutecare.jpeg",
+      "media/acutecare/mail.svg",
+      "media/acutecare/mortalit-mob.jpg",
+      "media/acutecare/mortalit.jpeg",
+      "media/acutecare/schewiz-mob.jpg",
+      "media/acutecare/schewiz.jpeg",
+      "media/acutecare/symptome-desktop.jpeg",
+      "media/acutecare/symptome-mobile.jpg",
+      "media/acutecare/useful-product-info-mobile.jpg",
+      "media/acutecare/useful-product-info.jpeg",
+      "media/asthma/banner-header-mobile.jpg",
+      "media/asthma/banner-header.jpeg",
+      "media/asthma/behandlung-desktop.jpeg",
+      "media/asthma/behandlung-mob.jpg",
+      "media/asthma/diagnose-desktop.jpeg",
+      "media/asthma/diagnose-mob.jpg",
+      "media/asthma/mail.svg",
+      "media/asthma/mortality-desktop.jpeg",
+      "media/asthma/mortality-mob.jpg",
+      "media/asthma/prevalance-desktop.jpeg",
+      "media/asthma/prevalance-mob.jpg",
+      "media/asthma/switzerland-desktop.jpeg",
+      "media/asthma/switzerland-mob.jpg",
+      "media/asthma/symptome-desktop.jpeg",
+      "media/asthma/symptome-mob.jpg",
+      "media/astrazeneca-logo.svg",
+      "media/az-logo.svg",
+      "media/banner-home-page-desktop.jpeg",
+      "media/banner-home-page-mobile.jpg",
+      "media/brustkrebs/Diagnosis.png",
+      "media/brustkrebs/Distribution.png",
+      "media/brustkrebs/Mortality.png",
+      "media/brustkrebs/Poor-prognosis.png",
+      "media/brustkrebs/Symptoms.png",
+      "media/brustkrebs/Treatment.png",
+      "media/brustkrebs/dekstop-banner.png",
+      "media/brustkrebs/diagnosis.png",
+      "media/brustkrebs/distribution.png",
+      "media/brustkrebs/mobile-banner.png",
+      "media/brustkrebs/mortality.png",
+      "media/brustkrebs/poor-prognosis.png",
+      "media/brustkrebs/symptoms.png",
+      "media/brustkrebs/treatment.png",
+      "media/chronischeniereninsuffizienz/banner-header-mobile.jpg",
+      "media/chronischeniereninsuffizienz/behandlung-mob.jpg",
+      "media/chronischeniereninsuffizienz/chronic-kidney-disease-banner.jpeg",
+      "media/chronischeniereninsuffizienz/ckd-diagnosis-representing-graphics.jpeg",
+      "media/chronischeniereninsuffizienz/ckd-symptoms-representing-graphics.jpeg",
+      "media/chronischeniereninsuffizienz/ckd-treatment-representing-graphics.jpeg",
+      "media/chronischeniereninsuffizienz/death-mortality.jpeg",
+      "media/chronischeniereninsuffizienz/diagnose-mob.jpg",
+      "media/chronischeniereninsuffizienz/folgeerkrankung-mob.jpg",
+      "media/chronischeniereninsuffizienz/fruherkennung-mob.jpg",
+      "media/chronischeniereninsuffizienz/kidney-icon-representing-the-early-detection.jpeg",
+      "media/chronischeniereninsuffizienz/mail.svg",
+      "media/chronischeniereninsuffizienz/mortalit-mob.jpg",
+      "media/chronischeniereninsuffizienz/secondary-disease-development.jpeg",
+      "media/chronischeniereninsuffizienz/symptome-mob.jpg",
+      "media/copd/act-on-copd-desk.jpeg",
+      "media/copd/act-on-copd-mob.jpg",
+      "media/copd/behandlung-copd-mob.jpg",
+      "media/copd/behandlung-copd.jpeg",
+      "media/copd/copd-personal-data-sheet-de.jpeg",
+      "media/copd/copd-personal-data-sheet-de.jpg",
+      "media/copd/copd-pocket-guide-2024-2.png",
+      "media/copd/copd-pocket-guide-2024.png",
+      "media/copd/copd-symptoms-breathing-2.png",
+      "media/copd/copd-symptoms-breathing.png",
+      "media/copd/diagnose-copd-mob.jpg",
+      "media/copd/diagnose-copd.jpeg",
+      "media/copd/exazerbationen-copd.jpeg",
+      "media/copd/exazerbationen-mob.jpg",
+      "media/copd/gold-guidelines-pocketguide-2.png",
+      "media/copd/gold-guidelines-pocketguide.png",
+      "media/copd/gold-pocket-guide-2026-2.png",
+      "media/copd/gold-pocket-guide-2026.png",
+      "media/copd/header-banner-mob.jpg",
+      "media/copd/header-banner.jpeg",
+      "media/copd/inzidenz-copd-mob.jpg",
+      "media/copd/inzidenz-copd.jpeg",
+      "media/copd/mail.svg",
+      "media/copd/mortalit-copd-mob.jpg",
+      "media/copd/mortalit-copd.jpeg",
+      "media/copd/nutzliche-produktinformationen-mob.jpg",
+      "media/copd/nutzliche-produktinformationen.jpeg",
+      "media/copd/symptome-copd-mob.jpg",
+      "media/copd/symptome-copd.jpeg",
+      "media/cvrm-desktop.jpeg",
+      "media/cvrm-mobile.jpg",
+      "media/diabetes/astrazeneca-logo.svg",
+      "media/diabetes/banner-header-mobile.jpg",
+      "media/diabetes/banner-header.jpeg",
+      "media/diabetes/behandlung-desktop.jpeg",
+      "media/diabetes/behandlung-mob.jpg",
+      "media/diabetes/diagnose-desktop.jpeg",
+      "media/diabetes/diagnose-mob.jpg",
+      "media/diabetes/folgeerkrankung-desktop.png",
+      "media/diabetes/folgeerkrankung-mob.jpg",
+      "media/diabetes/inzidenz-desktop.png",
+      "media/diabetes/inzidenz-mob.jpg",
+      "media/diabetes/mail.svg",
+      "media/diabetes/mortalitaat-desktop.png",
+      "media/diabetes/mortalitaat-mob.jpg",
+      "media/diabetes/produkt-informationen-mobile.jpg",
+      "media/diabetes/symptome-desktop.jpeg",
+      "media/diabetes/symptome-mob.jpg",
+      "media/e404-error-banner-d.jpeg",
+      "media/e404-error-banner-mobile.jpg",
+      "media/eierstockkrebs/banner-header-mobile.jpg",
+      "media/eierstockkrebs/banner-header.jpeg",
+      "media/eierstockkrebs/behandlung-desktop.jpeg",
+      "media/eierstockkrebs/behandlung-mob.jpg",
+      "media/eierstockkrebs/diagnose-desktop.jpeg",
+      "media/eierstockkrebs/diagnose-mob.jpg",
+      "media/eierstockkrebs/mail.svg",
+      "media/eierstockkrebs/mortality-desktop.jpeg",
+      "media/eierstockkrebs/mortality-mob.jpg",
+      "media/eierstockkrebs/poorprognsis-desktop.jpeg",
+      "media/eierstockkrebs/poorprognsis-mob.jpg",
+      "media/eierstockkrebs/switzerland-desktop.jpeg",
+      "media/eierstockkrebs/switzerland-mob.jpg",
+      "media/eierstockkrebs/symtom-desktop.jpeg",
+      "media/eierstockkrebs/symtom-mob.jpg",
+      "media/herzinsuffizienz/banner-header-mobile.jpg",
+      "media/herzinsuffizienz/behandlung-mob.jpg",
+      "media/herzinsuffizienz/diagnose-mob.jpg",
+      "media/herzinsuffizienz/ecg-image-indicating-mortality-rate.jpeg",
+      "media/herzinsuffizienz/globe-image-indicating-heart-failure-incidence.jpeg",
+      "media/herzinsuffizienz/heart-failure-banner-image.jpeg",
+      "media/herzinsuffizienz/heart-failure-diagnosis-graphic-image.jpeg",
+      "media/herzinsuffizienz/heart-failure-symptoms-graphic-image.jpeg",
+      "media/herzinsuffizienz/heart-failure-treatment-graphic-image.jpeg",
+      "media/herzinsuffizienz/image-portraying-life-threatening-heart-failure.jpeg",
+      "media/herzinsuffizienz/inzidenz-mob.jpg",
+      "media/herzinsuffizienz/lebensbedrohlich-mob.jpg",
+      "media/herzinsuffizienz/mail.svg",
+      "media/herzinsuffizienz/mortalitaat-mob.jpg",
+      "media/herzinsuffizienz/symtom-mob.jpg",
+      "media/leberkrebs/cause-gallbladder-cancer.jpeg",
+      "media/leberkrebs/cause-gallbladder-cancer.jpg",
+      "media/leberkrebs/diagnosis-of-liver-cancer-mob.jpg",
+      "media/leberkrebs/diagnosis-of-liver-cancer.jpeg",
+      "media/leberkrebs/liver-cancer-banner-mobile.jpg",
+      "media/leberkrebs/liver-cancer-banner.jpeg",
+      "media/leberkrebs/mail.svg",
+      "media/leberkrebs/mortality-gallbladder-cancer.jpeg",
+      "media/leberkrebs/mortality-gallbladder-cancer.jpg",
+      "media/leberkrebs/nutzliche-produktinformationen-mob.jpg",
+      "media/leberkrebs/nutzliche-produktinformationen.jpeg",
+      "media/leberkrebs/survival-odds-gallbladder-cancer.jpeg",
+      "media/leberkrebs/survival-odds-gallbladder-cancer.jpg",
+      "media/leberkrebs/symptoms-of-liver-cancer-mob.jpg",
+      "media/leberkrebs/symptoms-of-liver-cancer.jpeg",
+      "media/leberkrebs/treatment-of-liver-cancer-mob.jpg",
+      "media/leberkrebs/treatment-of-liver-cancer.jpeg",
+      "media/lst-banner-desktop-d.jpeg",
+      "media/lst-banner-mobile.jpg",
+      "media/lst-calquence-d.jpeg",
+      "media/lst-calquence-mobile.jpg",
+      "media/lst-enhertu-d.jpeg",
+      "media/lst-enhertu-mobile.jpg",
+      "media/lst-fasenra-d.jpeg",
+      "media/lst-fasenra-mobile.jpg",
+      "media/lst-forxiga-desktop-d.jpeg",
+      "media/lst-forxiga-desktop.jpg",
+      "media/lst-home-banner-d.jpeg",
+      "media/lst-home-banner.jpg",
+      "media/lst-imfinzi-updated-logo-d.jpeg",
+      "media/lst-imfinzi-updated-logo.jpg",
+      "media/lst-imjudo-d.jpeg",
+      "media/lst-imjudo-mobile.jpg",
+      "media/lst-lynparza-d.jpeg",
+      "media/lst-lynparza-mobile.jpg",
+      "media/lst-saphnelo-d.jpeg",
+      "media/lst-saphnelo-mobile.jpg",
+      "media/lst-symbicort-d.jpeg",
+      "media/lst-symbicort-mobile.jpg",
+      "media/lst-tagrisso-d.jpeg",
+      "media/lst-tagrisso-mobile.jpg",
+      "media/lst-tezspire-d.jpeg",
+      "media/lst-tezspire-mobile.jpg",
+      "media/lst-trixeo-d.jpeg",
+      "media/lst-trixeo-mobile.jpg",
+      "media/lst-truqap-d.jpeg",
+      "media/lst-truqap-mobile.jpg",
+      "media/lst-xigduo-desktop-d.jpeg",
+      "media/lst-xigduo-mobile.jpg",
+      "media/lungenkrebs/banner-header-mob.jpg",
+      "media/lungenkrebs/banner-header.jpeg",
+      "media/lungenkrebs/behandlung-desktop.jpeg",
+      "media/lungenkrebs/behandlung-mob.jpg",
+      "media/lungenkrebs/diagnose-desktop.jpeg",
+      "media/lungenkrebs/diagnose-mob.jpg",
+      "media/lungenkrebs/inzidenz-desktop.jpeg",
+      "media/lungenkrebs/inzidenz-mobh.jpg",
+      "media/lungenkrebs/mail.svg",
+      "media/lungenkrebs/mortalitat-desktop.jpeg",
+      "media/lungenkrebs/mortalitat-mobh.jpg",
+      "media/lungenkrebs/symtom-desktop.jpeg",
+      "media/lungenkrebs/symtom-mob.jpg",
+      "media/lungenkrebs/uberlebensrate-desktop.jpeg",
+      "media/lungenkrebs/uberlebensrate-mobh.jpg",
+      "media/lupus/banner-header-mob.jpg",
+      "media/lupus/banner-header.jpeg",
+      "media/lupus/behandlung-desktop.jpeg",
+      "media/lupus/behandlung-mob.jpg",
+      "media/lupus/betroffenen-mob.jpg",
+      "media/lupus/diagnose-desktop.jpeg",
+      "media/lupus/diagnose-mob.jpg",
+      "media/lupus/inzidenz-mob.jpg",
+      "media/lupus/mail.svg",
+      "media/lupus/prevelance-desktop.jpeg",
+      "media/lupus/sle-desktop.jpeg",
+      "media/lupus/sle-mob.jpg",
+      "media/lupus/symtome-desktop.jpeg",
+      "media/lupus/symtome-mob.jpg",
+      "media/lupus/ugd-dsektop.jpeg",
+      "media/nutzliche-produktinformationen-mob.jpg",
+      "media/nutzliche-produktinformationen.jpeg",
+      "media/onco-desktop.jpeg",
+      "media/onco-mobile.jpg",
+      "media/randi-diseases-desktop.jpeg",
+      "media/randi-diseases-mobile.jpg"
+    ],
+    "pages": [
+      {
+        "slug": "en-startseite-html",
+        "file": "stardust/migrated/en/startseite.html",
+        "assetsBundled": 20
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "assetsBundled": 24
+      },
+      {
+        "slug": "en-startseite-produkte-html",
+        "file": "stardust/migrated/en/startseite/produkte.html",
+        "assetsBundled": 40
+      },
+      {
+        "slug": "en-startseite-contact-us-html",
+        "file": "stardust/migrated/en/startseite/contact-us.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/onkologie/haematologie.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+        "assetsBundled": 26
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/cvrm/acutecare.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/ri/lupus.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-ri-copd-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/ri/copd.html",
+        "assetsBundled": 37
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/ri/asthma.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+        "assetsBundled": 25
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+        "assetsBundled": 22
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "file": "stardust/migrated/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+        "assetsBundled": 23
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-10T09:57:28Z",
+      "rendered": [
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "en-startseite-therapiegebiete-ri-lupus-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-ri-asthma-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

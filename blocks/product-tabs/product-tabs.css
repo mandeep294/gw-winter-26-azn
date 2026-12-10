@@ -1,0 +1,126 @@
+/* product-tabs — source .tabs.tabs--list-items-fixed-width.tabs--sticky (left-aligned fixed-width tabs) */
+main > .section > div.product-tabs-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.product-tabs {
+  max-width: 100vw;
+  overflow: hidden;
+}
+
+.product-tabs .product-tabs-bar {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-color-1);
+  background-color: var(--bg-color-supporting-2);
+}
+
+.product-tabs .product-tabs-bar::before,
+.product-tabs .product-tabs-bar::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  box-sizing: content-box;
+  width: 100%;
+  height: 100%;
+  border-bottom: 1px solid var(--border-color-1);
+  background-color: var(--bg-color-supporting-2);
+}
+
+.product-tabs .product-tabs-bar::before {
+  left: -100%;
+}
+
+.product-tabs .product-tabs-bar::after {
+  right: -100%;
+}
+
+.product-tabs .product-tabs-bar.is-sticky {
+  position: fixed;
+  z-index: 3;
+  top: 0;
+  left: 50%;
+  width: 100%;
+  transform: translateX(-50%);
+}
+
+.product-tabs .product-tabs-list {
+  display: flex;
+  flex-wrap: nowrap;
+  width: auto;
+  margin: 0 auto 0 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+  white-space: nowrap;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.product-tabs .product-tabs-list::-webkit-scrollbar {
+  display: none;
+}
+
+.product-tabs .product-tabs-tab {
+  display: block;
+  flex-shrink: 0;
+  padding: 10px 16px;
+  border-bottom: 1px solid transparent;
+  font-family: var(--font-title);
+  font-size: 14px;
+  line-height: 18px;
+  cursor: pointer;
+}
+
+.product-tabs .product-tabs-tab p {
+  margin: 0;
+}
+
+.product-tabs .product-tabs-tab:hover,
+.product-tabs .product-tabs-tab[aria-selected="true"] {
+  color: var(--text-color-title-2);
+}
+
+.product-tabs .product-tabs-tab[aria-selected="true"] {
+  border-bottom-color: var(--text-color-interaction);
+}
+
+/* the social actions above the tabs: source container--fixed container--tb-space-md */
+main .section.product-tabs-container > div.social-actions-wrapper {
+  padding-top: var(--space-md);
+  padding-bottom: var(--space-md);
+}
+
+/* tab panels: sections with the style `tab-panel` (each a container--tb-space text + card grid) */
+main .section.tab-panel[hidden] {
+  display: none;
+}
+
+main .section.tab-panel {
+  padding: 20px 0;
+}
+
+main .section.tab-panel .default-content-wrapper {
+  padding-bottom: 20px;
+}
+
+main .section.tab-panel .default-content-wrapper p {
+  margin-top: var(--text-gap);
+  font-size: 18px;
+  line-height: 28px;
+}
+
+main .section.tab-panel .product-cards-wrapper {
+  padding-top: 20px;
+}
+
+@media (width >= 768px) {
+  .product-tabs .product-tabs-tab {
+    line-height: 16px;
+  }
+}

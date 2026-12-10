@@ -1,0 +1,52 @@
+/* data-table — source .cmp-text table (browser-default bordered table, body text) */
+.data-table {
+  padding: 0 16px;
+}
+
+.data-table .data-table-scroll {
+  overflow-x: auto;
+}
+
+.data-table table {
+  width: 100%;
+  border: 1px outset var(--text-color-body-1);
+  border-spacing: 0;
+  color: var(--text-color-body-1);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+  overflow-wrap: anywhere;
+}
+
+.data-table :is(td, th) {
+  padding: 1px;
+  border: 1px inset var(--text-color-body-1);
+  font-weight: 400;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.data-table :is(td, th) p {
+  margin: 0;
+}
+
+/* variant `indent`: the source indents every cell paragraph by 40px */
+.data-table.indent :is(td, th) p {
+  margin-left: 40px;
+}
+
+.data-table :is(td, th) :is(ul, ol) {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.data-table :is(sup, sub) {
+  font-size: 10px;
+  line-height: 0;
+}
+
+@media (width >= 768px) {
+  .data-table {
+    padding: 0;
+  }
+}

@@ -1,0 +1,260 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-10T07:23:10.078Z",
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+  "width": 1440,
+  "main": ".root > .cmp-container > .container.responsivegrid",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 3329,
+  "scrollWidth": 1440,
+  "root": ".root > .cmp-container > .container.responsivegrid",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Inter-Regular",
+    "n": 22
+   },
+   {
+    "stack": "Inter-Medium",
+    "n": 17
+   },
+   {
+    "stack": "Lexia",
+    "n": 9
+   },
+   {
+    "stack": "Inter-Bold",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "icomoon normal normal",
+   "Font Awesome 900 normal",
+   "Lexia 400 normal",
+   "Inter-Regular 400 normal",
+   "Inter-Medium 500 normal",
+   "Inter-Bold 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Inter-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Regular",
+    "textTransform": "none",
+    "n": 22,
+    "roles": {
+     "p": 14,
+     "li": 8
+    },
+    "sample": "Diabetes mellitus is a chronic metabolic disease. It occurs when insulin produc…"
+   },
+   {
+    "key": "12/20 400 Inter-Medium",
+    "fontSize": 12,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Medium",
+    "textTransform": "none",
+    "n": 17,
+    "roles": {
+     "p": 2,
+     "li": 11,
+     "link": 4
+    },
+    "sample": "GLP-1: glucagon-like peptide-1; HbA1c: haemoglobin A1c; SGLT: sodium-dependent …"
+   },
+   {
+    "key": "26/34 400 Lexia",
+    "fontSize": 26,
+    "lineHeight": 34,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h4": 6
+    },
+    "sample": "Incidence"
+   },
+   {
+    "key": "56/60 400 Lexia",
+    "fontSize": 56,
+    "lineHeight": 60,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Diabetes"
+   },
+   {
+    "key": "46/50 400 Lexia",
+    "fontSize": 46,
+    "lineHeight": 50,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Diabetes at a glance - subject-specific and up-to-date"
+   },
+   {
+    "key": "36/40 400 Lexia",
+    "fontSize": 36,
+    "lineHeight": 40,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Useful product information"
+   },
+   {
+    "key": "16/24 400 Inter-Bold",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Discover now"
+   },
+   {
+    "key": "12/20 700 Inter-Bold",
+    "fontSize": 12,
+    "lineHeight": 20,
+    "fontWeight": "700",
+    "fontFamily": "Inter-Bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "References:"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(60, 66, 66)",
+    "n": 46
+   },
+   {
+    "color": "rgb(131, 0, 81)",
+    "n": 2
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 2
+   }
+  ],
+  "container": {
+   "left": 130,
+   "right": 130,
+   "content": 1180,
+   "leftCommon": {
+    "x": 150,
+    "n": 21
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":114,"h":251,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Diabetes"},
+  {"i":1,"region":"main","y":365,"h":330,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Diabetes at a glance - subject-specific and up-to-date"},
+  {"i":2,"region":"main","y":695,"h":407,"background":"none","paddingTop":40,"paddingBottom":40,"selectorHint":"div.container.responsivegrid","firstText":"Incidence"},
+  {"i":3,"region":"main","y":1101,"h":402,"background":"none","paddingTop":40,"paddingBottom":40,"selectorHint":"div.container.responsivegrid","firstText":"Symptoms"},
+  {"i":4,"region":"main","y":1503,"h":320,"background":"none","paddingTop":20,"paddingBottom":20,"selectorHint":"div.container.responsivegrid","firstText":"Diagnosis"},
+  {"i":5,"region":"main","y":1823,"h":432,"background":"none","paddingTop":40,"paddingBottom":40,"selectorHint":"div.container.responsivegrid","firstText":"Treatment"},
+  {"i":6,"region":"main","y":2255,"h":420,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"GLP-1: glucagon-like peptide-1; HbA1c: haemoglobin A1c; SGL…"},
+  {"i":7,"region":"main","y":2675,"h":80,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Useful product information"},
+  {"i":8,"region":"main","y":2755,"h":210,"background":"none","paddingTop":40,"paddingBottom":40,"selectorHint":"div.container.responsivegrid","firstText":"We apply our broad expertise in the areas of research and d…"},
+  {"i":9,"region":"footer","y":38,"h":40,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.cmp-searchbox","firstText":""}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":114,"w":1440,"h":251,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,250],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes/_jcr_content/root/container/container/teaser.coreimg.80.1920.jpeg/1724987877875/bann…"},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":"h1","text":"Diabetes","x":130,"y":209,"w":1180,"h":60,"fontFamily":"Lexia","fontSize":56,"lineHeight":60,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Diabetes at a glance - subject-specific and up-to-date","x":130,"y":405,"w":1180,"h":50,"fontFamily":"Lexia","fontSize":46,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(131, 0, 81)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Diabetes mellitus is a chronic metabolic disease. It occurs when insulin produc…","x":130,"y":503,"w":1180,"h":96,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The number of people with diabetes mellitus worldwide rose from 108 million in …","x":130,"y":599,"w":1180,"h":48,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Genetic, environmental and metabolic risk factors are interlinked and contribut…","x":130,"y":647,"w":1180,"h":48,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":130,"y":735,"w":387,"h":157,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[387,327]},"natural":[1617,655],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes/_jcr_content/root/container/container_1905038694/teaser.coreimg.80.1920.png/17249879…"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"h4","text":"Incidence","x":266,"y":915,"w":114,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Around 500,000 people are living with diabetes in Switzerland1","x":154,"y":965,"w":339,"h":48,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":527,"y":735,"w":387,"h":157,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[387,327]},"natural":[1618,655],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes/_jcr_content/root/container/container_1905038694/teaser_copy.coreimg.80.1920.png/172…"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"h4","text":"Secondary diseases","x":603,"y":915,"w":234,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Diabetes is one of the main causes of kidney failure, heart attacks, strokes, b…","x":551,"y":965,"w":339,"h":72,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":3},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":923,"y":735,"w":387,"h":157,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[387,327]},"natural":[1617,655],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes/_jcr_content/root/container/container_1905038694/teaser_copy_1034236098.coreimg.80.1…"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"h4","text":"Mortality","x":1063,"y":915,"w":107,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"In 2019, diabetes and diabetes-related kidney disease caused around 2 million d…","x":947,"y":965,"w":339,"h":72,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":3},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":735,"y":1141,"w":575,"h":280,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[898,438],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes/_jcr_content/root/container/container_285268105/teaser.coreimg.80.1920.jpeg/17249881…"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"h4","text":"Symptoms","x":130,"y":1141,"w":126,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"The main symptoms of diabetes mellitus include:8","x":130,"y":1191,"w":509,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"li","role":null,"text":"High blood sugar levels over a longer period of time","x":150,"y":1219,"w":489,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"li","role":null,"text":"Frequent urination","x":150,"y":1243,"w":489,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"li","role":null,"text":"Increased thirst","x":150,"y":1267,"w":489,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"li","role":null,"text":"Increased appetite","x":150,"y":1291,"w":489,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Other signs may include the following:8","x":130,"y":1327,"w":509,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"li","role":null,"text":"Blurred vision","x":150,"y":1355,"w":489,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"li","role":null,"text":"Frequent infections or wounds that heal slowly","x":150,"y":1379,"w":489,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"li","role":null,"text":"Weight loss - even with increased food intake (type 1 diabetes)","x":150,"y":1403,"w":489,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"li","role":null,"text":"Tingling, pain or numbness in the hands or feet (type 2 diabetes)","x":150,"y":1427,"w":489,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":130,"y":1523,"w":575,"h":280,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[863,420],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes/_jcr_content/root/container/container_285268105_/teaser.coreimg.80.1920.jpeg/1724988…"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":"h4","text":"Diagnosis","x":735,"y":1523,"w":119,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Diabetes mellitus can be diagnosed on the basis of blood glucose levels. A fast…","x":735,"y":1573,"w":575,"h":96,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":4},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"As untreated diabetes mellitus can lead to serious complications, early diagnos…","x":735,"y":1669,"w":575,"h":48,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":735,"y":1863,"w":575,"h":280,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[773,376],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes/_jcr_content/root/container/container_285268105__903592286/teaser.coreimg.80.1920.jp…"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":"h4","text":"Treatment","x":130,"y":1863,"w":121,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"The Swiss Society of Endocrinology and Diabetology (SGED) recommends a change i…","x":130,"y":1913,"w":575,"h":168,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":7},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Initial medical treatment should therefore consist of a combination of a biguan…","x":130,"y":2081,"w":575,"h":48,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"receptor agonist. If this initial two-fold combination is not sufficient, a tri…","x":130,"y":2143,"w":1180,"h":72,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":3},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"GLP-1: glucagon-like peptide-1; HbA1c: haemoglobin A1c; SGLT: sodium-dependent …","x":130,"y":2255,"w":1180,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"References:","x":130,"y":2291,"w":1180,"h":20,"fontFamily":"Inter-Bold","fontSize":12,"lineHeight":20,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"Federal Office of Public Health. Diseases at a glance, diabetes. Available onli…","x":150,"y":2331,"w":1160,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"https://www.bag.admin.ch/de/diabetes","x":622,"y":2333,"w":225,"h":15,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1,"href":"https://www.bag.admin.ch/de/diabetes"},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"WHO Factsheet Diabetes. Available online at: https://www.who.int/news-room/fact…","x":150,"y":2351,"w":1160,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"https://www.who.int/news-room/fact-sheets/detail/diabetes","x":411,"y":2353,"w":348,"h":15,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1,"href":"https://www.who.int/news-room/fact-sheets/detail/diabetes"},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"Thomas MG, et al. Diabetic kidney disease. Nat Rev Dis Primers. 2015 Jul 30;1:1…","x":150,"y":2371,"w":1160,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"Nichols GA, et al. Congestive heart failure in type 2 diabetes: prevalence, inc…","x":150,"y":2391,"w":1160,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"Fletcher B, Gulanick M, Lamendola C. Risk factors for type 2 diabetes mellitus.…","x":150,"y":2411,"w":1160,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"Global Burden of Disease Collaborative Network. Global Burden of Disease Study …","x":150,"y":2431,"w":1160,"h":40,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":2},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"https://vizhub.healthdata.org/gbd-results/","x":150,"y":2433,"w":1143,"h":35,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":2,"href":"https://vizhub.healthdata.org/gbd-results/"},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"Alam S, et al. Diabetes Mellitus: lnsights from Epidemiology, Biochemistry, Ris…","x":150,"y":2471,"w":1160,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"Good to Know: Diabetes Symptoms and Tests. Clin Diabetes. 2020 Jan;38(1):108.","x":150,"y":2491,"w":1160,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"EISayed NA, et al. on behalf of the American Diabetes Association. 2. Classific…","x":150,"y":2511,"w":1160,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"Recommendations of the Swiss Society of Endocrinology and Diabetology (SGED/SSE…","x":150,"y":2531,"w":1160,"h":40,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":2},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"https://www.sgedssed.ch/SgedSsed/fileadmin/6_Diabetologie/61_Empfehlungen_Facha…","x":150,"y":2553,"w":812,"h":15,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1,"href":"https://www.sgedssed.ch/SgedSsed/fileadmin/6_Diabetologie/61_Empfehlungen_Facharzt/SGED-SSED_long_Recommendations_2023_en.pdf"},
+  {"section":6,"region":"main","kind":"text","tag":"li","role":null,"text":"Davies MJ, et al. Management of Hyperglycemia in Type 2 Diabetes, 2022. A Conse…","x":150,"y":2571,"w":1160,"h":40,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":2},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Healthcare professionals may request the referenced publications from AstraZene…","x":130,"y":2639,"w":1180,"h":20,"fontFamily":"Inter-Medium","fontSize":12,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Useful product information","x":130,"y":2715,"w":1180,"h":40,"fontFamily":"Lexia","fontSize":36,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(131, 0, 81)","lines":1},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"We apply our broad expertise in the areas of research and development throughou…","x":130,"y":2795,"w":575,"h":72,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":3},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"Discover now","x":130,"y":2883,"w":140,"h":42,"fontFamily":"Inter-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/en/startseite/produkte.html#tabs-f628d3cc6a-item-7198d790f2-tab"}
+ ]
+}

@@ -1,0 +1,206 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-onkologie-lungenkrebs-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-onkologie-lungenkrebs-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3506,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 33129,
+  "pct": 0.37,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-onkologie-lungenkrebs-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.4
+    },
+    {
+      "y0": 3500,
+      "y1": 3506,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.1,
+    "differingPixels": 8978,
+    "compared": {
+      "width": 2560,
+      "height": 3507,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2531,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 3500,
+        "y1": 3507,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-onkologie-lungenkrebs-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 35,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "733a50e136263826",
+      "options": "44b96d6b6e68b380",
+      "reference": "0ed443c4581d431c",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "3ef7a861caa79deb",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "63952591374171b3",
+      "shared code": "9fd3c26de61c587e",
+      "block approval-code": "a69c9e404766a707",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block feature-card-trio": "d7145fe488044610",
+      "block media-text-row": "ea179ec0412e19f0",
+      "block page-hero": "34e1c1ef1cbe486b",
+      "block product-info-cta-band": "d111e2fe1e258608",
+      "block references": "b60bb0b527264b95",
+      "block social-actions": "4190da65d660eb7d"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 111,
+          "controls": 28,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 14,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T11:58:28.067Z"
+  }
+}

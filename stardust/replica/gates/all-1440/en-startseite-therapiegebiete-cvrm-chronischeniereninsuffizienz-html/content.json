@@ -1,0 +1,5293 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T11:15:28.030Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+  "at": "2026-12-10T11:15:27.950Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3922,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-05c981a58a > a.cmp-image__link",
+    "x": 130,
+    "y": 59,
+    "w": 120,
+    "h": 17,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-05c981a58a > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.cmp-megamenu__item.cmp-megamenu__item--level-0 > div.cmp-megamenu__content > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 130,
+    "y": 91,
+    "w": 41,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 201,
+    "y": 91,
+    "w": 94,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 325,
+    "y": 91,
+    "w": 46,
+    "h": 17,
+    "text": "cvrm",
+    "href": "/en/startseite/therapiegebiete/cvrm.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item.cmp-breadcrumb__item--active > span.cmp-breadcrumb--current-pagelink",
+    "x": 401,
+    "y": 91,
+    "w": 148,
+    "h": 17,
+    "text": "Chronic kidney disease"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-e27af8e039 > img.cmp-image__image.cmp-image--desktop",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 251,
+    "text": "banner representing ckd",
+    "file": "chronic-kidney-disease-banner"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-e27af8e039 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "chronic kidney disease"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "text": "Chronic kidney disease"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-f7f3d5b49c > h2.cmp-title__text.cmp-title__text--h2",
+    "x": 130,
+    "y": 405,
+    "w": 1180,
+    "h": 100,
+    "level": 2,
+    "text": "the most important information on chronic kidney disease"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-f7f3d5b49c > h2.cmp-title__text.cmp-title__text--h2 > span",
+    "x": 130,
+    "y": 402,
+    "w": 1050,
+    "h": 106,
+    "text": "The most important information on chronic kidney disease"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-7406948812 > p",
+    "x": 130,
+    "y": 553,
+    "w": 1180,
+    "h": 96,
+    "text": ", characterised by structural and functional changes in the kidney. Worldwide, m"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-7406948812 > p",
+    "x": 130,
+    "y": 649,
+    "w": 1180,
+    "h": 48,
+    "text": "CKD can be triggered by numerous causes, but is often a consequence of diabetes "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-7406948812 > p",
+    "x": 130,
+    "y": 697,
+    "w": 1180,
+    "h": 48,
+    "text": "A deterioration of one disease appears to accelerate the onset and progression o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-7406948812 > p",
+    "x": 130,
+    "y": 745,
+    "w": 1180,
+    "h": 48,
+    "text": "As the disease progresses, chronic kidney disease can lead to . At this stage of"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-d5de6494d3 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 833,
+    "w": 387,
+    "h": 156,
+    "text": "ecg representing the death mortality",
+    "file": "death-mortality"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-d5de6494d3 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 270,
+    "y": 1013,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 270,
+    "y": 1013,
+    "w": 107,
+    "h": 34,
+    "text": "Mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 154,
+    "y": 1063,
+    "w": 339,
+    "h": 48,
+    "text": "CKD causes 1.2 million deaths worldwide every year"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-77d3e3e2ea > img.cmp-image__image.cmp-image--desktop",
+    "x": 527,
+    "y": 833,
+    "w": 387,
+    "h": 162,
+    "text": "image highlighting internal organs regarding secondary disea",
+    "file": "secondary-disease-development"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-77d3e3e2ea > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 610,
+    "y": 1019,
+    "w": 221,
+    "h": 34,
+    "level": 4,
+    "text": "secondary disease"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 610,
+    "y": 1019,
+    "w": 221,
+    "h": 34,
+    "text": "Secondary disease"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 551,
+    "y": 1069,
+    "w": 339,
+    "h": 48,
+    "text": "Approximately 1 in 3 adults with diabetes and 1 in 5 with hypertension develop C"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-0ed6054027 > img.cmp-image__image.cmp-image--desktop",
+    "x": 923,
+    "y": 833,
+    "w": 387,
+    "h": 157,
+    "text": "kidney icon representing the early ckd detection",
+    "file": "kidney-icon-representing-the-early-detec"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-0ed6054027 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 947,
+    "y": 1013,
+    "w": 339,
+    "h": 68,
+    "level": 4,
+    "text": "importance of early detection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 947,
+    "y": 1013,
+    "w": 339,
+    "h": 68,
+    "text": "Importance of early detection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 947,
+    "y": 1097,
+    "w": 339,
+    "h": 72,
+    "text": "Early diagnosis of CKD and adequate management can delay dialysis in patients wi"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-d38aa06f6d > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 1273,
+    "w": 575,
+    "h": 280,
+    "text": "ckd-symptoms-representing-graphics.jpg",
+    "file": "ckd-symptoms-representing-graphics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-d38aa06f6d > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 1273,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 1273,
+    "w": 126,
+    "h": 34,
+    "text": "Symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1323,
+    "w": 575,
+    "h": 24,
+    "text": "Many patients are asymptomatic or have non-specific symptoms."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1347,
+    "w": 575,
+    "h": 72,
+    "text": "According to KDIGO (international guideline for improving the global CKD situati"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1423,
+    "w": 555,
+    "h": 24,
+    "text": "Fatigue (70% of patients)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1447,
+    "w": 555,
+    "h": 24,
+    "text": "Poor mobility (56%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1471,
+    "w": 555,
+    "h": 24,
+    "text": "Bone and joint pain (55%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1495,
+    "w": 555,
+    "h": 24,
+    "text": "Drowsiness (53%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1519,
+    "w": 555,
+    "h": 24,
+    "text": "Pain (53%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1543,
+    "w": 555,
+    "h": 24,
+    "text": "Poor sleep (49%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1567,
+    "w": 555,
+    "h": 24,
+    "text": "Sexual dysfunction (48%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1591,
+    "w": 555,
+    "h": 24,
+    "text": "Muscle cramps (46%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1615,
+    "w": 555,
+    "h": 24,
+    "text": "Heartburn (46%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1639,
+    "w": 555,
+    "h": 24,
+    "text": "Itching (46%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1663,
+    "w": 555,
+    "h": 24,
+    "text": "Swollen legs (45%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1687,
+    "w": 555,
+    "h": 24,
+    "text": "Shortness of breath (42%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1711,
+    "w": 555,
+    "h": 24,
+    "text": "Decreased appetite (42%)"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-74fb1f04e7 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 1807,
+    "w": 575,
+    "h": 280,
+    "text": "graphics representing ckd diagnosis",
+    "file": "ckd-diagnosis-representing-graphics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-74fb1f04e7 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 735,
+    "y": 1807,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 735,
+    "y": 1807,
+    "w": 119,
+    "h": 34,
+    "text": "Diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 1857,
+    "w": 575,
+    "h": 72,
+    "text": "Chronic kidney disease is defined as “abnormalities of renal structure or functi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 1929,
+    "w": 575,
+    "h": 24,
+    "text": "Important laboratory parameters for the diagnosis are:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 755,
+    "y": 1957,
+    "w": 555,
+    "h": 48,
+    "text": "Urine albumin-creatinine ratio; a measure of albuminuria and renal permeability;"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 755,
+    "y": 2005,
+    "w": 555,
+    "h": 48,
+    "text": "estimated glomerular filtration rate; a measure of the filtration capacity of th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--t-space-0 > div#text-357b46e86b > p",
+    "x": 130,
+    "y": 2087,
+    "w": 1180,
+    "h": 24,
+    "text": "If at least one of the two criteria is present for more than 3 months, the diagn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1d899c1d98 > ul > li",
+    "x": 150,
+    "y": 2131,
+    "w": 1160,
+    "h": 24,
+    "text": "eGFR < 60 ml/min/1.73 m or"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1d899c1d98 > ul > li",
+    "x": 150,
+    "y": 2155,
+    "w": 1160,
+    "h": 24,
+    "text": "ACR ≥ 30 mg/g (3 mg/mmol)."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-1d899c1d98 > p",
+    "x": 130,
+    "y": 2191,
+    "w": 1180,
+    "h": 72,
+    "text": "The is often or only once the symptoms are serious. Patients with should therefo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-3289def519 > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 2323,
+    "w": 575,
+    "h": 280,
+    "text": "graphics representing ckd treatment",
+    "file": "ckd-treatment-representing-graphics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-3289def519 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 2323,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 2323,
+    "w": 121,
+    "h": 34,
+    "text": "Treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2373,
+    "w": 575,
+    "h": 96,
+    "text": "Therapeutic goals in the treatment of chronic kidney disease are, on the one han"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2469,
+    "w": 575,
+    "h": 96,
+    "text": "Preservation of renal function can be achieved with non-pharmacological strategi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2565,
+    "w": 575,
+    "h": 24,
+    "text": "Pharmacological therapies that alter intrarenal haemodynamics (e.g."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-6e397f18c2 > p",
+    "x": 130,
+    "y": 2604,
+    "w": 1180,
+    "h": 72,
+    "text": "modulators of renin-angiotensin-aldosterone metabolism and SGLT2-inhibitors) can"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-6e397f18c2 > p",
+    "x": 130,
+    "y": 2676,
+    "w": 1180,
+    "h": 48,
+    "text": "In the end-stage of kidney failure, renal replacement therapy, either in the for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-d7c37ea6fb > p",
+    "x": 130,
+    "y": 2764,
+    "w": 1180,
+    "h": 40,
+    "text": "albumin-creatinine ratio; chronic kidney disease; estimated glomerular filtratio"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-2e12ded96a > p > b",
+    "x": 130,
+    "y": 2822,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 2860,
+    "w": 1160,
+    "h": 20,
+    "text": "Kalantar-Zadeh K, et al. Chronic kidney disease. Lancet. 2021 Aug 28;398(10302):"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 2880,
+    "w": 1160,
+    "h": 20,
+    "text": "Kovesdy CP. Epidemiology of chronic kidney disease: an update 2022. Kidney Int S"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 2900,
+    "w": 1160,
+    "h": 40,
+    "text": "Mark P., et al. Global, regional, and national burden of chronic kidney disease "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 2940,
+    "w": 1160,
+    "h": 40,
+    "text": "Foreman KJ, et al. Forecasting life expectancy, years of life lost, and all-caus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 2980,
+    "w": 1160,
+    "h": 20,
+    "text": "Senanayake S, et al. Symptom burden in chronic kidney disease; a population base"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 3000,
+    "w": 1160,
+    "h": 40,
+    "text": "Centers for Disease Control and Prevention (CDC). Diabetes and Chronic Kidney Di"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 770,
+    "y": 3002,
+    "w": 411,
+    "h": 15,
+    "text": "https:ttwww.cdc.gov/diabetes/managing/diabetes-kidney-disease.html",
+    "href": "/diabetes/managing/diabetes-kidney-disease.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 3040,
+    "w": 1160,
+    "h": 20,
+    "text": "House AA, et al. Heart failure in chronic kidney disease: conclusions from a Kid"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 3060,
+    "w": 1160,
+    "h": 20,
+    "text": "Dhingra R et al. Chronic kidney disease and the risk of heart failure in men. Ci"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 3080,
+    "w": 1160,
+    "h": 20,
+    "text": "Bello AK, et al. Complications of chronic kidney disease: current state, knowled"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 3100,
+    "w": 1160,
+    "h": 20,
+    "text": "Hirst JA, et al. Prevalence of chronic kidney disease in the community using dat"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 3120,
+    "w": 1160,
+    "h": 20,
+    "text": "Jaeckel E et al. Früh entdecken, früh behandeln - Einsatz von SGLT-2i zur Therap"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 3140,
+    "w": 1160,
+    "h": 20,
+    "text": "Webster AC, et al. Chronic Kidney Disease. Lancet. 2017 Mar 25;389(10075):1238-1"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-59cfd4b992 > ol > li",
+    "x": 150,
+    "y": 3160,
+    "w": 1160,
+    "h": 40,
+    "text": "Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Cli"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-b961d980fe > p",
+    "x": 130,
+    "y": 3232,
+    "w": 1180,
+    "h": 20,
+    "text": "Healthcare professionals may request the referenced publications from AstraZenec"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--mobile-center > div#title-9b5e72ffab > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 3308,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-9b5e72ffab > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 3306,
+    "w": 439,
+    "h": 43,
+    "text": "Useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 3388,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 130,
+    "y": 3476,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#vivo-id-wrap > p",
+    "x": 1059,
+    "y": 3858,
+    "w": 251,
+    "h": 24,
+    "text": "CH-12901 Revision date 05/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-af2899e61c > a.cmp-image__link",
+    "x": 130,
+    "y": 3623,
+    "w": 165,
+    "h": 20,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-af2899e61c > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 3599,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-64c18f9b11 > p",
+    "x": 130,
+    "y": 3655,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a.CookieReportsLink",
+    "x": 571,
+    "y": 3601,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3649,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3697,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3745,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3601,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3649,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3697,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 160,
+    "controls": 22,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+  "at": "2026-12-10T11:15:25.144Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3902,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "text": "our medicines"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "label": "trigger",
+    "value": "our medicines",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "text": "therapeutic areas"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "label": "trigger",
+    "value": "therapeutic areas",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "enter search term"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "enter search term",
+    "value": "enter search term",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 315,
+    "y": 91,
+    "w": 43,
+    "h": 17,
+    "text": "cvrm",
+    "href": "/en/startseite/therapiegebiete/cvrm.html"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 387,
+    "y": 86,
+    "w": 148,
+    "h": 28,
+    "label": "current",
+    "value": "chronic kidney disease",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 387,
+    "y": 86,
+    "w": 148,
+    "h": 28,
+    "text": "Chronic kidney disease"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 251,
+    "text": "banner representing ckd",
+    "file": "media_163a95fd56642f2797e7f2406b6159cd20"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#chronic-kidney-disease",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "chronic kidney disease"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > h2#the-most-important-information-on-chronic-kidney-disease",
+    "x": 130,
+    "y": 405,
+    "w": 1180,
+    "h": 100,
+    "level": 2,
+    "text": "the most important information on chronic kidney disease"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-like > div.social-actions-button",
+    "x": 1182,
+    "y": 505,
+    "w": 36,
+    "h": 32,
+    "text": "like"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-share > div.social-actions-button",
+    "x": 1274,
+    "y": 505,
+    "w": 36,
+    "h": 32,
+    "text": "share"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-save > div.social-actions-button",
+    "x": 1228,
+    "y": 505,
+    "w": 36,
+    "h": 32,
+    "text": "save"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 553,
+    "w": 1180,
+    "h": 96,
+    "text": ", characterised by structural and functional changes in the kidney. Worldwide, m"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 649,
+    "w": 1180,
+    "h": 48,
+    "text": "CKD can be triggered by numerous causes, but is often a consequence of diabetes "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 697,
+    "w": 1180,
+    "h": 48,
+    "text": "A deterioration of one disease appears to accelerate the onset and progression o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 745,
+    "w": 1180,
+    "h": 48,
+    "text": "As the disease progresses, chronic kidney disease can lead to . At this stage of"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 833,
+    "w": 387,
+    "h": 156,
+    "text": "ecg representing the death mortality",
+    "file": "media_1cc42ae245f20dd9b6de11d720459c9aaf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#mortality",
+    "x": 270,
+    "y": 1013,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 154,
+    "y": 1063,
+    "w": 339,
+    "h": 48,
+    "text": "CKD causes 1.2 million deaths worldwide every year"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 527,
+    "y": 833,
+    "w": 387,
+    "h": 162,
+    "text": "image highlighting internal organs regarding secondary disea",
+    "file": "media_184207d3808f2ff23a9fc753dfc1102dd5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#secondary-disease",
+    "x": 610,
+    "y": 1019,
+    "w": 221,
+    "h": 34,
+    "level": 4,
+    "text": "secondary disease"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 551,
+    "y": 1069,
+    "w": 339,
+    "h": 48,
+    "text": "Approximately 1 in 3 adults with diabetes and 1 in 5 with hypertension develop C"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 923,
+    "y": 833,
+    "w": 387,
+    "h": 157,
+    "text": "kidney icon representing the early ckd detection",
+    "file": "media_15083d64c8c1c994a8a3b42b0628cc730f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#importance-of-early-detection",
+    "x": 947,
+    "y": 1013,
+    "w": 339,
+    "h": 68,
+    "level": 4,
+    "text": "importance of early detection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 947,
+    "y": 1097,
+    "w": 339,
+    "h": 72,
+    "text": "Early diagnosis of CKD and adequate management can delay dialysis in patients wi"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 1273,
+    "w": 575,
+    "h": 280,
+    "text": "ckd-symptoms-representing-graphics.jpg",
+    "file": "media_149e0a1f4ba750d287a36ce0cd185d50f5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#symptoms",
+    "x": 130,
+    "y": 1273,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1323,
+    "w": 575,
+    "h": 24,
+    "text": "Many patients are asymptomatic or have non-specific symptoms."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1347,
+    "w": 575,
+    "h": 72,
+    "text": "According to KDIGO (international guideline for improving the global CKD situati"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1423,
+    "w": 555,
+    "h": 24,
+    "text": "Fatigue (70% of patients)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1447,
+    "w": 555,
+    "h": 24,
+    "text": "Poor mobility (56%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1471,
+    "w": 555,
+    "h": 24,
+    "text": "Bone and joint pain (55%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1495,
+    "w": 555,
+    "h": 24,
+    "text": "Drowsiness (53%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1519,
+    "w": 555,
+    "h": 24,
+    "text": "Pain (53%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1543,
+    "w": 555,
+    "h": 24,
+    "text": "Poor sleep (49%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1567,
+    "w": 555,
+    "h": 24,
+    "text": "Sexual dysfunction (48%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1591,
+    "w": 555,
+    "h": 24,
+    "text": "Muscle cramps (46%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1615,
+    "w": 555,
+    "h": 24,
+    "text": "Heartburn (46%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1639,
+    "w": 555,
+    "h": 24,
+    "text": "Itching (46%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1663,
+    "w": 555,
+    "h": 24,
+    "text": "Swollen legs (45%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1687,
+    "w": 555,
+    "h": 24,
+    "text": "Shortness of breath (42%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1711,
+    "w": 555,
+    "h": 24,
+    "text": "Decreased appetite (42%)"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 1807,
+    "w": 575,
+    "h": 280,
+    "text": "graphics representing ckd diagnosis",
+    "file": "media_17f0bea02e698a47f70fcf1f75097fa03a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#diagnosis",
+    "x": 735,
+    "y": 1807,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 1857,
+    "w": 575,
+    "h": 72,
+    "text": "Chronic kidney disease is defined as “abnormalities of renal structure or functi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 1929,
+    "w": 575,
+    "h": 24,
+    "text": "Important laboratory parameters for the diagnosis are:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 755,
+    "y": 1957,
+    "w": 555,
+    "h": 48,
+    "text": "Urine albumin-creatinine ratio; a measure of albuminuria and renal permeability;"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 755,
+    "y": 2005,
+    "w": 555,
+    "h": 48,
+    "text": "estimated glomerular filtration rate; a measure of the filtration capacity of th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.desktop-space > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2087,
+    "w": 1180,
+    "h": 24,
+    "text": "If at least one of the two criteria is present for more than 3 months, the diagn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2115,
+    "w": 1160,
+    "h": 24,
+    "text": "eGFR < 60 ml/min/1.73 m or"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2139,
+    "w": 1160,
+    "h": 24,
+    "text": "ACR ≥ 30 mg/g (3 mg/mmol)."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.desktop-space > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2175,
+    "w": 1180,
+    "h": 72,
+    "text": "The is often or only once the symptoms are serious. Patients with should therefo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 2307,
+    "w": 575,
+    "h": 280,
+    "text": "graphics representing ckd treatment",
+    "file": "media_15bf3fc653be0a7599a4d788624f1b93a0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#treatment",
+    "x": 130,
+    "y": 2307,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2357,
+    "w": 575,
+    "h": 96,
+    "text": "Therapeutic goals in the treatment of chronic kidney disease are, on the one han"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2453,
+    "w": 575,
+    "h": 96,
+    "text": "Preservation of renal function can be achieved with non-pharmacological strategi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2549,
+    "w": 575,
+    "h": 24,
+    "text": "Pharmacological therapies that alter intrarenal haemodynamics (e.g."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2588,
+    "w": 1180,
+    "h": 72,
+    "text": "modulators of renin-angiotensin-aldosterone metabolism and SGLT2-inhibitors) can"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2660,
+    "w": 1180,
+    "h": 48,
+    "text": "In the end-stage of kidney failure, renal replacement therapy, either in the for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item.references-item-first > p",
+    "x": 130,
+    "y": 2748,
+    "w": 1180,
+    "h": 40,
+    "text": "albumin-creatinine ratio; chronic kidney disease; estimated glomerular filtratio"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item > p > strong",
+    "x": 130,
+    "y": 2806,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2844,
+    "w": 1160,
+    "h": 20,
+    "text": "Kalantar-Zadeh K, et al. Chronic kidney disease. Lancet. 2021 Aug 28;398(10302):"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2864,
+    "w": 1160,
+    "h": 20,
+    "text": "Kovesdy CP. Epidemiology of chronic kidney disease: an update 2022. Kidney Int S"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2884,
+    "w": 1160,
+    "h": 40,
+    "text": "Mark P., et al. Global, regional, and national burden of chronic kidney disease "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2924,
+    "w": 1160,
+    "h": 40,
+    "text": "Foreman KJ, et al. Forecasting life expectancy, years of life lost, and all-caus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2964,
+    "w": 1160,
+    "h": 20,
+    "text": "Senanayake S, et al. Symptom burden in chronic kidney disease; a population base"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2984,
+    "w": 1160,
+    "h": 40,
+    "text": "Centers for Disease Control and Prevention (CDC). Diabetes and Chronic Kidney[MS"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 770,
+    "y": 2986,
+    "w": 411,
+    "h": 15,
+    "text": "https:ttwww.cdc.gov/diabetes/managing/diabetes-kidney-disease.html",
+    "href": "/diabetes/managing/diabetes-kidney-disease.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3024,
+    "w": 1160,
+    "h": 20,
+    "text": "House AA, et al. Heart failure in chronic kidney disease: conclusions from a Kid"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3044,
+    "w": 1160,
+    "h": 20,
+    "text": "Dhingra R et al. Chronic kidney disease and the risk of heart failure in men. Ci"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3064,
+    "w": 1160,
+    "h": 20,
+    "text": "Bello AK, et al. Complications of chronic kidney disease: current state, knowled"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3084,
+    "w": 1160,
+    "h": 20,
+    "text": "Hirst JA, et al. Prevalence of chronic kidney disease in the community using dat"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3104,
+    "w": 1160,
+    "h": 20,
+    "text": "Jaeckel E et al. Früh entdecken, früh behandeln - Einsatz von SGLT-2i zur Therap"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3124,
+    "w": 1160,
+    "h": 20,
+    "text": "Webster AC, et al. Chronic Kidney Disease. Lancet. 2017 Mar 25;389(10075):1238-1"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3144,
+    "w": 1160,
+    "h": 40,
+    "text": "Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Cli"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item > p",
+    "x": 130,
+    "y": 3212,
+    "w": 1180,
+    "h": 20,
+    "text": "Healthcare professionals may request the referenced publications from AstraZenec"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title-center.section > div.default-content-wrapper > h3#useful-product-information",
+    "x": 130,
+    "y": 3288,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-content > div.cta-band-description > p",
+    "x": 130,
+    "y": 3368,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-action > p.button-wrapper > a.button.primary",
+    "x": 130,
+    "y": 3456,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.approval-code.block > div.approval-code-text > p",
+    "x": 1059,
+    "y": 3838,
+    "w": 251,
+    "h": 24,
+    "text": "CH-12901 Revision date 05/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 130,
+    "y": 3579,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 3579,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 130,
+    "y": 3636,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3581,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3629,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3677,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3725,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3581,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3629,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3677,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 160,
+    "controls": 26,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 53,
+    "textHidden": 0,
+    "image": 7,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"chronic kidney disease\" (y 209) has no origin heading",
+   "text": "chronic kidney disease"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"the most important information on chronic kidney disease\" (y 405) has no origin heading",
+   "text": "the most important information on chronic kidney disease"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"useful product information\" (y 3288) has no origin heading",
+   "text": "useful product information"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"home\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "home"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"therapy areas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "therapy areas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"cvrm\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "cvrm"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"like\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "like"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"share\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "share"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"save\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "save"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https:ttwww.cdc.gov/diabetes/managing/diabetes-kidney-disease.html\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https:ttwww.cdc.gov/diabetes/managing/diabetes-kidney-disease.html"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"discover now\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "discover now"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 53 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 53,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 7 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 7,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 8,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 13,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 201,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 325,
+    "y": 91,
+    "w": 43,
+    "h": 17
+   },
+   {
+    "x": 401,
+    "y": 91,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 592,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 402,
+    "w": 1050,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 452,
+    "w": 157,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 555,
+    "w": 425,
+    "h": 20
+   },
+   {
+    "x": 555,
+    "y": 555,
+    "w": 498,
+    "h": 20
+   },
+   {
+    "x": 1053,
+    "y": 554,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 1058,
+    "y": 555,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 1233,
+    "y": 555,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 579,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 244,
+    "y": 579,
+    "w": 471,
+    "h": 20
+   },
+   {
+    "x": 715,
+    "y": 578,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 730,
+    "y": 579,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 1285,
+    "y": 578,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 603,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 164,
+    "y": 603,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 270,
+    "y": 603,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 365,
+    "y": 603,
+    "w": 342,
+    "h": 20
+   },
+   {
+    "x": 707,
+    "y": 603,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 958,
+    "y": 603,
+    "w": 334,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 627,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 627,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 265,
+    "y": 626,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 651,
+    "w": 831,
+    "h": 20
+   },
+   {
+    "x": 961,
+    "y": 650,
+    "w": 17,
+    "h": 12
+   },
+   {
+    "x": 978,
+    "y": 651,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 675,
+    "w": 390,
+    "h": 20
+   },
+   {
+    "x": 520,
+    "y": 675,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 524,
+    "y": 674,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 699,
+    "w": 345,
+    "h": 20
+   },
+   {
+    "x": 475,
+    "y": 699,
+    "w": 760,
+    "h": 20
+   },
+   {
+    "x": 1236,
+    "y": 698,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1242,
+    "y": 699,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 723,
+    "w": 187,
+    "h": 20
+   },
+   {
+    "x": 317,
+    "y": 723,
+    "w": 486,
+    "h": 20
+   },
+   {
+    "x": 804,
+    "y": 723,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 808,
+    "y": 722,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 747,
+    "w": 474,
+    "h": 20
+   },
+   {
+    "x": 604,
+    "y": 747,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 887,
+    "y": 747,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 891,
+    "y": 746,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 897,
+    "y": 747,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 1117,
+    "y": 747,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 1181,
+    "y": 747,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 771,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 400,
+    "y": 770,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 270,
+    "y": 1014,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 169,
+    "y": 1065,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 278,
+    "y": 1089,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 358,
+    "y": 1089,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 610,
+    "y": 1020,
+    "w": 221,
+    "h": 32
+   },
+   {
+    "x": 565,
+    "y": 1071,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 559,
+    "y": 1095,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 874,
+    "y": 1094,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1002,
+    "y": 1014,
+    "w": 228,
+    "h": 32
+   },
+   {
+    "x": 1063,
+    "y": 1048,
+    "w": 108,
+    "h": 32
+   },
+   {
+    "x": 976,
+    "y": 1099,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 957,
+    "y": 1123,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 1007,
+    "y": 1147,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 1217,
+    "y": 1147,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1274,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1325,
+    "w": 493,
+    "h": 20
+   },
+   {
+    "x": 623,
+    "y": 1325,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1349,
+    "w": 550,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1373,
+    "w": 558,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1397,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 188,
+    "y": 1397,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1425,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1449,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1473,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1497,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1521,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1545,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1569,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1593,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1617,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1641,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1665,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1689,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1713,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1808,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 1859,
+    "w": 542,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1883,
+    "w": 510,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1907,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 791,
+    "y": 1907,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1931,
+    "w": 411,
+    "h": 20
+   },
+   {
+    "x": 1146,
+    "y": 1931,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 755,
+    "y": 1959,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 805,
+    "y": 1959,
+    "w": 502,
+    "h": 20
+   },
+   {
+    "x": 755,
+    "y": 1983,
+    "w": 405,
+    "h": 20
+   },
+   {
+    "x": 755,
+    "y": 2007,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 801,
+    "y": 2007,
+    "w": 470,
+    "h": 20
+   },
+   {
+    "x": 755,
+    "y": 2031,
+    "w": 344,
+    "h": 20
+   },
+   {
+    "x": 1099,
+    "y": 2031,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2089,
+    "w": 773,
+    "h": 20
+   },
+   {
+    "x": 903,
+    "y": 2089,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2133,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 339,
+    "y": 2133,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 345,
+    "y": 2133,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2157,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2193,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 164,
+    "y": 2193,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 298,
+    "y": 2193,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 363,
+    "y": 2193,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 473,
+    "y": 2193,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 771,
+    "y": 2193,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2217,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 233,
+    "y": 2217,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 766,
+    "y": 2217,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 976,
+    "y": 2217,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 1127,
+    "y": 2217,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2241,
+    "w": 37,
+    "h": 20
+   },
+   {
+    "x": 167,
+    "y": 2241,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2324,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2375,
+    "w": 544,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2399,
+    "w": 510,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2423,
+    "w": 562,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2447,
+    "w": 364,
+    "h": 20
+   },
+   {
+    "x": 494,
+    "y": 2447,
+    "w": 19,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2471,
+    "w": 552,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2495,
+    "w": 564,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2519,
+    "w": 461,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2543,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 233,
+    "y": 2543,
+    "w": 26,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2567,
+    "w": 519,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2606,
+    "w": 1096,
+    "h": 20
+   },
+   {
+    "x": 1226,
+    "y": 2605,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 1231,
+    "y": 2606,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2630,
+    "w": 1078,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2654,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 229,
+    "y": 2653,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2678,
+    "w": 1167,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2702,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 272,
+    "y": 2701,
+    "w": 17,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2766,
+    "w": 29,
+    "h": 15
+   },
+   {
+    "x": 159,
+    "y": 2766,
+    "w": 147,
+    "h": 15
+   },
+   {
+    "x": 306,
+    "y": 2766,
+    "w": 30,
+    "h": 15
+   },
+   {
+    "x": 335,
+    "y": 2766,
+    "w": 141,
+    "h": 15
+   },
+   {
+    "x": 476,
+    "y": 2766,
+    "w": 38,
+    "h": 15
+   },
+   {
+    "x": 514,
+    "y": 2766,
+    "w": 206,
+    "h": 15
+   },
+   {
+    "x": 720,
+    "y": 2766,
+    "w": 42,
+    "h": 15
+   },
+   {
+    "x": 762,
+    "y": 2766,
+    "w": 263,
+    "h": 15
+   },
+   {
+    "x": 1025,
+    "y": 2766,
+    "w": 45,
+    "h": 15
+   },
+   {
+    "x": 1071,
+    "y": 2766,
+    "w": 190,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2786,
+    "w": 54,
+    "h": 15
+   },
+   {
+    "x": 184,
+    "y": 2786,
+    "w": 38,
+    "h": 15
+   },
+   {
+    "x": 222,
+    "y": 2786,
+    "w": 176,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2822,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2862,
+    "w": 527,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2882,
+    "w": 661,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2902,
+    "w": 1135,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2922,
+    "w": 208,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2942,
+    "w": 1156,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2962,
+    "w": 324,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2982,
+    "w": 821,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3002,
+    "w": 459,
+    "h": 15
+   },
+   {
+    "x": 609,
+    "y": 3002,
+    "w": 33,
+    "h": 15
+   },
+   {
+    "x": 643,
+    "y": 3002,
+    "w": 127,
+    "h": 15
+   },
+   {
+    "x": 770,
+    "y": 3002,
+    "w": 411,
+    "h": 15
+   },
+   {
+    "x": 1181,
+    "y": 3002,
+    "w": 129,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3022,
+    "w": 36,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3042,
+    "w": 1116,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3062,
+    "w": 628,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3082,
+    "w": 914,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3102,
+    "w": 1127,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3122,
+    "w": 998,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3142,
+    "w": 507,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3162,
+    "w": 1096,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3182,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3234,
+    "w": 487,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3306,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 3390,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3414,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3438,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 3487,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1059,
+    "y": 3860,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3657,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3681,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3601,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3649,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3697,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3745,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3601,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3649,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3697,
+    "w": 132,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 1213,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 315,
+    "y": 91,
+    "w": 43,
+    "h": 17
+   },
+   {
+    "x": 387,
+    "y": 91,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 592,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 402,
+    "w": 1050,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 452,
+    "w": 157,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 555,
+    "w": 425,
+    "h": 20
+   },
+   {
+    "x": 555,
+    "y": 555,
+    "w": 498,
+    "h": 20
+   },
+   {
+    "x": 1053,
+    "y": 554,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 1058,
+    "y": 555,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 1233,
+    "y": 555,
+    "w": 52,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 579,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 244,
+    "y": 579,
+    "w": 471,
+    "h": 20
+   },
+   {
+    "x": 715,
+    "y": 578,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 730,
+    "y": 579,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 1285,
+    "y": 578,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 603,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 164,
+    "y": 603,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 270,
+    "y": 603,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 365,
+    "y": 603,
+    "w": 342,
+    "h": 20
+   },
+   {
+    "x": 707,
+    "y": 603,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 958,
+    "y": 603,
+    "w": 334,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 627,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 627,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 265,
+    "y": 626,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 651,
+    "w": 831,
+    "h": 20
+   },
+   {
+    "x": 961,
+    "y": 650,
+    "w": 17,
+    "h": 12
+   },
+   {
+    "x": 982,
+    "y": 651,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 675,
+    "w": 390,
+    "h": 20
+   },
+   {
+    "x": 520,
+    "y": 675,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 524,
+    "y": 674,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 699,
+    "w": 342,
+    "h": 20
+   },
+   {
+    "x": 472,
+    "y": 699,
+    "w": 765,
+    "h": 20
+   },
+   {
+    "x": 1237,
+    "y": 698,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1242,
+    "y": 699,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 723,
+    "w": 187,
+    "h": 20
+   },
+   {
+    "x": 317,
+    "y": 723,
+    "w": 486,
+    "h": 20
+   },
+   {
+    "x": 804,
+    "y": 723,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 808,
+    "y": 722,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 747,
+    "w": 474,
+    "h": 20
+   },
+   {
+    "x": 604,
+    "y": 747,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 887,
+    "y": 747,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 891,
+    "y": 746,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 897,
+    "y": 747,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 1117,
+    "y": 747,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 1177,
+    "y": 747,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 771,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 400,
+    "y": 770,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 270,
+    "y": 1014,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 169,
+    "y": 1065,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 278,
+    "y": 1089,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 358,
+    "y": 1089,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 610,
+    "y": 1020,
+    "w": 221,
+    "h": 32
+   },
+   {
+    "x": 565,
+    "y": 1071,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 559,
+    "y": 1095,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 874,
+    "y": 1094,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1002,
+    "y": 1014,
+    "w": 228,
+    "h": 32
+   },
+   {
+    "x": 1063,
+    "y": 1048,
+    "w": 108,
+    "h": 32
+   },
+   {
+    "x": 976,
+    "y": 1099,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 957,
+    "y": 1123,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 1007,
+    "y": 1147,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 1217,
+    "y": 1147,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1274,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1325,
+    "w": 493,
+    "h": 20
+   },
+   {
+    "x": 623,
+    "y": 1325,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1349,
+    "w": 550,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1373,
+    "w": 558,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1397,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 188,
+    "y": 1397,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1425,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1449,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1473,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1497,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1521,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1545,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1569,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1593,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1617,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1641,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1665,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1689,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1713,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1808,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 1859,
+    "w": 542,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1883,
+    "w": 510,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1907,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 791,
+    "y": 1907,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1931,
+    "w": 411,
+    "h": 20
+   },
+   {
+    "x": 1146,
+    "y": 1931,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 755,
+    "y": 1959,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 805,
+    "y": 1959,
+    "w": 502,
+    "h": 20
+   },
+   {
+    "x": 755,
+    "y": 1983,
+    "w": 405,
+    "h": 20
+   },
+   {
+    "x": 755,
+    "y": 2007,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 801,
+    "y": 2007,
+    "w": 470,
+    "h": 20
+   },
+   {
+    "x": 755,
+    "y": 2031,
+    "w": 344,
+    "h": 20
+   },
+   {
+    "x": 1099,
+    "y": 2031,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2089,
+    "w": 773,
+    "h": 20
+   },
+   {
+    "x": 903,
+    "y": 2089,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2117,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 339,
+    "y": 2117,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 345,
+    "y": 2117,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2141,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2177,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 164,
+    "y": 2177,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 298,
+    "y": 2177,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 363,
+    "y": 2177,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 469,
+    "y": 2177,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 771,
+    "y": 2177,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2201,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 233,
+    "y": 2201,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 766,
+    "y": 2201,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 976,
+    "y": 2201,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 1127,
+    "y": 2201,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2225,
+    "w": 37,
+    "h": 20
+   },
+   {
+    "x": 167,
+    "y": 2225,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2308,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2359,
+    "w": 544,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2383,
+    "w": 510,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2407,
+    "w": 562,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2431,
+    "w": 364,
+    "h": 20
+   },
+   {
+    "x": 494,
+    "y": 2431,
+    "w": 19,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2455,
+    "w": 552,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2479,
+    "w": 564,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2503,
+    "w": 461,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2527,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 233,
+    "y": 2527,
+    "w": 26,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2551,
+    "w": 515,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2590,
+    "w": 1096,
+    "h": 20
+   },
+   {
+    "x": 1226,
+    "y": 2589,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 1231,
+    "y": 2590,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2614,
+    "w": 1078,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2638,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 229,
+    "y": 2637,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2662,
+    "w": 1167,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2686,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 272,
+    "y": 2685,
+    "w": 17,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2750,
+    "w": 29,
+    "h": 15
+   },
+   {
+    "x": 159,
+    "y": 2750,
+    "w": 147,
+    "h": 15
+   },
+   {
+    "x": 306,
+    "y": 2750,
+    "w": 30,
+    "h": 15
+   },
+   {
+    "x": 335,
+    "y": 2750,
+    "w": 141,
+    "h": 15
+   },
+   {
+    "x": 476,
+    "y": 2750,
+    "w": 35,
+    "h": 15
+   },
+   {
+    "x": 511,
+    "y": 2750,
+    "w": 209,
+    "h": 15
+   },
+   {
+    "x": 720,
+    "y": 2750,
+    "w": 42,
+    "h": 15
+   },
+   {
+    "x": 763,
+    "y": 2750,
+    "w": 263,
+    "h": 15
+   },
+   {
+    "x": 1026,
+    "y": 2750,
+    "w": 45,
+    "h": 15
+   },
+   {
+    "x": 1071,
+    "y": 2750,
+    "w": 190,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2770,
+    "w": 54,
+    "h": 15
+   },
+   {
+    "x": 184,
+    "y": 2770,
+    "w": 38,
+    "h": 15
+   },
+   {
+    "x": 222,
+    "y": 2770,
+    "w": 176,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2806,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2846,
+    "w": 524,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2866,
+    "w": 658,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2886,
+    "w": 1135,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2906,
+    "w": 204,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2926,
+    "w": 1156,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2946,
+    "w": 321,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2966,
+    "w": 818,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2986,
+    "w": 620,
+    "h": 15
+   },
+   {
+    "x": 770,
+    "y": 2986,
+    "w": 411,
+    "h": 15
+   },
+   {
+    "x": 1181,
+    "y": 2986,
+    "w": 129,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3006,
+    "w": 33,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3026,
+    "w": 1112,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3046,
+    "w": 625,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3066,
+    "w": 911,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3086,
+    "w": 1124,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3106,
+    "w": 995,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3126,
+    "w": 504,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3146,
+    "w": 1096,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3166,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3214,
+    "w": 487,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3286,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 3370,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3394,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3418,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 3467,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1059,
+    "y": 3840,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3638,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3662,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3581,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3629,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3677,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3725,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3581,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3629,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3677,
+    "w": 132,
+    "h": 20
+   }
+  ]
+ }
+}

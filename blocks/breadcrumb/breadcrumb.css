@@ -1,0 +1,84 @@
+/* breadcrumb — source .breadcrumb .cmp-breadcrumb (sits above the page hero, outside the fixed container) */
+main > .section > div.breadcrumb-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.breadcrumb {
+  width: 100%;
+  max-width: 100%;
+  margin: auto;
+  padding: 0 16px;
+  font-family: var(--font-title);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.breadcrumb :is(ul, ol) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumb li {
+  display: inline-block;
+  margin-right: 12px;
+  padding: 6px 0;
+  vertical-align: middle;
+}
+
+.breadcrumb li[aria-current] {
+  margin-right: 0;
+  color: var(--text-color-interaction);
+}
+
+/* separator: the source's "play" glyph drawn as a triangle */
+.breadcrumb li:not([aria-current])::after {
+  content: "";
+  display: inline-block;
+  position: relative;
+  bottom: 1px;
+  width: 0;
+  height: 0;
+  margin-left: 6px;
+  border-top: 0.45em solid transparent;
+  border-bottom: 0.45em solid transparent;
+  border-left: 0.75em solid currentcolor;
+  font-size: 8px;
+}
+
+.breadcrumb a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--text-color-interaction);
+}
+
+@media (width >= 768px) {
+  .breadcrumb {
+    padding: 0 20px;
+    font-size: 14px;
+    line-height: 16px;
+  }
+
+  .breadcrumb li:not([aria-current])::after {
+    bottom: 2px;
+    font-size: 10px;
+  }
+}
+
+@media (width >= 1280px) {
+  .breadcrumb {
+    max-width: var(--content-max);
+    padding: 0;
+  }
+}
+
+/* article trails (archetype-article): intermediate levels render #A9A9A9 on live and keep it on
+   hover; Home and the current page keep the rules above */
+.breadcrumb li:not(:first-child, [aria-current]) a:any-link {
+  color: #a9a9a9;
+}

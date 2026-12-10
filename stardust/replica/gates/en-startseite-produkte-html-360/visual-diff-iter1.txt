@@ -1,0 +1,737 @@
+[live-session] waiting to pace live navigations to www.myastrazeneca.ch (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 955 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/en-startseite-produkte-html-360/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1654,
+  "textLen": 560,
+  "images": [
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "82x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-desktop.jpeg",
+    "natural": "270x46",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-mobile.jpg",
+    "natural": "360x350",
+    "rendered": "360x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mail.svg",
+    "natural": "32x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "forxiga-desktop.jpeg",
+    "natural": "218x88",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "forxiga-desktop.jpg",
+    "natural": "1164x471",
+    "rendered": "358x145",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "xigduo-desktop.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "xigduo-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "358x156",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fasenra.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "fasenra-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "saphnelo.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "saphnelo-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "symbicort.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "symbicort-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "tezspire.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "tezspire-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "trixeo.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "trixeo-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "calquence.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "calquence-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "enhertu.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "enhertu-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "imfinzi-updated-logo.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "imfinzi-updated-logo.jpg",
+    "natural": "388x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "imjudo.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "imjudo-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lynparza.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lynparza-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "tagrisso.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "tagrisso-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "truqap.jpeg",
+    "natural": "72x29",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "truqap-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "home-banner.jpeg",
+    "natural": "270x89",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "home-banner.jpg",
+    "natural": "1440x475",
+    "rendered": "360x119",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Our products",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Want to know more about our prod",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-socialFeatures__base",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-text",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-teaser__title-link",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "cmp-teaser__description",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "cmp-container--protected-cta-content",
+    "width": 221,
+    "left": 70
+   },
+   {
+    "sel": "cmp-teaser__title-link",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "cmp-teaser__description",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "cmp-text",
+    "width": 298,
+    "left": 31
+   },
+   {
+    "sel": "cmp-teaser__title-link",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-text",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1654,
+  "textLen": 557,
+  "images": [
+   {
+    "src": "az-logo.svg",
+    "natural": "82x20",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "az-logo.svg",
+    "natural": "82x20",
+    "rendered": "82x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-banner-mobile.jpg",
+    "natural": "360x350",
+    "rendered": "360x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mail.svg",
+    "natural": "32x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-forxiga-desktop-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-forxiga-desktop.jpg",
+    "natural": "1164x471",
+    "rendered": "358x145",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-xigduo-desktop-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-xigduo-mobile.jpg",
+    "natural": "360x157",
+    "rendered": "358x156",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-fasenra-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-fasenra-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-saphnelo-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-saphnelo-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-symbicort-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-symbicort-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-tezspire-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-tezspire-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-trixeo-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-trixeo-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-calquence-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-calquence-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-enhertu-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-enhertu-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-imfinzi-updated-logo-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-imfinzi-updated-logo.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-imjudo-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-imjudo-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-lynparza-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-lynparza-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-tagrisso-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-tagrisso-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-truqap-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-truqap-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-home-banner-d.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lst-home-banner.jpg",
+    "natural": "1440x475",
+    "rendered": "360x119",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "az-logo.svg",
+    "natural": "82x20",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Our products",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Want to know more about our prod",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__content",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "social-actions",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "text",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "product-card__description",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "product-card__overlay-content",
+    "width": 221,
+    "left": 70
+   },
+   {
+    "sel": "product-card__description",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "text",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "cmp-teaser__content",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "text",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ }
+}

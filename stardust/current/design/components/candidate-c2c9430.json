@@ -1,0 +1,17 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-c2c9430",
+  "title": "approval-code",
+  "properties": [
+    {
+      "name": "code",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "revision-date",
+      "type": "text",
+      "required": true
+    }
+  ]
+}

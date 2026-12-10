@@ -1,0 +1,164 @@
+{
+  "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+  "modules": [
+    "approval-code",
+    "feature-card-trio",
+    "media-text-row",
+    "page-hero",
+    "product-info-cta-band",
+    "references",
+    "social-actions"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "teaser",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "vivo"
+  ],
+  "canonShas": {
+    "header": "2066729fcf46",
+    "footer": "02bdb48985ea",
+    "css": "1345e1aec92e"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Lupus Insights and Treatment Guidance – For HCPs",
+    "description": "Access the latest information, expert perspectives, and key resources for the diagnosis and management of lupus in clinical practice.",
+    "canonical": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Lupus Insights and Treatment Guidance – For HCPs",
+    "description": "Access the latest information, expert perspectives, and key resources for the diagnosis and management of lupus in clinical practice.",
+    "mainEntityOfPage": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html"
+  },
+  "migratedAt": "2026-12-10T09:57:28Z",
+  "designSha": "ee31345ff10c",
+  "migrationJsonSha": "1aa54e8efa80",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "e5d4083e6e04",
+  "sourceProposedSha": "a7a9d8f0677e",
+  "fidelityTier": "sibling",
+  "archetypeSource": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+  "archetypeSha": "c5e8c4015f5b",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture (scripts stripped, stardust/.work/rollout/cluster-article/cap) vs preview @1440, stardust/.work/rollout/cluster-article/cdiff-en-startseite-therapiegebiete-ri-lupus-html.txt: every heading, body run, CTA+href, list and image carried; remaining reds are capture-side artefacts (h>p titles read as body without the source CSS = role upgrade, mobile crops inside links read as 16px icons); hidden social-actions popups (errorMessage, requestToSignInContent, close/Share/Save labels) not authored per archetype decision; img title attributes not carried (advisory); gate rows presence MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /en/startseite/therapiegebiete/ri/lupus)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 23,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.myastrazeneca.ch/fr/startseite/therapiegebiete/ri/lupus.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/it/startseite/therapiegebiete/ri/lupus.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wainzua.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/egpa/zusammenfassung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/asthma/indikation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/symbicort.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence/calquence-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/mibc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/ri/lupus.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/startseite/therapiegebiete/ri/lupus.html",
+  "outputPathDefault": null,
+  "sidecar": "en/startseite/therapiegebiete/ri/lupus._meta.json",
+  "driverVersion": "1"
+}

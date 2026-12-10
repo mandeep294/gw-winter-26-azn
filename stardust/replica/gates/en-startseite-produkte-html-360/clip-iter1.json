@@ -1,0 +1,429 @@
+{
+ "url": "http://localhost:8791/en-startseite-produkte-html-proposed.html",
+ "at": "2026-12-10T07:33:18.054Z",
+ "width": 360,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 2231,
+ "pageW": 360,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 2,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 2,
+  "textNodes": 40,
+  "controls": 30,
+  "total": 2
+ },
+ "findings": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 105,
+   "path": "div.tabs.tabs--list-items-fixed-width > div.tabs__tablist-wrapper > ol.tabs__tablist > li#tab-ri",
+   "text": "respiratory & immunology",
+   "clipper": "ol.tabs__tablist",
+   "rect": {
+    "l": 263,
+    "t": 546,
+    "r": 465,
+    "b": 585,
+    "w": 202,
+    "h": 39
+   },
+   "clip": {
+    "l": 0,
+    "t": 546,
+    "r": 360,
+    "b": 585,
+    "w": 360,
+    "h": 39
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 89,
+   "path": "div.tabs.tabs--list-items-fixed-width > div.tabs__tablist-wrapper > ol.tabs__tablist > li#tab-ri",
+   "text": "respiratory & immunology",
+   "clipper": "ol.tabs__tablist",
+   "rect": {
+    "l": 279,
+    "t": 556,
+    "r": 449,
+    "b": 573,
+    "w": 170,
+    "h": 17
+   },
+   "clip": {
+    "l": 0,
+    "t": 546,
+    "r": 360,
+    "b": 585,
+    "w": 360,
+    "h": 39
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL CLIPPED",
+   "cut": 30,
+   "path": "div.cmp-teaser > div.cmp-teaser__content > h2.cmp-teaser__title > a",
+   "text": "want to know more about our products?",
+   "clipper": "section.teaser.teaser--home-hero",
+   "rect": {
+    "l": 16,
+    "t": 1537,
+    "r": 344,
+    "b": 1657,
+    "w": 328,
+    "h": 120
+   },
+   "clip": {
+    "l": 0,
+    "t": 1567,
+    "r": 360,
+    "b": 1686,
+    "w": 360,
+    "h": 119
+   }
+  },
+  {
+   "kind": "CONTROL CLIPPED",
+   "cut": 29,
+   "path": "div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__action-container > a.button-primary.cmp-teaser__action-link",
+   "text": "contact us",
+   "clipper": "section.teaser.teaser--home-hero",
+   "rect": {
+    "l": 119,
+    "t": 1673,
+    "r": 241,
+    "b": 1715,
+    "w": 121,
+    "h": 42
+   },
+   "clip": {
+    "l": 0,
+    "t": 1567,
+    "r": 360,
+    "b": 1686,
+    "w": 360,
+    "h": 119
+   }
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 274,
+   "y": 8,
+   "w": 14,
+   "h": 13
+  },
+  {
+   "x": 301,
+   "y": 8,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "x": 327,
+   "y": 8,
+   "w": 10,
+   "h": 13
+  },
+  {
+   "x": 261,
+   "y": 50,
+   "w": 32,
+   "h": 15
+  },
+  {
+   "x": 16,
+   "y": 94,
+   "w": 27,
+   "h": 13
+  },
+  {
+   "x": 69,
+   "y": 94,
+   "w": 40,
+   "h": 13
+  },
+  {
+   "x": 16,
+   "y": 269,
+   "w": 215,
+   "h": 43
+  },
+  {
+   "x": 16,
+   "y": 556,
+   "w": 231,
+   "h": 17
+  },
+  {
+   "x": 279,
+   "y": 556,
+   "w": 170,
+   "h": 17
+  },
+  {
+   "x": 16,
+   "y": 627,
+   "w": 272,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 655,
+   "w": 247,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 683,
+   "w": 279,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 711,
+   "w": 302,
+   "h": 21
+  },
+  {
+   "x": 16,
+   "y": 739,
+   "w": 286,
+   "h": 21
+  },
+  {
+   "x": 131,
+   "y": 975,
+   "w": 88,
+   "h": 32
+  },
+  {
+   "x": 220,
+   "y": 980,
+   "w": 9,
+   "h": 13
+  },
+  {
+   "x": 103,
+   "y": 1026,
+   "w": 154,
+   "h": 20
+  },
+  {
+   "x": 92,
+   "y": 1050,
+   "w": 175,
+   "h": 20
+  },
+  {
+   "x": 118,
+   "y": 1074,
+   "w": 124,
+   "h": 20
+  },
+  {
+   "x": 136,
+   "y": 1123,
+   "w": 88,
+   "h": 20
+  },
+  {
+   "x": 128,
+   "y": 927,
+   "w": 88,
+   "h": 32
+  },
+  {
+   "x": 216,
+   "y": 933,
+   "w": 9,
+   "h": 13
+  },
+  {
+   "x": 101,
+   "y": 961,
+   "w": 159,
+   "h": 32
+  },
+  {
+   "x": 136,
+   "y": 1025,
+   "w": 88,
+   "h": 20
+  },
+  {
+   "x": 133,
+   "y": 1371,
+   "w": 85,
+   "h": 32
+  },
+  {
+   "x": 218,
+   "y": 1376,
+   "w": 9,
+   "h": 13
+  },
+  {
+   "x": 118,
+   "y": 1422,
+   "w": 124,
+   "h": 20
+  },
+  {
+   "x": 136,
+   "y": 1471,
+   "w": 88,
+   "h": 20
+  },
+  {
+   "x": 129,
+   "y": 1277,
+   "w": 85,
+   "h": 32
+  },
+  {
+   "x": 215,
+   "y": 1282,
+   "w": 9,
+   "h": 13
+  },
+  {
+   "x": 36,
+   "y": 1311,
+   "w": 287,
+   "h": 32
+  },
+  {
+   "x": 154,
+   "y": 1345,
+   "w": 53,
+   "h": 32
+  },
+  {
+   "x": 136,
+   "y": 1409,
+   "w": 88,
+   "h": 20
+  },
+  {
+   "x": 94,
+   "y": 1728,
+   "w": 250,
+   "h": 20
+  },
+  {
+   "x": 76,
+   "y": 1843,
+   "w": 209,
+   "h": 20
+  },
+  {
+   "x": 79,
+   "y": 1867,
+   "w": 202,
+   "h": 20
+  },
+  {
+   "x": 116,
+   "y": 1891,
+   "w": 129,
+   "h": 20
+  },
+  {
+   "x": 129,
+   "y": 1935,
+   "w": 102,
+   "h": 20
+  },
+  {
+   "x": 150,
+   "y": 1975,
+   "w": 60,
+   "h": 20
+  },
+  {
+   "x": 127,
+   "y": 2015,
+   "w": 107,
+   "h": 20
+  },
+  {
+   "x": 131,
+   "y": 2055,
+   "w": 98,
+   "h": 20
+  },
+  {
+   "x": 108,
+   "y": 2099,
+   "w": 144,
+   "h": 20
+  },
+  {
+   "x": 88,
+   "y": 2139,
+   "w": 184,
+   "h": 20
+  },
+  {
+   "x": 114,
+   "y": 2179,
+   "w": 132,
+   "h": 20
+  }
+ ],
+ "groups": [
+  {
+   "kind": "CONTROL CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "section.teaser.teaser--home-hero",
+   "path": "div.cmp-teaser > div.cmp-teaser__content > h2.cmp-teaser__title > a",
+   "text": "want to know more about our products?",
+   "cutMin": 30,
+   "cutMax": 30
+  },
+  {
+   "kind": "CONTROL CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "section.teaser.teaser--home-hero",
+   "path": "div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__action-container > a.button-primary.cmp-teaser__action-link",
+   "text": "contact us",
+   "cutMin": 29,
+   "cutMax": 29
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ol.tabs__tablist",
+   "path": "div.tabs.tabs--list-items-fixed-width > div.tabs__tablist-wrapper > ol.tabs__tablist > li#tab-ri",
+   "text": "respiratory & immunology",
+   "cutMin": 105,
+   "cutMax": 105
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ol.tabs__tablist",
+   "path": "div.tabs.tabs--list-items-fixed-width > div.tabs__tablist-wrapper > ol.tabs__tablist > li#tab-ri",
+   "text": "respiratory & immunology",
+   "cutMin": 89,
+   "cutMax": 89
+  }
+ ],
+ "tier": "chrome"
+}

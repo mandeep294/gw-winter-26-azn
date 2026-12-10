@@ -1,0 +1,4340 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T11:18:05.144Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+  "at": "2026-12-10T11:18:05.080Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3312,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-05c981a58a > a.cmp-image__link",
+    "x": 130,
+    "y": 59,
+    "w": 120,
+    "h": 17,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-05c981a58a > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.cmp-megamenu__item.cmp-megamenu__item--level-0 > div.cmp-megamenu__content > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 130,
+    "y": 91,
+    "w": 41,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 201,
+    "y": 91,
+    "w": 94,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 325,
+    "y": 91,
+    "w": 65,
+    "h": 17,
+    "text": "oncology",
+    "href": "/en/startseite/therapiegebiete/onkologie.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item.cmp-breadcrumb__item--active > span.cmp-breadcrumb--current-pagelink",
+    "x": 419,
+    "y": 91,
+    "w": 79,
+    "h": 17,
+    "text": "Lung cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-a444a6f330 > img.cmp-image__image.cmp-image--desktop",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 251,
+    "text": "",
+    "file": "banner-header"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-a444a6f330 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "lung cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "text": "Lung cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-9e1b02e9d8 > h2.cmp-title__text.cmp-title__text--h2",
+    "x": 130,
+    "y": 405,
+    "w": 1180,
+    "h": 50,
+    "level": 2,
+    "text": "the most important information on lung cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-9e1b02e9d8 > h2.cmp-title__text.cmp-title__text--h2 > span",
+    "x": 130,
+    "y": 402,
+    "w": 987,
+    "h": 56,
+    "text": "The most important information on lung cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-d2dbb7fe63 > p",
+    "x": 130,
+    "y": 503,
+    "w": 1180,
+    "h": 24,
+    "text": "and the second most commonly diagnosed cancer worldwide."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-d2dbb7fe63 > p",
+    "x": 130,
+    "y": 527,
+    "w": 1180,
+    "h": 48,
+    "text": "Lung cancer is also the second most common cancer in Switzerland, with an incide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-d2dbb7fe63 > p",
+    "x": 130,
+    "y": 575,
+    "w": 1180,
+    "h": 24,
+    "text": "The 5-year survival rate in Switzerland is 29% for men and 35% for women (absolu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-d2dbb7fe63 > p",
+    "x": 130,
+    "y": 599,
+    "w": 1180,
+    "h": 48,
+    "text": "and is responsible for around 85% of all cases. Other risk factors for the devel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-d2dbb7fe63 > p",
+    "x": 130,
+    "y": 647,
+    "w": 1180,
+    "h": 72,
+    "text": ". Around 29% of NSCLC (Non-small cell lung cancer accounts for the 80% of all lu"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-0d13a79cd7 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 759,
+    "w": 387,
+    "h": 163,
+    "text": "log in icon",
+    "file": "inzidenz-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-0d13a79cd7 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 266,
+    "y": 946,
+    "w": 114,
+    "h": 34,
+    "level": 4,
+    "text": "incidence"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 266,
+    "y": 946,
+    "w": 114,
+    "h": 34,
+    "text": "Incidence"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 154,
+    "y": 996,
+    "w": 339,
+    "h": 72,
+    "text": "With over 2.5 million new cases per year, lung cancer is the second most commonl"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-31a21101d0 > img.cmp-image__image.cmp-image--desktop",
+    "x": 527,
+    "y": 759,
+    "w": 387,
+    "h": 157,
+    "text": "log in icon",
+    "file": "mortalitat-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-31a21101d0 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 666,
+    "y": 939,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 666,
+    "y": 939,
+    "w": 107,
+    "h": 34,
+    "text": "Mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 551,
+    "y": 989,
+    "w": 339,
+    "h": 48,
+    "text": "In Switzerland, an average of around 9 people die from lung cancer every day"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-6aa572ab74 > img.cmp-image__image.cmp-image--desktop",
+    "x": 923,
+    "y": 759,
+    "w": 387,
+    "h": 157,
+    "text": "log in icon",
+    "file": "uberlebensrate-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-6aa572ab74 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 1043,
+    "y": 939,
+    "w": 148,
+    "h": 34,
+    "level": 4,
+    "text": "survival rate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 1043,
+    "y": 939,
+    "w": 148,
+    "h": 34,
+    "text": "Survival rate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 947,
+    "y": 989,
+    "w": 339,
+    "h": 48,
+    "text": "3-year survival rates for NSCLC range from 84% in stage I to 21.3% in stage IV"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-ebf1226f27 > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 1172,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "symtom-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-ebf1226f27 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 1172,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 1172,
+    "w": 126,
+    "h": 34,
+    "text": "Symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1222,
+    "w": 575,
+    "h": 24,
+    "text": "The most common symptoms of lung cancer include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1250,
+    "w": 555,
+    "h": 24,
+    "text": "Cough (approx. 50% of patients)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1274,
+    "w": 555,
+    "h": 24,
+    "text": "Shortness of breath (approx. 33-50% of patients)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1298,
+    "w": 555,
+    "h": 24,
+    "text": "Coughing up blood (haemoptysis) (approx. 25% of patients)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1322,
+    "w": 555,
+    "h": 24,
+    "text": "Recurrent pneumonia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1346,
+    "w": 555,
+    "h": 24,
+    "text": "Chest pain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1370,
+    "w": 555,
+    "h": 24,
+    "text": "Fatigue"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1394,
+    "w": 555,
+    "h": 24,
+    "text": "Weight loss"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1430,
+    "w": 575,
+    "h": 72,
+    "text": "The initial symptoms may be mild or categorised as common respiratory illnesses,"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-a0af8bc1be > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 1562,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "diagnose-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-a0af8bc1be > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 735,
+    "y": 1562,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 735,
+    "y": 1562,
+    "w": 119,
+    "h": 34,
+    "text": "Diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 1612,
+    "w": 575,
+    "h": 120,
+    "text": "The diagnosis is typically made with a CT of the chest. The diagnosis is then co"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 1732,
+    "w": 575,
+    "h": 72,
+    "text": "Once primary lung cancer has been confirmed and differentiated by pathology, tar"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-f69b76ec94 > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 1903,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "behandlung-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-f69b76ec94 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 1903,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 1903,
+    "w": 121,
+    "h": 34,
+    "text": "Treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1953,
+    "w": 575,
+    "h": 48,
+    "text": "The treatment of lung cancer depends on the type of cancer and the stage of the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2001,
+    "w": 575,
+    "h": 24,
+    "text": "Treatment may include the following:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2029,
+    "w": 555,
+    "h": 24,
+    "text": "Surgery"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2053,
+    "w": 555,
+    "h": 24,
+    "text": "Radiotherapy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2077,
+    "w": 555,
+    "h": 24,
+    "text": "Chemotherapy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2101,
+    "w": 555,
+    "h": 24,
+    "text": "Immunotherapy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2125,
+    "w": 555,
+    "h": 24,
+    "text": "Targeted therapies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2161,
+    "w": 575,
+    "h": 24,
+    "text": "Surgery is the treatment of choice if there are no contraindications and the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-7b96d6f111 > p",
+    "x": 130,
+    "y": 2185,
+    "w": 1180,
+    "h": 72,
+    "text": "tumour is resectable. Depending on the stage of the tumour, surgery is supplemen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-4c53a7906e > div",
+    "x": 130,
+    "y": 2297,
+    "w": 1180,
+    "h": 20,
+    "text": "Computed tomography; Epidermal growth factor receptor; Kirsten rat sarcoma viral"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-56863a6fc9 > div > b",
+    "x": 130,
+    "y": 2335,
+    "w": 76,
+    "h": 16,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-906ebc94dc > ol > li",
+    "x": 150,
+    "y": 2374,
+    "w": 1160,
+    "h": 20,
+    "text": "Sung H, et al. Global Cancer Statistics 2020, GLOBOCAN Estimates of lncidence an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-906ebc94dc > ol > li",
+    "x": 150,
+    "y": 2394,
+    "w": 1160,
+    "h": 40,
+    "text": "Cancer in Switzerland: key figures; Swiss Cancer League, last revised in Novembe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 2396,
+    "w": 936,
+    "h": 35,
+    "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee",
+    "href": "/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-906ebc94dc > ol > li",
+    "x": 150,
+    "y": 2434,
+    "w": 1160,
+    "h": 20,
+    "text": ". last updated 16/04/2026."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 2436,
+    "w": 367,
+    "h": 15,
+    "text": "https://www.who.int/news-room/fact-sheets/detail/lung-cancer",
+    "href": "/news-room/fact-sheets/detail/lung-cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-906ebc94dc > ol > li",
+    "x": 150,
+    "y": 2454,
+    "w": 1160,
+    "h": 20,
+    "text": "Lung cancer, Factsheet, WHO. Last revised on 26/06/2023. Available online at: . "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 602,
+    "y": 2456,
+    "w": 367,
+    "h": 15,
+    "text": "https://www.who.int/news-room/fact-sheets/detail/lung-cancer",
+    "href": "/news-room/fact-sheets/detail/lung-cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-906ebc94dc > ol > li",
+    "x": 150,
+    "y": 2474,
+    "w": 1160,
+    "h": 20,
+    "text": "de Groot P, Munden RF. Lung cancer epidemiology, risk factors, and prevention. R"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-906ebc94dc > ol > li",
+    "x": 150,
+    "y": 2494,
+    "w": 1160,
+    "h": 20,
+    "text": "Chevallier M, et al. Oncogenic driver mutations in non-small cell lung cancer: P"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-906ebc94dc > ol > li",
+    "x": 150,
+    "y": 2514,
+    "w": 1160,
+    "h": 20,
+    "text": "Zhang YL, et al. The prevalence of EGFR mutation in patients with non-small cell"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-906ebc94dc > ol > li",
+    "x": 150,
+    "y": 2534,
+    "w": 1160,
+    "h": 40,
+    "text": "Delahaye D, et al. Lung cancer survival in the era of precision medicine and imm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-906ebc94dc > ol > li",
+    "x": 150,
+    "y": 2574,
+    "w": 1160,
+    "h": 20,
+    "text": "Nasim F, et al. Lung Cancer. Med Clin North Am. 2019 May;103(3):463-473."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-79f1ba33e2 > p",
+    "x": 130,
+    "y": 2622,
+    "w": 1180,
+    "h": 20,
+    "text": "Healthcare professionals may request the referenced publications from AstraZenec"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--mobile-center > div#title-9dd838b887 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 2698,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-9dd838b887 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 2696,
+    "w": 439,
+    "h": 43,
+    "text": "Useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2778,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 130,
+    "y": 2866,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#vivo-id-wrap > p",
+    "x": 1053,
+    "y": 3248,
+    "w": 257,
+    "h": 24,
+    "text": "CH-12843-Revision date 06/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-af2899e61c > a.cmp-image__link",
+    "x": 130,
+    "y": 3013,
+    "w": 165,
+    "h": 20,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-af2899e61c > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 2989,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-64c18f9b11 > p",
+    "x": 130,
+    "y": 3045,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a.CookieReportsLink",
+    "x": 571,
+    "y": 2991,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3039,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3087,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3135,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 2991,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3039,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3087,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 109,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+  "at": "2026-12-10T11:18:02.613Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3311,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "text": "our medicines"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "label": "trigger",
+    "value": "our medicines",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "text": "therapeutic areas"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "label": "trigger",
+    "value": "therapeutic areas",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "enter search term"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "enter search term",
+    "value": "enter search term",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 315,
+    "y": 91,
+    "w": 61,
+    "h": 17,
+    "text": "oncology",
+    "href": "/en/startseite/therapiegebiete/onkologie.html"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 405,
+    "y": 86,
+    "w": 79,
+    "h": 28,
+    "label": "current",
+    "value": "lung cancer",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 405,
+    "y": 86,
+    "w": 79,
+    "h": 28,
+    "text": "Lung cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 251,
+    "text": "",
+    "file": "media_189e4e909893385a2716e39c26148e88b0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#lung-cancer",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "lung cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > h2#the-most-important-information-on-lung-cancer",
+    "x": 130,
+    "y": 405,
+    "w": 1180,
+    "h": 50,
+    "level": 2,
+    "text": "the most important information on lung cancer"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-like > div.social-actions-button",
+    "x": 1182,
+    "y": 455,
+    "w": 36,
+    "h": 32,
+    "text": "like"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-share > div.social-actions-button",
+    "x": 1274,
+    "y": 455,
+    "w": 36,
+    "h": 32,
+    "text": "share"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-save > div.social-actions-button",
+    "x": 1228,
+    "y": 455,
+    "w": 36,
+    "h": 32,
+    "text": "save"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 503,
+    "w": 1180,
+    "h": 24,
+    "text": "and the second most commonly diagnosed cancer worldwide."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 527,
+    "w": 1180,
+    "h": 48,
+    "text": "Lung cancer is also the second most common cancer in Switzerland, with an incide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 575,
+    "w": 1180,
+    "h": 24,
+    "text": "The 5-year survival rate in Switzerland is 29% for men and 35% for women (absolu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 599,
+    "w": 1180,
+    "h": 48,
+    "text": "and is responsible for around 85% of all cases. Other risk factors for the devel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 647,
+    "w": 1180,
+    "h": 72,
+    "text": ". Around 29% of NSCLC (Non-small cell lung cancer accounts for the 80% of all lu"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 759,
+    "w": 387,
+    "h": 163,
+    "text": "log in icon",
+    "file": "media_1962cd0acb82c337f610e141518353d658"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#incidence",
+    "x": 266,
+    "y": 946,
+    "w": 114,
+    "h": 34,
+    "level": 4,
+    "text": "incidence"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 154,
+    "y": 996,
+    "w": 339,
+    "h": 72,
+    "text": "With over 2.5 million new cases per year, lung cancer is the second most commonl"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 527,
+    "y": 759,
+    "w": 387,
+    "h": 157,
+    "text": "log in icon",
+    "file": "media_1eb1d0e5ad37935ea385942a4010b445c5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#mortality",
+    "x": 666,
+    "y": 939,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 551,
+    "y": 989,
+    "w": 339,
+    "h": 48,
+    "text": "In Switzerland, an average of around 9 people die from lung cancer every day"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 923,
+    "y": 759,
+    "w": 387,
+    "h": 157,
+    "text": "log in icon",
+    "file": "media_16cfba119ee53c97a7e40018d1e27a65c1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#survival-rate",
+    "x": 1043,
+    "y": 939,
+    "w": 148,
+    "h": 34,
+    "level": 4,
+    "text": "survival rate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 947,
+    "y": 989,
+    "w": 339,
+    "h": 48,
+    "text": "3-year survival rates for NSCLC range from 84% in stage I to 21.3% in stage IV"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 1172,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "media_17dd0bd718f61e4daf4ec58d2430cc62d3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#symptoms",
+    "x": 130,
+    "y": 1172,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1222,
+    "w": 575,
+    "h": 24,
+    "text": "The most common symptoms of lung cancer include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1250,
+    "w": 555,
+    "h": 24,
+    "text": "Cough (approx. 50% of patients)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1274,
+    "w": 555,
+    "h": 24,
+    "text": "Shortness of breath (approx. 33-50% of patients)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1298,
+    "w": 555,
+    "h": 24,
+    "text": "Coughing up blood (haemoptysis) (approx. 25% of patients)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1322,
+    "w": 555,
+    "h": 24,
+    "text": "Recurrent pneumonia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1346,
+    "w": 555,
+    "h": 24,
+    "text": "Chest pain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1370,
+    "w": 555,
+    "h": 24,
+    "text": "Fatigue"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1394,
+    "w": 555,
+    "h": 24,
+    "text": "Weight loss"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1430,
+    "w": 575,
+    "h": 72,
+    "text": "The initial symptoms may be mild or categorised as common respiratory illnesses,"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 1562,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "media_115733130555e66c3bc0d0b462554541c4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#diagnosis",
+    "x": 735,
+    "y": 1562,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 1612,
+    "w": 575,
+    "h": 120,
+    "text": "The diagnosis is typically made with a CT of the chest. The diagnosis is then co"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 1732,
+    "w": 575,
+    "h": 72,
+    "text": "Once primary lung cancer has been confirmed and differentiated by pathology, tar"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 1903,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "media_18e9306c95f91067f56b72ad385830c55c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#treatment",
+    "x": 130,
+    "y": 1903,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1953,
+    "w": 575,
+    "h": 48,
+    "text": "The treatment of lung cancer depends on the type of cancer and the stage of the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2001,
+    "w": 575,
+    "h": 24,
+    "text": "Treatment may include the following:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2029,
+    "w": 555,
+    "h": 24,
+    "text": "Surgery"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2053,
+    "w": 555,
+    "h": 24,
+    "text": "Radiotherapy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2077,
+    "w": 555,
+    "h": 24,
+    "text": "Chemotherapy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2101,
+    "w": 555,
+    "h": 24,
+    "text": "Immunotherapy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2125,
+    "w": 555,
+    "h": 24,
+    "text": "Targeted therapies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2161,
+    "w": 575,
+    "h": 24,
+    "text": "Surgery is the treatment of choice if there are no contraindications and the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2185,
+    "w": 1180,
+    "h": 72,
+    "text": "tumour is resectable. Depending on the stage of the tumour, surgery is supplemen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item.references-item-first > p",
+    "x": 130,
+    "y": 2297,
+    "w": 1180,
+    "h": 20,
+    "text": "Computed tomography; Epidermal growth factor receptor; Kirsten rat sarcoma viral"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item > p > strong",
+    "x": 130,
+    "y": 2335,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2373,
+    "w": 1160,
+    "h": 20,
+    "text": "Sung H, et al. Global Cancer Statistics 2020, GLOBOCAN Estimates of lncidence an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2393,
+    "w": 1160,
+    "h": 40,
+    "text": "Cancer in Switzerland: key figures; Swiss Cancer League, last revised in Novembe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 2395,
+    "w": 936,
+    "h": 35,
+    "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee",
+    "href": "/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2433,
+    "w": 1160,
+    "h": 20,
+    "text": ". last updated 16/04/2026."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 2435,
+    "w": 367,
+    "h": 15,
+    "text": "https://www.who.int/news-room/fact-sheets/detail/lung-cancer",
+    "href": "/news-room/fact-sheets/detail/lung-cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2453,
+    "w": 1160,
+    "h": 20,
+    "text": "Lung cancer, Factsheet, WHO. Last revised on 26/06/2023. Available online at: . "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 602,
+    "y": 2455,
+    "w": 367,
+    "h": 15,
+    "text": "https://www.who.int/news-room/fact-sheets/detail/lung-cancer",
+    "href": "/news-room/fact-sheets/detail/lung-cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2473,
+    "w": 1160,
+    "h": 20,
+    "text": "de Groot P, Munden RF. Lung cancer epidemiology, risk factors, and prevention. R"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2493,
+    "w": 1160,
+    "h": 20,
+    "text": "Chevallier M, et al. Oncogenic driver mutations in non-small cell lung cancer: P"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2513,
+    "w": 1160,
+    "h": 20,
+    "text": "Zhang YL, et al. The prevalence of EGFR mutation in patients with non-small cell"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2533,
+    "w": 1160,
+    "h": 40,
+    "text": "Delahaye D, et al. Lung cancer survival in the era of precision medicine and imm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2573,
+    "w": 1160,
+    "h": 20,
+    "text": "Nasim F, et al. Lung Cancer. Med Clin North Am. 2019 May;103(3):463-473."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item > p",
+    "x": 130,
+    "y": 2621,
+    "w": 1180,
+    "h": 20,
+    "text": "Healthcare professionals may request the referenced publications from AstraZenec"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title-center.section > div.default-content-wrapper > h3#useful-product-information",
+    "x": 130,
+    "y": 2697,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-content > div.cta-band-description > p",
+    "x": 130,
+    "y": 2777,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-action > p.button-wrapper > a.button.primary",
+    "x": 130,
+    "y": 2865,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.approval-code.block > div.approval-code-text > p",
+    "x": 1053,
+    "y": 3247,
+    "w": 257,
+    "h": 24,
+    "text": "CH-12843-Revision date 06/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 130,
+    "y": 2988,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 2988,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 130,
+    "y": 3045,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 2990,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3038,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3086,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3134,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 2990,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3038,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3086,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 111,
+    "controls": 28,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 7,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 42,
+    "textHidden": 0,
+    "image": 7,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"lung cancer\" (y 209) has no origin heading",
+   "text": "lung cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"the most important information on lung cancer\" (y 405) has no origin heading",
+   "text": "the most important information on lung cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"useful product information\" (y 2697) has no origin heading",
+   "text": "useful product information"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"home\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "home"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"therapy areas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "therapy areas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"oncology\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "oncology"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"like\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "like"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"share\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "share"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"save\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "save"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×2 \"https://www.who.int/news-room/fact-sheets/detail/lung-cancer\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 2,
+   "text": "https://www.who.int/news-room/fact-sheets/detail/lung-cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"discover now\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "discover now"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 42 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 42,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 7 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 7,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 10,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 14,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 201,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 325,
+    "y": 91,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 419,
+    "y": 91,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 314,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 402,
+    "w": 987,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 505,
+    "w": 508,
+    "h": 20
+   },
+   {
+    "x": 638,
+    "y": 505,
+    "w": 473,
+    "h": 20
+   },
+   {
+    "x": 1111,
+    "y": 504,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 529,
+    "w": 1148,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 553,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 196,
+    "y": 552,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 577,
+    "w": 887,
+    "h": 20
+   },
+   {
+    "x": 1017,
+    "y": 576,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 601,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 454,
+    "y": 601,
+    "w": 355,
+    "h": 20
+   },
+   {
+    "x": 809,
+    "y": 600,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 815,
+    "y": 601,
+    "w": 465,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 625,
+    "w": 605,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 624,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 741,
+    "y": 625,
+    "w": 538,
+    "h": 20
+   },
+   {
+    "x": 1278,
+    "y": 624,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 649,
+    "w": 795,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 649,
+    "w": 334,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 673,
+    "w": 370,
+    "h": 20
+   },
+   {
+    "x": 500,
+    "y": 672,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 506,
+    "y": 673,
+    "w": 460,
+    "h": 20
+   },
+   {
+    "x": 966,
+    "y": 672,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 972,
+    "y": 673,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 697,
+    "w": 1041,
+    "h": 20
+   },
+   {
+    "x": 1171,
+    "y": 696,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 266,
+    "y": 947,
+    "w": 114,
+    "h": 32
+   },
+   {
+    "x": 169,
+    "y": 998,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 164,
+    "y": 1022,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 182,
+    "y": 1046,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 458,
+    "y": 1046,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 666,
+    "y": 940,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 582,
+    "y": 991,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 565,
+    "y": 1015,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 869,
+    "y": 1015,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1043,
+    "y": 940,
+    "w": 148,
+    "h": 32
+   },
+   {
+    "x": 951,
+    "y": 991,
+    "w": 332,
+    "h": 20
+   },
+   {
+    "x": 987,
+    "y": 1015,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1173,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1224,
+    "w": 400,
+    "h": 20
+   },
+   {
+    "x": 530,
+    "y": 1224,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1252,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1276,
+    "w": 374,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1300,
+    "w": 451,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1324,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1348,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1372,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1396,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1432,
+    "w": 544,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1456,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 437,
+    "y": 1456,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 443,
+    "y": 1456,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1480,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 417,
+    "y": 1480,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1563,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 1614,
+    "w": 539,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1638,
+    "w": 483,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1662,
+    "w": 548,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1686,
+    "w": 499,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1710,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 866,
+    "y": 1710,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1734,
+    "w": 512,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1758,
+    "w": 483,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1782,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 809,
+    "y": 1782,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1904,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1955,
+    "w": 566,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1979,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2003,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 408,
+    "y": 2002,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2031,
+    "w": 59,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2055,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2079,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2103,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2127,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2163,
+    "w": 565,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2187,
+    "w": 1175,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2211,
+    "w": 1125,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2235,
+    "w": 496,
+    "h": 20
+   },
+   {
+    "x": 626,
+    "y": 2234,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2299,
+    "w": 23,
+    "h": 15
+   },
+   {
+    "x": 153,
+    "y": 2299,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 292,
+    "y": 2299,
+    "w": 38,
+    "h": 15
+   },
+   {
+    "x": 330,
+    "y": 2299,
+    "w": 197,
+    "h": 15
+   },
+   {
+    "x": 527,
+    "y": 2299,
+    "w": 39,
+    "h": 15
+   },
+   {
+    "x": 566,
+    "y": 2299,
+    "w": 203,
+    "h": 15
+   },
+   {
+    "x": 770,
+    "y": 2299,
+    "w": 48,
+    "h": 15
+   },
+   {
+    "x": 817,
+    "y": 2299,
+    "w": 158,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2335,
+    "w": 76,
+    "h": 16
+   },
+   {
+    "x": 150,
+    "y": 2376,
+    "w": 1044,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2396,
+    "w": 623,
+    "h": 15
+   },
+   {
+    "x": 773,
+    "y": 2396,
+    "w": 313,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2416,
+    "w": 377,
+    "h": 15
+   },
+   {
+    "x": 527,
+    "y": 2416,
+    "w": 185,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2436,
+    "w": 367,
+    "h": 15
+   },
+   {
+    "x": 517,
+    "y": 2436,
+    "w": 152,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2456,
+    "w": 452,
+    "h": 15
+   },
+   {
+    "x": 602,
+    "y": 2456,
+    "w": 367,
+    "h": 15
+   },
+   {
+    "x": 969,
+    "y": 2456,
+    "w": 188,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2476,
+    "w": 724,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2496,
+    "w": 856,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2516,
+    "w": 1032,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2536,
+    "w": 1062,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2556,
+    "w": 147,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2576,
+    "w": 432,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2624,
+    "w": 487,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2696,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 2780,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2804,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2828,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 2877,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1053,
+    "y": 3250,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3047,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3071,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 2991,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3039,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3087,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3135,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 2991,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3039,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3087,
+    "w": 132,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 1213,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 315,
+    "y": 91,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 405,
+    "y": 91,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 314,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 402,
+    "w": 987,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 505,
+    "w": 508,
+    "h": 20
+   },
+   {
+    "x": 638,
+    "y": 505,
+    "w": 473,
+    "h": 20
+   },
+   {
+    "x": 1111,
+    "y": 504,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 529,
+    "w": 1148,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 553,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 196,
+    "y": 552,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 577,
+    "w": 887,
+    "h": 20
+   },
+   {
+    "x": 1017,
+    "y": 576,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 601,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 454,
+    "y": 601,
+    "w": 355,
+    "h": 20
+   },
+   {
+    "x": 809,
+    "y": 600,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 815,
+    "y": 601,
+    "w": 465,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 625,
+    "w": 605,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 624,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 741,
+    "y": 625,
+    "w": 538,
+    "h": 20
+   },
+   {
+    "x": 1278,
+    "y": 624,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 649,
+    "w": 795,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 649,
+    "w": 334,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 673,
+    "w": 370,
+    "h": 20
+   },
+   {
+    "x": 500,
+    "y": 672,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 506,
+    "y": 673,
+    "w": 460,
+    "h": 20
+   },
+   {
+    "x": 966,
+    "y": 672,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 972,
+    "y": 673,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 697,
+    "w": 1041,
+    "h": 20
+   },
+   {
+    "x": 1171,
+    "y": 696,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 266,
+    "y": 947,
+    "w": 114,
+    "h": 32
+   },
+   {
+    "x": 169,
+    "y": 998,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 164,
+    "y": 1022,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 182,
+    "y": 1046,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 458,
+    "y": 1046,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 666,
+    "y": 940,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 582,
+    "y": 991,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 565,
+    "y": 1015,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 869,
+    "y": 1015,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1043,
+    "y": 940,
+    "w": 148,
+    "h": 32
+   },
+   {
+    "x": 953,
+    "y": 991,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 987,
+    "y": 1015,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1173,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1224,
+    "w": 400,
+    "h": 20
+   },
+   {
+    "x": 530,
+    "y": 1224,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1252,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1276,
+    "w": 374,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1300,
+    "w": 451,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1324,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1348,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1372,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1396,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1432,
+    "w": 544,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1456,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 437,
+    "y": 1456,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 443,
+    "y": 1456,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1480,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 417,
+    "y": 1480,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1563,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 1614,
+    "w": 539,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1638,
+    "w": 483,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1662,
+    "w": 548,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1686,
+    "w": 499,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1710,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 866,
+    "y": 1710,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1734,
+    "w": 512,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1758,
+    "w": 483,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1782,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 809,
+    "y": 1782,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1904,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1955,
+    "w": 566,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1979,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2003,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 408,
+    "y": 2002,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2031,
+    "w": 59,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2055,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2079,
+    "w": 112,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2103,
+    "w": 118,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2127,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2163,
+    "w": 565,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2187,
+    "w": 1175,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2211,
+    "w": 1125,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2235,
+    "w": 496,
+    "h": 20
+   },
+   {
+    "x": 626,
+    "y": 2234,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2299,
+    "w": 20,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2299,
+    "w": 143,
+    "h": 15
+   },
+   {
+    "x": 293,
+    "y": 2299,
+    "w": 35,
+    "h": 15
+   },
+   {
+    "x": 328,
+    "y": 2299,
+    "w": 200,
+    "h": 15
+   },
+   {
+    "x": 528,
+    "y": 2299,
+    "w": 36,
+    "h": 15
+   },
+   {
+    "x": 564,
+    "y": 2299,
+    "w": 210,
+    "h": 15
+   },
+   {
+    "x": 774,
+    "y": 2299,
+    "w": 45,
+    "h": 15
+   },
+   {
+    "x": 819,
+    "y": 2299,
+    "w": 158,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2335,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2375,
+    "w": 1041,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2395,
+    "w": 623,
+    "h": 15
+   },
+   {
+    "x": 773,
+    "y": 2395,
+    "w": 313,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2415,
+    "w": 377,
+    "h": 15
+   },
+   {
+    "x": 527,
+    "y": 2415,
+    "w": 185,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2435,
+    "w": 367,
+    "h": 15
+   },
+   {
+    "x": 517,
+    "y": 2435,
+    "w": 152,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2455,
+    "w": 452,
+    "h": 15
+   },
+   {
+    "x": 602,
+    "y": 2455,
+    "w": 367,
+    "h": 15
+   },
+   {
+    "x": 969,
+    "y": 2455,
+    "w": 185,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2475,
+    "w": 721,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2495,
+    "w": 852,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2515,
+    "w": 1029,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2535,
+    "w": 1062,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2555,
+    "w": 147,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2575,
+    "w": 432,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2623,
+    "w": 487,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2695,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 2779,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2803,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2827,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 2876,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1053,
+    "y": 3249,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3047,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3071,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 2990,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3038,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3086,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3134,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 2990,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3038,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3086,
+    "w": 132,
+    "h": 20
+   }
+  ]
+ }
+}

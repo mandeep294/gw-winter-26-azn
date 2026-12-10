@@ -1,0 +1,633 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-ri-copd-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-ri-copd-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 15213,
+    "mode": "overlap"
+  },
+  "heightDelta": 262,
+  "differingPixels": 2188861,
+  "pct": 9.99,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-ri-copd-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.05,
+  "textBoxes": 641,
+  "textPixels": 4220708,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 6.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 7.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 7.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 6.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 21.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 6.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 6.4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 7
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 6.3
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 5.3
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 25.7
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 9.6
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 5
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 4.2
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 10.2
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 17.8
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 35.4
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 3.8
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 7
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 9.5
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 37.4
+    },
+    {
+      "y0": 14500,
+      "y1": 15000,
+      "pct": 36.8
+    },
+    {
+      "y0": 15000,
+      "y1": 15213,
+      "pct": 5.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.53,
+    "differingPixels": 1015710,
+    "compared": {
+      "width": 1440,
+      "height": 15563,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3062,
+        "shift": -6,
+        "cumulative": -6
+      },
+      {
+        "y": 3851,
+        "shift": -40,
+        "cumulative": -46
+      },
+      {
+        "y": 4038,
+        "shift": -16,
+        "cumulative": -62
+      },
+      {
+        "y": 4751,
+        "shift": -16,
+        "cumulative": -78
+      },
+      {
+        "y": 5662,
+        "shift": 4,
+        "cumulative": -74
+      },
+      {
+        "y": 5761,
+        "shift": 20,
+        "cumulative": -54
+      },
+      {
+        "y": 6773,
+        "shift": -40,
+        "cumulative": -94
+      },
+      {
+        "y": 6999,
+        "shift": -8,
+        "cumulative": -102
+      },
+      {
+        "y": 9014,
+        "shift": 8,
+        "cumulative": -94
+      },
+      {
+        "y": 9583,
+        "shift": -12,
+        "cumulative": -106
+      },
+      {
+        "y": 9793,
+        "shift": -4,
+        "cumulative": -110
+      },
+      {
+        "y": 9954,
+        "shift": -16,
+        "cumulative": -126
+      },
+      {
+        "y": 10127,
+        "shift": -16,
+        "cumulative": -142
+      },
+      {
+        "y": 10328,
+        "shift": -68,
+        "cumulative": -210
+      },
+      {
+        "y": 11436,
+        "shift": -16,
+        "cumulative": -226
+      },
+      {
+        "y": 12000,
+        "shift": -41,
+        "cumulative": -267
+      },
+      {
+        "y": 12433,
+        "shift": -35,
+        "cumulative": -302
+      },
+      {
+        "y": 12868,
+        "shift": -1,
+        "cumulative": -303
+      },
+      {
+        "y": 12964,
+        "shift": -2,
+        "cumulative": -305
+      },
+      {
+        "y": 13060,
+        "shift": -2,
+        "cumulative": -307
+      },
+      {
+        "y": 13157,
+        "shift": -2,
+        "cumulative": -309
+      },
+      {
+        "y": 13254,
+        "shift": -2,
+        "cumulative": -311
+      },
+      {
+        "y": 13351,
+        "shift": -2,
+        "cumulative": -313
+      },
+      {
+        "y": 13403,
+        "shift": -1,
+        "cumulative": -314
+      },
+      {
+        "y": 13523,
+        "shift": -4,
+        "cumulative": -318
+      },
+      {
+        "y": 14304,
+        "shift": 16,
+        "cumulative": -302
+      },
+      {
+        "y": 15116,
+        "shift": 20,
+        "cumulative": -282
+      },
+      {
+        "y": 15192,
+        "shift": 20,
+        "cumulative": -262
+      }
+    ],
+    "maxOffset": 318,
+    "totalShift": 438,
+    "insertedRows": 88,
+    "deletedRows": 350,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.2,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.9,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 8,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.2,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.6,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 6.3,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 6.7,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 3.1,
+        "unaligned": 21.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 8.5,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.5,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 6.7,
+        "unaligned": 7
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 6.8,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 4.4,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 4.4,
+        "unaligned": 25.7
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 7.5,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 17.9,
+        "unaligned": 5
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 5.9,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0.8,
+        "unaligned": 17.8
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 16.9,
+        "unaligned": 35.4
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0.7,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 1.8,
+        "unaligned": 7
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 2,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 4.3,
+        "unaligned": 37.4
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 1,
+        "unaligned": 36.8
+      },
+      {
+        "y0": 15000,
+        "y1": 15475,
+        "pct": 8.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-ri-copd-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 155,
+    "totalShift": 438,
+    "pass": false
+  },
+  "reason": "offsets: 28 step(s), 438px total — −6px at y=3062, −40px at y=3851, −16px at y=4038, −16px at y=4751, +4px at y=5662, +20px at y=5761, … 22 more (bound 155px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/copd",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/copd",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f3d332b7c584abb4",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "733a50e136263826",
+      "options": "fe668ab9ae716176",
+      "reference": "ac1c4147a8a23d32",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "c3c4134ff549cfcc",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "d4861c3988b812a8",
+      "shared code": "9fd3c26de61c587e",
+      "block accordion": "0d7b6332ff7786f1",
+      "block back-to-top": "a5d6b2f06e2b0184",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block data-table": "340a81f5edb27796",
+      "block feature-card-trio": "d7145fe488044610",
+      "block in-page-nav": "83914a53ef9abe22",
+      "block media-text-row": "ea179ec0412e19f0",
+      "block page-hero": "34e1c1ef1cbe486b",
+      "block product-info-cta-band": "d111e2fe1e258608",
+      "block references": "b60bb0b527264b95",
+      "block resource-cards": "9843157b811ecc60",
+      "block social-actions": "4190da65d660eb7d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 26,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 43,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 63,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 525,
+          "controls": 67,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 525,
+          "controls": 63,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T11:19:17.668Z"
+  }
+}

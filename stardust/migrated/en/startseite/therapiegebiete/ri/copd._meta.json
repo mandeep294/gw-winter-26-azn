@@ -1,0 +1,215 @@
+{
+  "slug": "en-startseite-therapiegebiete-ri-copd-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+  "modules": [
+    "accordion",
+    "back-to-top",
+    "data-table",
+    "feature-card-trio",
+    "in-page-nav",
+    "media-text-row",
+    "page-hero",
+    "product-info-cta-band",
+    "references",
+    "resource-cards",
+    "social-actions"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "teaser",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed"
+  ],
+  "canonShas": {
+    "header": "19fc4fab2f39",
+    "footer": "02bdb48985ea",
+    "css": "1345e1aec92e"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "COPD - Symptoms, diagnosis and treatment",
+    "description": "Learn more about chronic obstructive pulmonary disease (COPD): its causes, symptoms, current treatment strategies, and important clinical information for healthcare professionals.",
+    "canonical": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "COPD - Symptoms, diagnosis and treatment",
+    "description": "Learn more about chronic obstructive pulmonary disease (COPD): its causes, symptoms, current treatment strategies, and important clinical information for healthcare professionals.",
+    "mainEntityOfPage": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html"
+  },
+  "migratedAt": "2026-12-10T09:57:28Z",
+  "designSha": "ee31345ff10c",
+  "migrationJsonSha": "1aa54e8efa80",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "1aa140cc0624",
+  "sourceProposedSha": "be28a6bc2c30",
+  "fidelityTier": "sibling",
+  "archetypeSource": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+  "archetypeSha": "c5e8c4015f5b",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture (scripts stripped, stardust/.work/rollout/cluster-article/cap) vs preview @1440, stardust/.work/rollout/cluster-article/cdiff-en-startseite-therapiegebiete-ri-copd-html.txt: every heading, body run, CTA+href, list and image carried; remaining reds are capture-side artefacts (h>p titles read as body without the source CSS = role upgrade, mobile crops inside links read as 16px icons); hidden social-actions popups (errorMessage, requestToSignInContent, close/Share/Save labels) not authored per archetype decision; img title attributes not carried (advisory); gate rows presence MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /en/startseite/therapiegebiete/ri/copd)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 37,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.myastrazeneca.ch/fr/startseite/therapiegebiete/ri/copd.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/it/startseite/therapiegebiete/ri/copd.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wainzua.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/egpa/zusammenfassung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/asthma/indikation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/symbicort.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence/calquence-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/mibc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/ri/copd.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/ressourcen/copd-datenblatt.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/ressourcen/copd-datenblatt.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr/trixeo/ressources/bpco-fiche-technique.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/produkte.html#tabs-3e5292059f-item-9d20e2744b-tab",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/startseite/therapiegebiete/ri/copd.html",
+  "outputPathDefault": null,
+  "sidecar": "en/startseite/therapiegebiete/ri/copd._meta.json",
+  "driverVersion": "1"
+}

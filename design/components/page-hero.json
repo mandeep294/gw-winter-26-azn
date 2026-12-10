@@ -1,0 +1,56 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "page-hero",
+  "title": "Page hero",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "band"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "image",
+      "selector": ".page-hero-image",
+      "description": "dimmed banner; desktop and mobile art direction"
+    },
+    {
+      "part": "title",
+      "selector": ".page-hero-title",
+      "description": "the page h1"
+    },
+    {
+      "part": "description",
+      "selector": ".page-hero-description"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image-desktop",
+      "type": "image",
+      "required": true,
+      "part": "image"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "required": false,
+      "part": "image"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "description": "the page <h1>",
+      "part": "title"
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "required": false,
+      "part": "description"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "article",
+        "listing",
+        "form",
+        "unique"
+      ],
+      "pages": 15,
+      "startedAt": "2026-12-10T08:02:32Z",
+      "endedAt": "2026-12-10T08:02:38Z",
+      "verdict": "15 in scope: Path A 5 archetypes (landing, article, listing, form, unique); Path A′ 10 article siblings after the article archetype is live and gated; 0 collisions"
+    },
+    "render-archetypes": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "landing",
+        "article",
+        "listing",
+        "form",
+        "unique"
+      ],
+      "pages": 5,
+      "startedAt": "2026-12-10T08:02:38Z",
+      "endedAt": "2026-12-10T08:02:49Z",
+      "verdict": "rendered 5, unchanged 0, refused 0, passthrough 0"
+    },
+    "article": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 6,
+      "startedAt": "2026-12-10T08:47:06Z",
+      "endedAt": "2026-12-10T11:03:23Z",
+      "verdict": "rendered 6, unchanged 0, refused 0, passthrough 0"
+    },
+    "article-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-10T08:47:06Z",
+      "endedAt": "2026-12-10T11:03:23Z",
+      "verdict": "rendered 4, unchanged 0, refused 0, passthrough 0"
+    },
+    "report": {
+      "status": "done",
+      "kind": "report",
+      "templates": [],
+      "pages": 15,
+      "endedAt": "2026-12-10T12:36:12Z",
+      "verdict": "state 15/15 migrated; Path A 5, Path A′ 10; all live and gated on the published origin"
+    }
+  }
+}

@@ -1,0 +1,691 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T11:54:39.683Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+  "at": "2026-12-10T11:54:22.502Z",
+  "docH": 3532
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+  "at": "2026-12-10T11:54:39.635Z",
+  "docH": 3532
+ },
+ "results": [
+  {
+   "sel": ".container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-a3a96443cd > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:globe image representing heart failure i",
+       "role": "image",
+       "text": "globe image representing heart failure incidence",
+       "edsText": "globe image representing heart failure incidence",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 163
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 163,
+        "w": 387,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 163,
+        "w": 387,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:incidence",
+       "role": "heading",
+       "text": "incidence",
+       "edsText": "incidence",
+       "byPosition": false,
+       "origin": {
+        "x": 136,
+        "y": 187,
+        "w": 114,
+        "h": 34
+       },
+       "eds": {
+        "x": 136,
+        "y": 187,
+        "w": 114,
+        "h": 34,
+        "sel": "h4#incidence",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:in switzerland, 200,000 people suffer fr",
+       "role": "text",
+       "text": "in switzerland, 200,000 people suffer from heart failure",
+       "edsText": "in switzerland, 200,000 people suffer from heart failure",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 237,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 237,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:5",
+       "role": "text",
+       "text": "5",
+       "edsText": "5",
+       "byPosition": false,
+       "origin": {
+        "x": 236,
+        "y": 263,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 236,
+        "y": 263,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 163,
+       "absY": 1016,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 690,
+       "y": 1016,
+       "w": 387,
+       "h": 309
+      },
+      "eds": {
+       "x": 690,
+       "y": 1016,
+       "w": 387,
+       "h": 309
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-a3a96443cd > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:ecg graphic representing mortality rate",
+       "role": "image",
+       "text": "ecg graphic representing mortality rate",
+       "edsText": "ecg graphic representing mortality rate",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 157
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 157,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 157,
+        "w": 387,
+        "h": 153
+       },
+       "eds": {
+        "x": 0,
+        "y": 157,
+        "w": 387,
+        "h": 153,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:mortality",
+       "role": "heading",
+       "text": "mortality",
+       "edsText": "mortality",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 181,
+        "w": 107,
+        "h": 34
+       },
+       "eds": {
+        "x": 140,
+        "y": 181,
+        "w": 107,
+        "h": 34,
+        "sel": "h4#mortality",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:the 5-year mortality rate is 50%",
+       "role": "text",
+       "text": "the 5-year mortality rate is 50%",
+       "edsText": "the 5-year mortality rate is 50%",
+       "byPosition": false,
+       "origin": {
+        "x": 68,
+        "y": 231,
+        "w": 250,
+        "h": 24
+       },
+       "eds": {
+        "x": 68,
+        "y": 231,
+        "w": 250,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:3",
+       "role": "text",
+       "text": "3",
+       "edsText": "3",
+       "byPosition": false,
+       "origin": {
+        "x": 312,
+        "y": 232,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 312,
+        "y": 232,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 157,
+       "absY": 1016,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1087,
+       "y": 1016,
+       "w": 387,
+       "h": 309
+      },
+      "eds": {
+       "x": 1087,
+       "y": 1016,
+       "w": 387,
+       "h": 309
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-a3a96443cd > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:image representing life threatening hear",
+       "role": "image",
+       "text": "image representing life threatening heart failure",
+       "edsText": "image representing life threatening heart failure",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 157
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 157,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 157,
+        "w": 387,
+        "h": 153
+       },
+       "eds": {
+        "x": 0,
+        "y": 157,
+        "w": 387,
+        "h": 153,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:life-threatening",
+       "role": "heading",
+       "text": "life-threatening",
+       "edsText": "life-threatening",
+       "byPosition": false,
+       "origin": {
+        "x": 100,
+        "y": 181,
+        "w": 186,
+        "h": 34
+       },
+       "eds": {
+        "x": 100,
+        "y": 181,
+        "w": 186,
+        "h": 34,
+        "sel": "h4#life-threatening",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:heart failure is just as life-threatenin",
+       "role": "text",
+       "text": "heart failure is just as life-threatening as some of the mos",
+       "edsText": "heart failure is just as life-threatening as some of the mos",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 231,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 231,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:4",
+       "role": "text",
+       "text": "4",
+       "edsText": "4",
+       "byPosition": false,
+       "origin": {
+        "x": 323,
+        "y": 256,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 323,
+        "y": 256,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 157,
+       "absY": 1016,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1483,
+       "y": 1016,
+       "w": 387,
+       "h": 309
+      },
+      "eds": {
+       "x": 1483,
+       "y": 1016,
+       "w": 387,
+       "h": 309
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 15,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

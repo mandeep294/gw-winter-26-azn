@@ -1,0 +1,18 @@
+chrome-parity: --live-cache stardust/replica/gates/en-startseite-therapiegebiete-cvrm-diabetes-html-1440/chrome-live.json was probed for a different url/width/regions/overlay state — re-probing live
+[live-session] waiting to pace live navigations to www.myastrazeneca.ch (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 940 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html
+  build: http://localhost:8791/en-startseite-therapiegebiete-cvrm-diabetes-html-proposed.html
+
+■ header: 1 delta(s) — 4 paired of 4/4 texts, 1/1 icons
+  region live:  .cmp-experiencefragment--customMenu — given by --region, box 0,29 1440×57
+  region build: .cmp-experiencefragment--customMenu — given by --region, box 0,29 1440×57
+  🟢 MISSING      "Mobile Navigation Menu"  live aria-label "Mobile Navigation Menu" on <div> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost  — accepted: Look-neutral: on the live page the name sits on an empty, unrendered mobile-overlay <div> that JS fills only below 1024px. The build names the visible mobile-menu button ("Mobile Navigation Menu", <1024px) and the open overlay dialog; at 1440 neither side renders the control. Decided hands-off by the replica archetype agent (en-startseite-html).
+  ICON         icon #0: signature "astrazeneca-logo.svg" → "az-logo.svg"
+
+■ footer: 1 delta(s) — 8 paired of 8/8 texts, 1/1 icons
+  region live:  div.experiencefragment.cmp-experiencefragment--footerSocial — auto-detected (no usable <footer> landmark), box 0,2965 1440×249; selector #container-dbd2d303b2 > div:nth-of-type(5)
+  region build: footer.experiencefragment.cmp-experiencefragment--footerSocial — outermost <footer>, box 0,2965 1440×249; selector body > div > div > footer
+  ICON         icon #0: signature "astrazeneca-logo.svg" → "az-logo.svg"
+
+✗ 2 delta(s), 1 accepted — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

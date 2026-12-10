@@ -1,0 +1,224 @@
+{
+  "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+  "type": "unique",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "page-hero"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "teaser",
+    "container--fixed"
+  ],
+  "canonShas": {
+    "header": "8fe30d805752",
+    "footer": "c57c814d9f25",
+    "css": "1345e1aec92e"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Error 404",
+    "description": null,
+    "canonical": "https://www.myastrazeneca.ch/de/error-404.html",
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Error 404",
+    "url": "https://www.myastrazeneca.ch/de/error-404.html"
+  },
+  "migratedAt": "2026-12-10T08:02:38Z",
+  "designSha": "19c6beeb1ca9",
+  "migrationJsonSha": "1aa54e8efa80",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "5920363c9886",
+  "sourceProposedSha": "3d8adfb1c580",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "verbatim strings from the prototype/capture; gate content probe MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "pixel-gate-1440": "0.12%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-1440/summary.md) [prototype regime]",
+    "pixel-gate-360": "0.06%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-360/summary.md) [prototype regime]",
+    "content-count": "content-diff: 179 (0 structural 🔴) — looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 1 (owner 1, auto 0) · advisory 179 (e404-1440-iter2.log)",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /en/startseite/therapiegebiete/onkologie/haematologie)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "dropped-chrome",
+      "source": "breadcrumb with one hidden item (Error 404)",
+      "target": "no breadcrumb block",
+      "reason": "the source hides a lone breadcrumb item (0px); nothing visible or linked is lost"
+    }
+  ],
+  "assetsBundled": 9,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.myastrazeneca.ch/de/error-404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/startseite.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wainzua.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/lokelma/ressourcen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/egpa/zusammenfassung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/saphnelo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/asthma/indikation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/symbicort.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence/calquence-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/mibc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/produkte.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/akutversorgung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/chronische-niereninsuffizienz.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/diabetes.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/herzinsuffizienz.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/asthma.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/copd.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/lupus.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/eierstockkrebs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/lungenkrebs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/brustkrebs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/de/benutzer/anmelden.html?requesturl=/content/intelligentcontent/portals/hcp/ch/de/error-404.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/startseite.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/produkte.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/startseite.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/startseite/therapiegebiete/onkologie/haematologie.html",
+  "outputPathDefault": null,
+  "sidecar": "en/startseite/therapiegebiete/onkologie/haematologie._meta.json",
+  "driverVersion": "1"
+}

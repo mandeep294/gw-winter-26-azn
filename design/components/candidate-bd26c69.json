@@ -1,0 +1,25 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-bd26c69",
+  "title": "page-hero",
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "subtitle",
+      "type": "text"
+    },
+    {
+      "name": "image-desktop",
+      "type": "image",
+      "required": true
+    },
+    {
+      "name": "image-mobile",
+      "type": "image"
+    }
+  ]
+}

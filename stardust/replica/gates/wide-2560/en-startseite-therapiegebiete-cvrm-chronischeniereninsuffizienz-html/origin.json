@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+    "capturedAt": "2026-12-10T11:52:23.220Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-10T11:52:57.404Z"
+}

@@ -1,0 +1,103 @@
+{
+  "live": "stardust/replica/motion/en-startseite-html-live.json",
+  "build": "stardust/replica/motion/en-startseite-html-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 12,
+    "parity": 5,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 6,
+    "advisory": 1
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "no header element observed on live; build header static",
+      "line": "motion header scroll-morph: dead on live — not required (no header element observed on live; build header static)"
+    },
+    {
+      "cls": "widget",
+      "name": ".cmp-searchbox__icon",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .cmp-searchbox__icon: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-teaser__action-link",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-teaser__action-link: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-teaser__description a",
+      "state": "parity",
+      "note": "self.color; n/a",
+      "line": "motion hover .cmp-teaser__description a: parity (self.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": "#loginHeader",
+      "state": "parity",
+      "note": "self.opacity; n/a",
+      "line": "motion hover #loginHeader: parity (self.opacity; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-languagenavigation__item-link",
+      "state": "parity",
+      "note": "self.color; n/a",
+      "line": "motion hover .cmp-languagenavigation__item-link: parity (self.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-megamenu__item--level-0",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-megamenu__item--level-0: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "#FooterLinks a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover #FooterLinks a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".teaser--image-top-text-bottom",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .teaser--image-top-text-bottom: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 500ms",
+      "line": "motion transition background-color: parity (1 event(s) on live, 1 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "max-width",
+      "state": "advisory",
+      "note": "1 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion",
+      "line": "motion transition max-width: extra on build — advisory (1 event(s) on build, none on live — a build-only transitioned property; incidental unless a live line names the motion)"
+    },
+    {
+      "cls": "class",
+      "name": "searchbox-enabled",
+      "state": "parity",
+      "note": "added 1× on live, 1× on build",
+      "line": "motion class searchbox-enabled: parity (added 1× on live, 1× on build)"
+    }
+  ]
+}

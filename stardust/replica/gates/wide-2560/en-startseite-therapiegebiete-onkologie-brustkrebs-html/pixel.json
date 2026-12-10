@@ -1,0 +1,189 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-onkologie-brustkrebs-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-onkologie-brustkrebs-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4718,
+    "mode": "overlap"
+  },
+  "heightDelta": 120,
+  "differingPixels": 1776560,
+  "pct": 14.71,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-onkologie-brustkrebs-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 66.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 10
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.3
+    },
+    {
+      "y0": 4500,
+      "y1": 4718,
+      "pct": 1.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 10.61,
+    "differingPixels": 1314187,
+    "compared": {
+      "width": 2560,
+      "height": 4838,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1031,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 1486,
+        "shift": -40,
+        "cumulative": -64
+      },
+      {
+        "y": 3016,
+        "shift": -12,
+        "cumulative": -76
+      },
+      {
+        "y": 4060,
+        "shift": -8,
+        "cumulative": -84
+      },
+      {
+        "y": 4462,
+        "shift": -4,
+        "cumulative": -88
+      },
+      {
+        "y": 4557,
+        "shift": -32,
+        "cumulative": -120
+      }
+    ],
+    "maxOffset": 120,
+    "totalShift": 120,
+    "insertedRows": 0,
+    "deletedRows": 120,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 66.3,
+        "unaligned": 66.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.8,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7.6,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.2,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 10
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.1,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.6,
+        "unaligned": 16.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 13.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.4,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 4500,
+        "y1": 4838,
+        "pct": 9.7,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-onkologie-brustkrebs-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 48,
+    "totalShift": 120,
+    "pass": false
+  },
+  "reason": "pixel aligned 10.61% (unaligned 14.71%) > 10%"
+}

@@ -1,0 +1,179 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-startseite-contact-us-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-startseite-contact-us-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1521,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 1491,
+  "pct": 0.07,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/en-startseite-contact-us-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 2.07,
+  "textBoxes": 32,
+  "textPixels": 67779,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.2
+    },
+    {
+      "y0": 1500,
+      "y1": 1521,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.07,
+    "differingPixels": 1491,
+    "compared": {
+      "width": 1440,
+      "height": 1521,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1500,
+        "y1": 1521,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.07,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/contact-us",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/contact-us",
+      "source": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f3d332b7c584abb4",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "fe668ab9ae716176",
+      "reference": "a2fa0058dcea2cc4",
+      "archetype": "38ea6c8460d13a87",
+      "captures": "9052573d59b82b6e",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "157536054cf51fcf",
+      "shared code": "9fd3c26de61c587e",
+      "block approval-code": "a69c9e404766a707",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block contact-form": "bc998ea8d042a942",
+      "block social-actions": "4190da65d660eb7d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 9,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 35,
+          "controls": 26,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 31,
+          "controls": 22,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-10T11:13:26.463Z"
+  }
+}

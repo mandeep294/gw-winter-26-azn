@@ -1,0 +1,2807 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T11:30:41.832Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite.html",
+  "at": "2026-12-10T11:30:41.779Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3629,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 241,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 268,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 295,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 321,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-05c981a58a > a.cmp-image__link",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-05c981a58a > a.cmp-image__link > img.cmp-image__image.cmp-image--mobile",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.megaMenu.aem-GridColumn--default--none > div.megamenu-header > button.megamenu-hamburger-box",
+    "x": 324,
+    "y": 45,
+    "w": 20,
+    "h": 28,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > img.cmp-image__image",
+    "x": 0,
+    "y": 86,
+    "w": 360,
+    "h": 350,
+    "text": "",
+    "file": "banner-home-page-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-5970da16d4 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 16,
+    "y": 185,
+    "w": 328,
+    "h": 80,
+    "level": 1,
+    "text": "welcome to myastrazeneca!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 16,
+    "y": 185,
+    "w": 328,
+    "h": 80,
+    "text": "Welcome to myAstraZeneca!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 16,
+    "y": 281,
+    "w": 328,
+    "h": 56,
+    "text": "Discover comprehensive information about our therapy areas and products."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-20ba845c3c > p",
+    "x": 16,
+    "y": 466,
+    "w": 328,
+    "h": 48,
+    "text": "The information platform for health care professionals."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-651d2a547f > p",
+    "x": 16,
+    "y": 524,
+    "w": 328,
+    "h": 96,
+    "text": "On our portal we offer you information about our therapy areas, indications and "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-be7af99f75 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 16,
+    "y": 660,
+    "w": 328,
+    "h": 34,
+    "level": 3,
+    "text": "our therapy areas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-be7af99f75 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 16,
+    "y": 661,
+    "w": 211,
+    "h": 32,
+    "text": "Our therapy areas"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > img.cmp-image__image",
+    "x": 0,
+    "y": 714,
+    "w": 360,
+    "h": 123,
+    "text": "",
+    "file": "cvrm-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-b7fbefcd26 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 16,
+    "y": 861,
+    "w": 328,
+    "h": 68,
+    "level": 4,
+    "text": "cardiovascular, renal and metabolism (cvrm)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 16,
+    "y": 861,
+    "w": 328,
+    "h": 68,
+    "text": "Cardiovascular, Renal and Metabolism (CVRM)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 16,
+    "y": 945,
+    "w": 328,
+    "h": 240,
+    "text": "CVRM diseases are complex and interconnected. It’s by understanding their interc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 84,
+    "y": 1211,
+    "w": 192,
+    "h": 20,
+    "text": "chronical kidney disease",
+    "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 119,
+    "y": 1235,
+    "w": 123,
+    "h": 20,
+    "text": "diabetes type 2",
+    "href": "/en/startseite/therapiegebiete/cvrm/diabetes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 133,
+    "y": 1259,
+    "w": 93,
+    "h": 20,
+    "text": "heart failure",
+    "href": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 115,
+    "y": 1283,
+    "w": 130,
+    "h": 20,
+    "text": "see the pattrns",
+    "href": "/en/see-the-pattrns/home.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > img.cmp-image__image",
+    "x": 0,
+    "y": 1339,
+    "w": 360,
+    "h": 123,
+    "text": "",
+    "file": "randi-diseases-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-727fe61ac9 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 22,
+    "y": 1485,
+    "w": 315,
+    "h": 34,
+    "level": 4,
+    "text": "respiratory & immunology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 22,
+    "y": 1485,
+    "w": 315,
+    "h": 34,
+    "text": "Respiratory & Immunology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 16,
+    "y": 1535,
+    "w": 328,
+    "h": 288,
+    "text": "We are focused on chronic respiratory diseases including asthma and chronic obst"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 151,
+    "y": 1849,
+    "w": 58,
+    "h": 20,
+    "text": "asthma",
+    "href": "/en/startseite/therapiegebiete/ri/asthma.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 157,
+    "y": 1873,
+    "w": 45,
+    "h": 20,
+    "text": "copd",
+    "href": "/en/startseite/therapiegebiete/ri/copd.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 157,
+    "y": 1897,
+    "w": 46,
+    "h": 20,
+    "text": "lupus",
+    "href": "/en/startseite/therapiegebiete/ri/lupus.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > img.cmp-image__image",
+    "x": 0,
+    "y": 1953,
+    "w": 360,
+    "h": 123,
+    "text": "",
+    "file": "onco-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-2631ae8f68 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 37,
+    "y": 2101,
+    "w": 287,
+    "h": 34,
+    "level": 4,
+    "text": "oncology & hematology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 37,
+    "y": 2101,
+    "w": 287,
+    "h": 34,
+    "text": "Oncology & Hematology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 16,
+    "y": 2151,
+    "w": 328,
+    "h": 192,
+    "text": "We are investigating combinations of biologic and small molecule therapies for t"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 116,
+    "y": 2369,
+    "w": 129,
+    "h": 20,
+    "text": "biliary carcinoma",
+    "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 128,
+    "y": 2393,
+    "w": 105,
+    "h": 20,
+    "text": "breast cancer",
+    "href": "/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 123,
+    "y": 2417,
+    "w": 114,
+    "h": 20,
+    "text": "ovarian cancer",
+    "href": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 134,
+    "y": 2441,
+    "w": 91,
+    "h": 20,
+    "text": "hematology",
+    "href": "/en/startseite/therapiegebiete/onkologie/hematology.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 84,
+    "y": 2465,
+    "w": 192,
+    "h": 20,
+    "text": "hepatocellular carcinoma",
+    "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > p > a",
+    "x": 129,
+    "y": 2489,
+    "w": 102,
+    "h": 20,
+    "text": "lung cancers",
+    "href": "/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--mobile-center > div#title-b6f421c05a > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 16,
+    "y": 2575,
+    "w": 328,
+    "h": 34,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-b6f421c05a > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 22,
+    "y": 2576,
+    "w": 317,
+    "h": 32,
+    "text": "Useful product information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > a.cmp-teaser__title-link",
+    "x": 0,
+    "y": 2838,
+    "w": 360,
+    "h": 20,
+    "text": "",
+    "href": "/en/startseite/produkte.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-image > a.cmp-teaser__title-link > img.cmp-image__image",
+    "x": 0,
+    "y": 2629,
+    "w": 360,
+    "h": 225,
+    "text": "",
+    "file": "nutzliche-produktinformationen-mob"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 16,
+    "y": 2878,
+    "w": 328,
+    "h": 120,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 110,
+    "y": 3014,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#vivo-id-wrap > p",
+    "x": 0,
+    "y": 3565,
+    "w": 356,
+    "h": 24,
+    "text": "Revision date 05/2026 CH-12812"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-af2899e61c > a.cmp-image__link",
+    "x": 97,
+    "y": 3145,
+    "w": 165,
+    "h": 20,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-af2899e61c > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 97,
+    "y": 3121,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-64c18f9b11 > p",
+    "x": 41,
+    "y": 3171,
+    "w": 278,
+    "h": 72,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a.CookieReportsLink",
+    "x": 129,
+    "y": 3265,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 150,
+    "y": 3305,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 127,
+    "y": 3345,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 131,
+    "y": 3385,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 108,
+    "y": 3429,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 88,
+    "y": 3469,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 114,
+    "y": 3509,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 41,
+    "controls": 30,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite",
+  "at": "2026-12-10T11:30:39.692Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3629,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 241,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 268,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 295,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 321,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.mega-menu > div.megamenu-header > button.megamenu-hamburger-box",
+    "x": 324,
+    "y": 45,
+    "w": 20,
+    "h": 28,
+    "text": "mobile navigation menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.mega-menu > div.megamenu-header > button.megamenu-hamburger-box",
+    "x": 324,
+    "y": 45,
+    "w": 20,
+    "h": 28,
+    "label": "mobile navigation menu",
+    "value": "mobile navigation menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "enter search term"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "enter search term",
+    "value": "enter search term",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-mobile > picture > img",
+    "x": 0,
+    "y": 86,
+    "w": 360,
+    "h": 350,
+    "text": "",
+    "file": "media_10803a04ba07524258a959c5d93684afde"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#welcome-to-myastrazeneca",
+    "x": 16,
+    "y": 185,
+    "w": 328,
+    "h": 80,
+    "level": 1,
+    "text": "welcome to myastrazeneca!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-description > p",
+    "x": 16,
+    "y": 281,
+    "w": 328,
+    "h": 56,
+    "text": "Discover comprehensive information about our therapy areas and products."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro.section > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 466,
+    "w": 328,
+    "h": 48,
+    "text": "The information platform for health care professionals."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro.section > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 524,
+    "w": 328,
+    "h": 96,
+    "text": "On our portal we offer you information about our therapy areas, indications and "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro.section > div.default-content-wrapper > h3#our-therapy-areas",
+    "x": 16,
+    "y": 660,
+    "w": 328,
+    "h": 34,
+    "level": 3,
+    "text": "our therapy areas"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-mobile > picture > img",
+    "x": 0,
+    "y": 714,
+    "w": 360,
+    "h": 123,
+    "text": "",
+    "file": "media_1f5988ffe9ada4d677fd1d714b3d59194c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#cardiovascular-renal-and-metabolism-cvrm",
+    "x": 16,
+    "y": 861,
+    "w": 328,
+    "h": 68,
+    "level": 4,
+    "text": "cardiovascular, renal and metabolism (cvrm)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 16,
+    "y": 945,
+    "w": 328,
+    "h": 240,
+    "text": "CVRM diseases are complex and interconnected. It’s by understanding their interc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 84,
+    "y": 1211,
+    "w": 192,
+    "h": 20,
+    "text": "chronical kidney disease",
+    "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 119,
+    "y": 1235,
+    "w": 123,
+    "h": 20,
+    "text": "diabetes type 2",
+    "href": "/en/startseite/therapiegebiete/cvrm/diabetes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 133,
+    "y": 1259,
+    "w": 93,
+    "h": 20,
+    "text": "heart failure",
+    "href": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 115,
+    "y": 1283,
+    "w": 130,
+    "h": 20,
+    "text": "see the pattrns",
+    "href": "/en/see-the-pattrns/home.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-mobile > picture > img",
+    "x": 0,
+    "y": 1339,
+    "w": 360,
+    "h": 122,
+    "text": "",
+    "file": "media_1399e8247290d60f2183cd46068bfa998f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#respiratory--immunology",
+    "x": 22,
+    "y": 1485,
+    "w": 315,
+    "h": 34,
+    "level": 4,
+    "text": "respiratory & immunology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 16,
+    "y": 1535,
+    "w": 328,
+    "h": 288,
+    "text": "We are focused on chronic respiratory diseases including asthma and chronic obst"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 151,
+    "y": 1849,
+    "w": 58,
+    "h": 20,
+    "text": "asthma",
+    "href": "/en/startseite/therapiegebiete/ri/asthma"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 157,
+    "y": 1873,
+    "w": 45,
+    "h": 20,
+    "text": "copd",
+    "href": "/en/startseite/therapiegebiete/ri/copd"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 157,
+    "y": 1897,
+    "w": 46,
+    "h": 20,
+    "text": "lupus",
+    "href": "/en/startseite/therapiegebiete/ri/lupus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-mobile > picture > img",
+    "x": 0,
+    "y": 1953,
+    "w": 360,
+    "h": 123,
+    "text": "",
+    "file": "media_1e80701b517caf17ec4b7d42008383312e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#oncology--hematology",
+    "x": 37,
+    "y": 2101,
+    "w": 287,
+    "h": 34,
+    "level": 4,
+    "text": "oncology & hematology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 16,
+    "y": 2151,
+    "w": 328,
+    "h": 192,
+    "text": "We are investigating combinations of biologic and small molecule therapies for t"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 116,
+    "y": 2369,
+    "w": 129,
+    "h": 20,
+    "text": "biliary carcinoma",
+    "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 128,
+    "y": 2393,
+    "w": 105,
+    "h": 20,
+    "text": "breast cancer",
+    "href": "/en/startseite/therapiegebiete/onkologie/brustkrebs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 123,
+    "y": 2417,
+    "w": 114,
+    "h": 20,
+    "text": "ovarian cancer",
+    "href": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 134,
+    "y": 2441,
+    "w": 91,
+    "h": 20,
+    "text": "hematology",
+    "href": "/en/startseite/therapiegebiete/onkologie/hematology.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 84,
+    "y": 2465,
+    "w": 192,
+    "h": 20,
+    "text": "hepatocellular carcinoma",
+    "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-description > p > a",
+    "x": 129,
+    "y": 2489,
+    "w": 102,
+    "h": 20,
+    "text": "lung cancers",
+    "href": "/en/startseite/therapiegebiete/onkologie/lungenkrebs"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title-center.section > div.default-content-wrapper > h3#useful-product-information",
+    "x": 16,
+    "y": 2575,
+    "w": 328,
+    "h": 34,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-info-cta-band.block > div.cta-band-image > a.media-mobile",
+    "x": 0,
+    "y": 2629,
+    "w": 360,
+    "h": 225,
+    "text": "",
+    "href": "/en/startseite/produkte"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.media-mobile > picture > img",
+    "x": 0,
+    "y": 2629,
+    "w": 360,
+    "h": 225,
+    "text": "",
+    "file": "media_19e3b5019c0f7322a8b2152b693901db7b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-content > div.cta-band-description > p",
+    "x": 16,
+    "y": 2878,
+    "w": 328,
+    "h": 120,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-action > p.button-wrapper > a.button.primary",
+    "x": 110,
+    "y": 3014,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.approval-code.block > div.approval-code-text > p",
+    "x": 0,
+    "y": 3565,
+    "w": 356,
+    "h": 24,
+    "text": "Revision date 05/2026 CH-12812"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 97,
+    "y": 3121,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 97,
+    "y": 3121,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 41,
+    "y": 3171,
+    "w": 278,
+    "h": 72,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 129,
+    "y": 3265,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 150,
+    "y": 3305,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 127,
+    "y": 3345,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 131,
+    "y": 3385,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 108,
+    "y": 3429,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 88,
+    "y": 3469,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 114,
+    "y": 3509,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 42,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 15,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"welcome to myastrazeneca!\" (y 185) has no origin heading",
+   "text": "welcome to myastrazeneca!"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"our therapy areas\" (y 660) has no origin heading",
+   "text": "our therapy areas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"useful product information\" (y 2575) has no origin heading",
+   "text": "useful product information"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"chronical kidney disease\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "chronical kidney disease"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"diabetes type 2\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "diabetes type 2"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"heart failure\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "heart failure"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"see the pattrns\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "see the pattrns"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"asthma\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "asthma"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"copd\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "copd"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"lupus\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "lupus"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"biliary carcinoma\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "biliary carcinoma"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"breast cancer\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "breast cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"ovarian cancer\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "ovarian cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"hematology\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "hematology"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"hepatocellular carcinoma\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "hepatocellular carcinoma"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"lung cancers\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "lung cancers"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"discover now\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "discover now"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 7 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 7,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 5 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 5,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 14,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 19,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 247,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 274,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 301,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 327,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 183,
+    "w": 190,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 223,
+    "w": 264,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 284,
+    "w": 310,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 312,
+    "w": 327,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 468,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 492,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 526,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 550,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 574,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 598,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 661,
+    "w": 211,
+    "h": 32
+   },
+   {
+    "x": 25,
+    "y": 862,
+    "w": 309,
+    "h": 32
+   },
+   {
+    "x": 59,
+    "y": 896,
+    "w": 241,
+    "h": 32
+   },
+   {
+    "x": 56,
+    "y": 947,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 971,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 995,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 25,
+    "y": 1019,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1043,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1067,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 29,
+    "y": 1091,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 1115,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 1139,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 84,
+    "y": 1163,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 84,
+    "y": 1211,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 119,
+    "y": 1235,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 133,
+    "y": 1259,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 115,
+    "y": 1283,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 22,
+    "y": 1486,
+    "w": 315,
+    "h": 32
+   },
+   {
+    "x": 36,
+    "y": 1537,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 1561,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 1585,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 28,
+    "y": 1609,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 30,
+    "y": 1633,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 26,
+    "y": 1657,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 43,
+    "y": 1681,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1705,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 47,
+    "y": 1729,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1753,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 1777,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 1801,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 151,
+    "y": 1849,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 157,
+    "y": 1873,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 157,
+    "y": 1897,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 2102,
+    "w": 287,
+    "h": 32
+   },
+   {
+    "x": 41,
+    "y": 2153,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 26,
+    "y": 2177,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 63,
+    "y": 2201,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 30,
+    "y": 2225,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 2249,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 39,
+    "y": 2273,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 2297,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 159,
+    "y": 2321,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 116,
+    "y": 2369,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 128,
+    "y": 2393,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 123,
+    "y": 2417,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 2441,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 84,
+    "y": 2465,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 2489,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 22,
+    "y": 2576,
+    "w": 317,
+    "h": 32
+   },
+   {
+    "x": 22,
+    "y": 2880,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 25,
+    "y": 2904,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 2928,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2952,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 119,
+    "y": 2976,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 127,
+    "y": 3025,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 3567,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 76,
+    "y": 3173,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 79,
+    "y": 3197,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 116,
+    "y": 3221,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 3265,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3305,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 127,
+    "y": 3345,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 131,
+    "y": 3385,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 108,
+    "y": 3429,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 3469,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 114,
+    "y": 3509,
+    "w": 132,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 247,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 274,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 301,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 327,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 183,
+    "w": 190,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 223,
+    "w": 264,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 284,
+    "w": 310,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 312,
+    "w": 327,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 468,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 492,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 526,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 550,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 574,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 598,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 661,
+    "w": 211,
+    "h": 32
+   },
+   {
+    "x": 25,
+    "y": 862,
+    "w": 309,
+    "h": 32
+   },
+   {
+    "x": 59,
+    "y": 896,
+    "w": 241,
+    "h": 32
+   },
+   {
+    "x": 56,
+    "y": 947,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 971,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 995,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 25,
+    "y": 1019,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1043,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1067,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 29,
+    "y": 1091,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 1115,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 1139,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 84,
+    "y": 1163,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 84,
+    "y": 1211,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 119,
+    "y": 1235,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 133,
+    "y": 1259,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 115,
+    "y": 1283,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 22,
+    "y": 1486,
+    "w": 315,
+    "h": 32
+   },
+   {
+    "x": 36,
+    "y": 1537,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 1561,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 1585,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 28,
+    "y": 1609,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 30,
+    "y": 1633,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 26,
+    "y": 1657,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 43,
+    "y": 1681,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1705,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 47,
+    "y": 1729,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 19,
+    "y": 1753,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 31,
+    "y": 1777,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 1801,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 151,
+    "y": 1849,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 157,
+    "y": 1873,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 157,
+    "y": 1897,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 2102,
+    "w": 287,
+    "h": 32
+   },
+   {
+    "x": 41,
+    "y": 2153,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 26,
+    "y": 2177,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 63,
+    "y": 2201,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 30,
+    "y": 2225,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 2249,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 39,
+    "y": 2273,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 2297,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 159,
+    "y": 2321,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 116,
+    "y": 2369,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 128,
+    "y": 2393,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 123,
+    "y": 2417,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 134,
+    "y": 2441,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 84,
+    "y": 2465,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 2489,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 22,
+    "y": 2576,
+    "w": 317,
+    "h": 32
+   },
+   {
+    "x": 22,
+    "y": 2880,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 25,
+    "y": 2904,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 2928,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 18,
+    "y": 2952,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 119,
+    "y": 2976,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 127,
+    "y": 3025,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 3567,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 76,
+    "y": 3173,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 79,
+    "y": 3197,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 116,
+    "y": 3221,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 3265,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 3305,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 127,
+    "y": 3345,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 131,
+    "y": 3385,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 108,
+    "y": 3429,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 3469,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 114,
+    "y": 3509,
+    "w": 132,
+    "h": 20
+   }
+  ]
+ }
+}

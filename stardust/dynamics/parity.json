@@ -1,0 +1,217 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics",
+    "writtenAt": "2026-12-10T12:06:17.584Z"
+  },
+  "method": "11 curated rows of stardust/dynamic-features.md replayed on the published origin; martech carried over disabled (contract all off)",
+  "features": [
+    {
+      "id": "settings-utag-data",
+      "feature": "page settings object utag_data",
+      "class": "A",
+      "pages": 15,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "done",
+      "checks": [],
+      "verifiedBy": "consumed only by Tealium (disabled); page metadata carries title/description"
+    },
+    {
+      "id": "social-actions",
+      "feature": "like / bookmark / share buttons",
+      "class": "A",
+      "pages": 12,
+      "disposition": "static-snapshot",
+      "reproducibility": "needs-business-decision",
+      "status": "interim",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/en/startseite/therapiegebiete/cvrm/diabetes",
+          "selector": ".social-actions .social-actions-item",
+          "min": 1
+        }
+      ],
+      "owner": "keep like/bookmark (needs the AEM user backend) or drop them"
+    },
+    {
+      "id": "contact-form",
+      "feature": "contact form + captcha",
+      "class": "F",
+      "pages": 1,
+      "disposition": "rebuild-native",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/en/startseite/contact-us",
+          "selector": "form.contact-form-form input, form.contact-form-form select, form.contact-form-form textarea",
+          "min": 7
+        }
+      ],
+      "owner": "production intake endpoint + captcha vendor id; interim validates and sends nothing"
+    },
+    {
+      "id": "header-search",
+      "feature": "header search box",
+      "class": "S",
+      "pages": 15,
+      "disposition": "static-snapshot",
+      "reproducibility": "needs-business-decision",
+      "status": "interim",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/en/startseite",
+          "selector": ".searchbox-field input",
+          "min": 1
+        }
+      ],
+      "owner": "results page scope (no search page in this migration)"
+    },
+    {
+      "id": "language-switcher",
+      "feature": "language navigation",
+      "class": "I18N",
+      "pages": 15,
+      "disposition": "static-snapshot",
+      "reproducibility": "needs-business-decision",
+      "status": "interim",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/en/startseite",
+          "selector": ".languagenavigation li a",
+          "min": 3
+        }
+      ],
+      "owner": "scope of the de/fr/it trees; links point to the source"
+    },
+    {
+      "id": "megamenu",
+      "feature": "primary navigation mega menu",
+      "class": "X",
+      "pages": 15,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/en/startseite",
+          "selector": ".megamenu-content",
+          "min": 2
+        }
+      ],
+      "verifiedBy": "header contract; chrome-parity 0 deltas at 1440/360"
+    },
+    {
+      "id": "login",
+      "feature": "Login button",
+      "class": "X",
+      "pages": 15,
+      "disposition": "static-snapshot",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "checks": [],
+      "owner": "authentication on the new host; button links to the source login URL"
+    },
+    {
+      "id": "cmp-cookiereports",
+      "feature": "CookieReports consent panel",
+      "class": "T",
+      "pages": 15,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "checks": [
+        {
+          "type": "consent-gate",
+          "path": "/en/startseite",
+          "forbiddenHosts": [
+            "tags.tiqcdn.com",
+            "policy.cookiereports.com"
+          ]
+        },
+        {
+          "type": "martech",
+          "path": "/en/startseite",
+          "mode": "gate",
+          "forbiddenHosts": [
+            "tags.tiqcdn.com",
+            "policy.cookiereports.com"
+          ]
+        }
+      ],
+      "owner": "enable consent.cmp in stardust/martech-contract.json"
+    },
+    {
+      "id": "tag-tealium",
+      "feature": "Tealium iQ (utag.js)",
+      "class": "T",
+      "pages": 15,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "checks": [
+        {
+          "type": "martech",
+          "path": "/en/startseite/therapiegebiete/cvrm/diabetes",
+          "mode": "gate",
+          "forbiddenHosts": [
+            "tags.tiqcdn.com",
+            "policy.cookiereports.com"
+          ]
+        }
+      ],
+      "owner": "enable route tealium, rewrite path rules"
+    },
+    {
+      "id": "rum",
+      "feature": "Helix RUM",
+      "class": "T",
+      "pages": 15,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "checks": [
+        {
+          "type": "no-page-errors",
+          "paths": [
+            "/en/startseite",
+            "/en/startseite/produkte",
+            "/en/startseite/contact-us",
+            "/en/startseite/therapiegebiete/cvrm/diabetes",
+            "/en/startseite/therapiegebiete/onkologie/haematologie"
+          ]
+        }
+      ],
+      "verifiedBy": "boilerplate RUM"
+    },
+    {
+      "id": "copd-accordion",
+      "feature": "in-page accordion / product tabs",
+      "class": "X",
+      "pages": 2,
+      "disposition": "client-only",
+      "reproducibility": "self",
+      "status": "done",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/en/startseite/therapiegebiete/ri/copd",
+          "selector": ".accordion-item .accordion-header",
+          "min": 1
+        },
+        {
+          "type": "dom-count",
+          "path": "/en/startseite/produkte",
+          "selector": ".product-tabs-tab",
+          "min": 3
+        }
+      ],
+      "verifiedBy": "motion/interaction parity at recreate"
+    }
+  ]
+}

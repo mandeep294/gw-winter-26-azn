@@ -1,0 +1,146 @@
+/* en-startseite-produkte-html (listing archetype) — modules new on this page, on top of canon.css.
+   Values lifted from the source theme (wese-hcp-portal-v1: breadcrumb, socialfeatures, tabs, container,
+   teaser) and the measured specs stardust/replica/spec/en-startseite-produkte-html-{1440,360}.json.
+   Owned here (not canon): breadcrumb, page-hero variant, social actions, tabs, protected product cards,
+   image band, in-flow revision id. */
+
+/* ---- Breadcrumb (sits between the header and <main>, as on the source) ---- */
+.breadcrumb .cmp-breadcrumb {
+  width: 100%; max-width: 100%; margin: auto; padding: 0 16px;
+  font-family: var(--font-title); font-size: 10px; line-height: 18px; font-weight: 400;
+}
+.cmp-breadcrumb__list { margin: 0; padding: 0; list-style: none; }
+.cmp-breadcrumb__item { display: inline-block; padding: 6px 0; margin-right: 12px; vertical-align: middle; }
+.cmp-breadcrumb__item:last-child { margin-right: 0; }
+/* separator: the source's Font Awesome "play" glyph (no captured file) drawn as a triangle */
+.cmp-breadcrumb__item:not(:last-child)::after {
+  content: ""; display: inline-block; position: relative; bottom: 1px; margin-left: 6px;
+  width: 0; height: 0; font-size: 8px;
+  border-left: .75em solid currentColor; border-top: .45em solid transparent; border-bottom: .45em solid transparent;
+}
+.cmp-breadcrumb__item-link { text-decoration: none; }
+.cmp-breadcrumb__item--active, .cmp-breadcrumb__item--active span { color: var(--textColor-interaction); }
+@media (min-width: 768px) {
+  .breadcrumb .cmp-breadcrumb { padding: 0 20px; font-size: 14px; line-height: 16px; }
+  .cmp-breadcrumb__item:not(:last-child)::after { font-size: 10px; bottom: 2px; }
+}
+@media (min-width: 1280px) {
+  .breadcrumb .cmp-breadcrumb { max-width: var(--content-max); padding: 0; }
+}
+
+/* ---- Theme base rule used by this page (theme: sub,sup) ---- */
+sub, sup { font-size: 10px; line-height: 0; }
+
+/* ---- Spacing helpers ---- */
+.container--tb-space { padding-top: 20px; padding-bottom: 20px; }
+.text--large { font-size: 18px; line-height: 28px; }
+.text--right { text-align: right; }
+
+/* ---- Social actions (static: dynamic-features.md) ---- */
+.social-actions { display: grid; padding: 0 16px; }
+.social-actions__list { display: flex; justify-content: flex-start; gap: 10px; margin: 0; padding: 0; list-style: none;
+  width: fit-content; }
+.social-actions__item { padding: 0; }
+.social-actions__share { order: 3; }
+.social-actions__icon { display: block; padding: 4px 8px; border-radius: 4px; }
+.social-actions__icon .icon { display: inline-block; font-size: 20px; line-height: 20px; color: var(--textColor-interaction); }
+.social-actions__share .icon { font-size: 18px; }
+.icon-heart::before { content: "\e91d"; }
+.icon-bookmark::before { content: "\e91b"; }
+.icon-share::before { content: "\e915"; }
+@media (min-width: 768px) {
+  .social-actions { padding: 0; }
+}
+
+/* ---- Tabs (fixed-width list, left aligned; tablist scrolls on small screens) ---- */
+.tabs--list-items-fixed-width { max-width: 100vw; overflow: hidden; }
+.tabs__tablist-wrapper {
+  position: relative; display: flex; width: 100%; max-width: var(--content-max); margin: 0 auto; padding: 8px 0;
+  background-color: var(--bgColor-supporting-2); border-bottom: 1px solid var(--borderColor-1);
+}
+.tabs__tablist-wrapper::before, .tabs__tablist-wrapper::after {
+  content: ""; position: absolute; top: 0; width: 100%; height: 100%; box-sizing: content-box;
+  background-color: var(--bgColor-supporting-2); border-bottom: 1px solid var(--borderColor-1);
+}
+.tabs__tablist-wrapper::before { left: -100%; }
+.tabs__tablist-wrapper::after { right: -100%; }
+.tabs__tablist {
+  display: flex; flex-wrap: nowrap; width: auto; margin: 0 auto 0 0; padding: 0; list-style: none;
+  overflow: auto; white-space: nowrap; scrollbar-width: none; scroll-behavior: smooth;
+}
+.tabs__tablist::-webkit-scrollbar { display: none; }
+.tabs__tab {
+  display: block; flex-shrink: 0; padding: 10px 16px; cursor: pointer;
+  font-family: var(--font-title); font-size: 14px; line-height: 18px; border-bottom: 1px solid transparent;
+}
+.tabs__tab:hover { color: var(--textColor-title-2); }
+.cmp-tabs__tab--active { color: var(--textColor-title-2); border-bottom-color: var(--textColor-interaction); }
+.tabs__tabpanel { display: none; }
+.cmp-tabs__tabpanel--active { display: block; }
+@media (min-width: 768px) { .tabs__tab { line-height: 16px; } }
+
+/* ---- Protected product cards (blurred teaser under the sign-in overlay, as captured) ---- */
+.product-cards { display: flex; flex-direction: column; gap: 10px; }
+.product-card { position: relative; overflow: hidden; }
+.product-card__teaser { display: flex; flex-direction: column; filter: blur(7px);
+  border: 1px solid var(--borderColor-2, #D8DFDE); }
+.product-card__image { width: 100%; padding: 0; line-height: 0; }
+.product-card__image img { display: block; width: 100%; height: auto; }
+.product-card__image a { display: block; }
+.product-card__image .img--desktop { display: none; }
+.product-card__content { display: flex; flex-direction: column; gap: 16px; padding: 24px 16px; text-align: center; }
+.product-card__title { font-size: 26px; line-height: 34px; word-break: break-word; }
+.product-card__title a { color: inherit; text-decoration: none; }
+.product-card__description p { margin: 0; }
+.product-card__overlay {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  display: flex; justify-content: center; align-items: center;
+  background-color: var(--bgColor-secondary-3); opacity: .9;
+}
+.product-card__overlay-content {
+  position: relative; z-index: 1; display: flex; align-items: center; justify-content: center;
+  padding: 15px; color: var(--textColor-body-2);
+}
+.product-card__overlay-content .text { text-align: center; }
+.product-card__overlay-content .cmp-text { display: flex; flex-direction: column; gap: 12px; }
+.product-card__overlay-content p { margin: 0; font-family: var(--font-title); font-size: 26px; line-height: 34px; }
+.product-card__overlay-content .button-primary { margin-top: 20px; vertical-align: top; }
+.product-card__overlay-content .button-primary:hover { opacity: .8; }
+@media (min-width: 768px) {
+  .product-cards { flex-direction: row; flex-wrap: wrap; }
+  .product-card { flex: 1 1 calc(33.33% - 6.67px); max-width: calc(33.33% - 6.67px); border-radius: 8px; }
+  .product-card__teaser { border-radius: 8px; overflow: hidden; }
+  .product-card__image .img--desktop { display: block; }
+  .product-card__image .img--mobile { display: none; }
+  .product-card__content { padding: 24px; }
+}
+
+/* ---- Image band (teaser--home-hero + teaser--text-center on a supporting-1 band) ---- */
+.band { background-color: var(--bgColor-supporting-1); }
+.band__inner { width: 100%; max-width: 100%; margin: auto; }
+.teaser--text-center .cmp-teaser__image a { display: block; }
+.teaser--text-center .cmp-teaser__image .img--desktop { display: none; }
+.teaser--text-center .cmp-teaser__content { align-items: center; }
+.teaser--text-center .cmp-teaser__content > * { text-align: center; margin-left: auto; margin-right: auto; }
+.teaser--text-center .cmp-teaser__title a { color: var(--textColor-body-2); text-decoration: none; }
+.teaser--text-center .cmp-teaser__title .line { display: block; }
+@media (min-width: 768px) {
+  .teaser--text-center .cmp-teaser__image .img--desktop { display: block; }
+  .teaser--text-center .cmp-teaser__image .img--mobile { display: none; }
+}
+@media (min-width: 768px) and (max-width: 1279px) { .band__inner { padding: 0 20px; } }
+@media (min-width: 1280px) { .band__inner { max-width: var(--content-max); } }
+
+/* product title: the source nests a block <p> in the title link (box 36px tall, 1px over the 34px h4 line on each side) */
+.product-card__title span { display: block; line-height: 36px; margin: -1px 0; }
+
+/* hidden share / error / sign-in popups (hidden at rest on the source) */
+.social-actions__wrapper { position: relative; width: fit-content; }
+.social-actions__popup[hidden] { display: none; }
+.icon-close::before { content: "\e90c"; }
+@media (min-width: 768px) { .social-actions__wrapper { display: flex; justify-self: flex-end; } }
+
+/* sticky tab bar (observed live: the tablist wrapper gets cmp-tabs__tablist--sticky once scrolled past) */
+.tabs--sticky .tabs__tablist-wrapper.cmp-tabs__tablist--sticky {
+  z-index: 3; position: fixed; top: 0; left: 50%; transform: translateX(-50%); width: 100%;
+}

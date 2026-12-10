@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "unit": "cluster-article",
+      "page": "en-startseite-therapiegebiete-ri-copd-html",
+      "module": "feature-card-trio",
+      "sourceClass": "teaser--title-color-core",
+      "delta": "card title colour rgb(131,0,81) instead of body colour (variance probe card heading)",
+      "decision": "not reproduced: one-page look on a block this unit does not own; pixel impact < 0.1 %",
+      "evidence": "stardust/.work/rollout/cluster-article/variance.json"
+    },
+    {
+      "unit": "cluster-article",
+      "page": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+      "module": "page-hero",
+      "sourceClass": "teaser--image-overlay-none",
+      "delta": "hero without the dark image overlay",
+      "decision": "not reproduced (page-hero owned by C0); row passes",
+      "evidence": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-onkologie-brustkrebs-html/pixel.json"
+    },
+    {
+      "unit": "cluster-article",
+      "page": "en-startseite-therapiegebiete-ri-copd-html",
+      "module": "default content",
+      "sourceClass": "<p>&nbsp;</p> spacer paragraphs",
+      "delta": "blank lines between paragraphs dropped by the delivery pipeline",
+      "decision": "section token p-gap / l-gap and media-text-row variant p-gap restore a 24px gap between paragraphs of those containers (approximation: every paragraph pair)",
+      "evidence": "ycompare COPD 1440 before/after: -964 -> -154 px"
+    }
+  ]
+}

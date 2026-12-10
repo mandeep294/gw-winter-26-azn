@@ -1,0 +1,45 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --bg-color-core-1: #830051;
+  --bg-color-core-2: #4f0031;
+  --bg-color-core-3: #d0006f;
+  --bg-color-secondary-1: #f0ab00;
+  --bg-color-secondary-2: #9db0ac;
+  --bg-color-secondary-3: #3c4242;
+  --bg-color-supporting-1: #ebefee;
+  --bg-color-supporting-2: #ffffff;
+  --text-color-body-1: #3c4242;
+  --text-color-body-2: #ffffff;
+  --text-color-title-1: #830051;
+  --text-color-title-2: #d0006f;
+  --text-color-interaction: #d0006f;
+  --text-gap: 10px;
+  --border-color-1: #ebefee;
+  --border-color-3: #d8dada;
+  --border-color-4: #3c4242;
+  --border-color-7: #b2b4b4;
+  --button-primary-bg-color: #d0006f;
+  --button-primary-border-color: #d0006f;
+  --button-primary-text-color: #ffffff;
+  --button-secondary-border-color: #d0006f;
+  --button-secondary-text-color: #d0006f;
+  --table-bg-color-1: #c4cfcd;
+  --font-title: "Lexia", serif;
+  --font-body: "Inter-Regular", sans-serif;
+  --font-medium: "Inter-Medium", sans-serif;
+  --font-bold: "Inter-Bold", sans-serif;
+  --font-icon: icomoon;
+  --content-max: 1180px;
+  --gutter-mobile: 16px;
+  --space-md: 20px;
+  --space-sm: 20px;
+  --nav-height: 86px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --space-md: 40px;
+    --text-gap: 16px;
+  }
+}

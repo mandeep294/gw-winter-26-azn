@@ -1,0 +1,222 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4096,
+    "mode": "overlap"
+  },
+  "heightDelta": 20,
+  "differingPixels": 192260,
+  "pct": 1.83,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4096,
+      "pct": 0.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.55,
+    "differingPixels": 57860,
+    "compared": {
+      "width": 2560,
+      "height": 4116,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2303,
+        "shift": -16,
+        "cumulative": -16
+      },
+      {
+        "y": 3423,
+        "shift": -4,
+        "cumulative": -20
+      }
+    ],
+    "maxOffset": 20,
+    "totalShift": 20,
+    "insertedRows": 0,
+    "deletedRows": 20,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.2,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.8,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4116,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 41,
+    "totalShift": 20,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "733a50e136263826",
+      "options": "44b96d6b6e68b380",
+      "reference": "4c8097aefab30fbd",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "2cd51ff24d92a7b3",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "43f633b6537af092",
+      "shared code": "9fd3c26de61c587e",
+      "block approval-code": "a69c9e404766a707",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block feature-card-trio": "d7145fe488044610",
+      "block media-text-row": "ea179ec0412e19f0",
+      "block page-hero": "34e1c1ef1cbe486b",
+      "block product-info-cta-band": "d111e2fe1e258608",
+      "block references": "b60bb0b527264b95",
+      "block social-actions": "4190da65d660eb7d"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 160,
+          "controls": 26,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T11:53:28.217Z"
+  }
+}

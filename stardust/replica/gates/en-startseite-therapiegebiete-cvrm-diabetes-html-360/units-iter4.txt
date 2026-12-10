@@ -1,0 +1,31 @@
+[live-session] waiting to pace live navigations to www.myastrazeneca.ch (15000 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 360px, tol 4px — https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html vs http://localhost:8791/en-startseite-therapiegebiete-cvrm-diabetes-html-proposed.html
+unit 1 of stat-feature-cards (required) .container--3-column-wrap > .cmp-container > .teaser=.cards > .card: origin 0,1376 360×292 vs served 0,1376 360×292 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.cmp-image__image#1" | 0,0 360×146 | 0,0 360×146 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.cmp-teaser__content#1" | 0,146 360×146 | 0,146 360×146 | 0 | 0 | 0 | 0 | ✓ |
+| heading "incidence" | 123,170 114×34 | 123,170 114×34 | 0 | 0 | 0 | 0 | ✓ |
+| text "around 500,000 people are living wit" | 16,220 328×48 | 16,220 328×48 | 0 | 0 | 0 | 0 | ✓ |
+| text "1" | 266,246 5×12 | 266,246 5×12 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | — | 0,0 360×146 | | | | | 🟡 extra |
+unit 2 of stat-feature-cards (required) .container--3-column-wrap > .cmp-container > .teaser=.cards > .card: origin 0,1678 360×316 vs served 0,1678 360×316 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.cmp-image__image#1" | 0,0 360×146 | 0,0 360×146 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.cmp-teaser__content#1" | 0,146 360×170 | 0,146 360×170 | 0 | 0 | 0 | 0 | ✓ |
+| heading "secondary diseases" | 63,170 234×34 | 63,170 234×34 | 0 | 0 | 0 | 0 | ✓ |
+| text "diabetes is one of the main causes o" | 16,220 328×72 | 16,220 328×72 | 0 | 0 | 0 | 0 | ✓ |
+| text "2" | 315,269 6×12 | 315,269 6×12 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | — | 0,0 360×146 | | | | | 🟡 extra |
+unit 3 of stat-feature-cards (required) .container--3-column-wrap > .cmp-container > .teaser=.cards > .card: origin 0,2003 360×316 vs served 0,2003 360×316 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.cmp-image__image#1" | 0,0 360×146 | 0,0 360×146 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.cmp-teaser__content#1" | 0,146 360×170 | 0,146 360×170 | 0 | 0 | 0 | 0 | ✓ |
+| heading "mortality" | 126,170 107×34 | 126,170 107×34 | 0 | 0 | 0 | 0 | ✓ |
+| text "in 2019, diabetes and diabetes-relat" | 16,220 328×72 | 16,220 328×72 | 0 | 0 | 0 | 0 | ✓ |
+| text "6" | 244,270 6×12 | 244,270 6×12 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | — | 0,0 360×146 | | | | | 🟡 extra |
+Units: 3 compared; elements within 15, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/en-startseite-therapiegebiete-cvrm-diabetes-html-360/units-iter4.json

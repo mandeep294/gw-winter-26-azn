@@ -1,0 +1,888 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 15,
+    "selection": "pages",
+    "max": 0,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/icon-favicon.ico",
+    "file": "assets/favicon.ico"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 15,
+    "pagesWithSameSiteData": 15,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 15,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.myastrazeneca.ch",
+        "path": "/bin/secureCookies",
+        "query": [
+          "cookieName"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/bin/secureCookies",
+        "pages": 15,
+        "examples": [
+          "en-startseite-html",
+          "en-startseite-contact-us-html",
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "astrazenecauklimited.tt.omtrdc.net",
+        "path": "/rest/v1/delivery",
+        "query": [
+          "client",
+          "sessionId",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://astrazenecauklimited.tt.omtrdc.net/rest/v1/delivery",
+        "pages": 15,
+        "examples": [
+          "en-startseite-html",
+          "en-startseite-contact-us-html",
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/init",
+        "query": [
+          "dh",
+          "dnt",
+          "dw",
+          "gdpr",
+          "href",
+          "ori",
+          "p",
+          "page",
+          "pxr",
+          "ref",
+          "res",
+          "ret",
+          "s",
+          "time",
+          "title",
+          "to",
+          "tz",
+          "u",
+          "url",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://us01.rec.mouseflow.com/init",
+        "pages": 15,
+        "examples": [
+          "en-startseite-html",
+          "en-startseite-contact-us-html",
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/html",
+        "query": [
+          "gz",
+          "page",
+          "session",
+          "website"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://us01.rec.mouseflow.com/html",
+        "pages": 15,
+        "examples": [
+          "en-startseite-html",
+          "en-startseite-contact-us-html",
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/contact-us/jcr:content.getFormServices.json",
+        "query": [
+          "analyticsFormName",
+          "analyticsObject",
+          "autopopulateMapping",
+          "consentCookieCheck",
+          "currentPath",
+          "fetchHCM",
+          "fetchProfile",
+          "formId",
+          "formName",
+          "formService",
+          "idx",
+          "marketCode",
+          "nc",
+          "nodePath",
+          "notAvailableText",
+          "pagePath",
+          "pageUrl",
+          "prepopulateFieldList",
+          "redirectPath",
+          "routerConfiguration",
+          "type"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/contact-us/jcr:content.getFormServices.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-contact-us-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/contact-us/jcr:content.getSecureCookies.json",
+        "query": [
+          "cookieName"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/contact-us/jcr:content.getSecureCookies.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-contact-us-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/contact-us/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/contact-us/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-contact-us-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/produkte/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/produkte/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/dom",
+        "query": [
+          "gz"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://us01.rec.mouseflow.com/dom",
+        "pages": 1,
+        "examples": [
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/acutecare/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/acutecare/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-cvrm-acutecare-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-cvrm-diabetes-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/ri/lupus/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/ri/lupus/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/ri/copd/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/ri/copd/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-ri-copd-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/events",
+        "query": [
+          "lh",
+          "li",
+          "ls",
+          "p",
+          "pst",
+          "s",
+          "v",
+          "w"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://us01.rec.mouseflow.com/events",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-ri-asthma-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/ri/asthma/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/ri/asthma/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-ri-asthma-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-haematologie-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "apvc",
+          "auid",
+          "did",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.enable_event_matching_conversions",
+          "fmt",
+          "frm",
+          "gcd",
+          "gdid",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft",
+          "tid",
+          "tids"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-haematologie-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "did",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gdid",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/rmkt/collect/18147999888/",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-haematologie-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/lungenkrebs/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/lungenkrebs/jcr:content.socialFeaturesPost.json",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "tags.tiqcdn.com",
+        "pages": 15,
+        "examples": [
+          "en-startseite-html",
+          "en-startseite-contact-us-html",
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "host": "policy.cookiereports.com",
+        "pages": 15,
+        "examples": [
+          "en-startseite-html",
+          "en-startseite-contact-us-html",
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "host": "rum.hlx.page",
+        "pages": 15,
+        "examples": [
+          "en-startseite-html",
+          "en-startseite-contact-us-html",
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "host": "cdn.mouseflow.com",
+        "pages": 15,
+        "examples": [
+          "en-startseite-html",
+          "en-startseite-contact-us-html",
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "host": "www.google.com",
+        "pages": 1,
+        "examples": [
+          "en-startseite-contact-us-html"
+        ]
+      },
+      {
+        "host": "www.gstatic.com",
+        "pages": 1,
+        "examples": [
+          "en-startseite-contact-us-html"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-haematologie-html"
+        ]
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-haematologie-html"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "aem-sites",
+        "pages": 15,
+        "examples": [
+          "en-startseite-html",
+          "en-startseite-contact-us-html",
+          "en-startseite-produkte-html"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-haematologie-html"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 2,
+        "examples": [
+          "en-startseite-contact-us-html",
+          "en-startseite-contact-us-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-produkte-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/acutecare.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-cvrm-acutecare-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-cvrm-diabetes-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-ri-copd-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/asthma.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-ri-asthma-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-haematologie-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-brustkrebs-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html"
+        ]
+      },
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-10T06:13:40.315Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 15,
+        "selection": "pages",
+        "max": 0,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-10T06:15:14.942Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 15,
+        "selection": "pages",
+        "max": 0,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "en-startseite-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-produkte-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-contact-us-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-copd-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "verdict": "suspect",
+      "notes": "source serves its 404 Error page (HTTP 200) at this URL; the live nav links onkologie/hematology.html instead (out of plan scope). Captured as served."
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+      "verdict": "recaptured",
+      "notes": "first pass kept the CookieReports banner + 70% white overlay over the page; re-crawled with --consent-overlays, thumbnail matches record"
+    }
+  ]
+}

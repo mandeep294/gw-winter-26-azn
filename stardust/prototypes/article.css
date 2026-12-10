@@ -1,0 +1,107 @@
+/* ==========================================================================
+   myAstraZeneca CH — article (therapy-area) module layer, on top of canon.css
+   Shared by the 11 therapy-area pages. Modules:
+     breadcrumb (.breadcrumb), page hero (canon .teaser--home-hero + .page-hero),
+     social actions (.social-actions), section spacing utilities,
+     media-text rows (.media-text, --image-right), references / small print
+     (.text--small, .references__list), revision id (canon .vivo).
+   Values: measured specs (stardust/replica/spec/<slug>-{1440,360}.json) and
+   the source theme sheets (breadcrumb, socialfeatures, teaser, text).
+   Breakpoints follow the source: <768 stack, >=768 row, >=1280 1180px content.
+   ========================================================================== */
+
+/* ---- Breadcrumb (sits between the header and <main>, as on the source) ---- */
+.breadcrumb { padding: 0; }
+.cmp-breadcrumb { max-width: 100%; width: 100%; margin: auto; padding: 0 16px;
+  font-family: var(--font-title); font-size: 10px; line-height: 18px; font-weight: 400; }
+.cmp-breadcrumb__list { margin: 0; padding: 0; list-style: none; }
+.cmp-breadcrumb__item { display: inline-block; padding: 6px 0; margin-right: 12px; vertical-align: middle; }
+.cmp-breadcrumb__item:last-child { margin-right: 0; }
+/* separator: play glyph (Font Awesome U+F04B on the source), drawn as a CSS triangle */
+.cmp-breadcrumb__item:not(:last-child)::after {
+  content: ""; display: inline-block; position: relative; bottom: 1px; margin-left: 6px;
+  width: 0; height: 0; border-style: solid; border-width: 3.5px 0 3.5px 6px;
+  border-color: transparent transparent transparent var(--textColor-body-1);
+}
+/* measured live: intermediate levels render #A9A9A9, Home the body colour; no hover change (motion-observe) */
+.cmp-breadcrumb__item-link, .cmp-breadcrumb__item-link:hover { color: var(--textColor-body-1); text-decoration: none; }
+.cmp-breadcrumb__item:not(:first-child) .cmp-breadcrumb__item-link,
+.cmp-breadcrumb__item:not(:first-child) .cmp-breadcrumb__item-link:hover { color: #A9A9A9; }
+.cmp-breadcrumb__item--active, .cmp-breadcrumb__item--active span { color: var(--textColor-interaction); }
+@media (min-width: 768px) {
+  .cmp-breadcrumb { padding: 0 20px; font-size: 14px; line-height: 16px; }
+  .cmp-breadcrumb__item:not(:last-child)::after { bottom: 2px; border-width: 4.5px 0 4.5px 8px; }
+}
+@media (min-width: 1280px) { .cmp-breadcrumb { max-width: var(--content-max); padding: 0; } }
+
+/* ---- Page hero: canon .teaser--home-hero; title only, 1440x250 banner ---- */
+.page-hero .cmp-teaser__title p, .page-hero .cmp-teaser__title span { margin: 0; }
+
+/* ---- Social actions (like / save / share; static — dynamics disposition) ---- */
+.social-actions { display: grid; padding: 0 16px; }
+.social-actions__list { display: flex; justify-content: flex-start; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.social-actions__item { padding: 0; }
+.social-actions__item--share { order: 3; }
+.social-actions__button { display: block; margin: 0; padding: 4px 8px; border: 0; border-radius: 4px; background: none;
+  font: inherit; line-height: 24px; color: inherit; cursor: pointer; }
+.social-actions__icon { display: inline-block; vertical-align: baseline; width: 20px; height: 20px;
+  font-family: var(--font-icon); font-size: 20px; line-height: 1; font-style: normal; font-weight: normal;
+  color: var(--textColor-interaction); -webkit-font-smoothing: antialiased; }
+.social-actions__item--like .social-actions__icon::before { content: "\e91d"; }
+.social-actions__item--save .social-actions__icon::before { content: "\e91b"; }
+.social-actions__item--share .social-actions__icon { font-size: 18px; }
+.social-actions__item--share .social-actions__icon::before { content: "\e915"; }
+@media (min-width: 768px) {
+  .social-actions { padding: 0; }
+  .social-actions__list { justify-self: end; justify-content: flex-end; }
+  .social-actions__item--share .social-actions__icon { font-size: 20px; }
+}
+.social-actions + .text { margin-top: var(--text-gap); }
+
+/* ---- Section spacing utilities (container--desktop-tb-space[-md]: desktop only) ---- */
+@media (min-width: 768px) {
+  .container--desktop-tb-space { padding-top: 20px; padding-bottom: 20px; }
+  .container--desktop-tb-space-md { padding-top: 40px; padding-bottom: 40px; }
+}
+
+/* ---- Media-text row (teaser--text-left / teaser--text-image) ---- */
+.media-text { display: flex; flex-direction: column; position: relative; }
+.media-text__image { width: 100%; }
+.media-text__image picture { display: block; }
+.media-text__image img { display: block; width: 100%; height: auto; }
+.media-text__content { display: flex; flex-direction: column; gap: 16px; padding: 24px 16px; text-align: left;
+  color: var(--textColor-body-1); }
+.media-text__body { font-family: var(--font-body); font-size: 16px; line-height: 24px; }
+.media-text__body p { margin: 0; }
+.media-text__body ul, .media-text__body ol { margin: 0; padding: 4px 0 10px 20px; }
+@media (min-width: 768px) {
+  .media-text { flex-direction: row; }
+  .media-text__image { order: 0; width: 50%; padding: 0 15px 0 0; }
+  .media-text__content { order: 2; width: 50%; padding: 0 0 0 15px; }
+  .media-text--image-right .media-text__content { order: 1; padding: 0 15px 0 0; }
+  .media-text--image-right .media-text__image { order: 2; padding: 0 0 0 15px; }
+  .media-text__body ul, .media-text__body ol { padding-bottom: 12px; }
+}
+
+/* ---- References / small print (text--small) ---- */
+.text--small { font-family: var(--font-medium); font-size: 12px; line-height: 20px; }
+/* observed live: reference links do not change on hover (motion-observe) */
+.text--small a:hover { color: inherit; }
+.text--small ol, .text--small ul { margin: 0; padding: 4px 0 10px 20px; }
+@media (min-width: 768px) { .text--small ol, .text--small ul { padding-bottom: 12px; } }
+
+/* ---- CTA band: the source's mobile image does not load (0x0, 16x16 box) ---- */
+.cta-band__image img.img--unloaded { width: 16px; height: 16px; }
+
+/* ---- Rich text details shared by article modules (source text/teaser theme) ---- */
+main sup, main sub { font-size: 10px; line-height: 0; }
+.text ul, .text ol, .text a { overflow-wrap: break-word; word-break: break-word; }
+.text ul, .text ol { list-style-position: outside; }
+/* the references block keeps its trailing text margin inside (the source's cmp-container is a BFC) */
+.references { display: flow-root; }
+/* teaser--text-left: content children shrink to their text and sit left (source: margin-right auto) */
+.media-text__content > * { margin-left: 0; margin-right: auto; text-align: left; }
+
+/* social actions: the source's share / error / sign-in popups (hidden at rest; static — dynamics disposition) */
+.social-actions__popup[hidden] { display: none; }
+.social-actions__close::before { content: "\e90c"; font-family: var(--font-icon); }

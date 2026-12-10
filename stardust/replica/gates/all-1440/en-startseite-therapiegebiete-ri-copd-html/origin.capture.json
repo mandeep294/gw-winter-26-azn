@@ -1,0 +1,21 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-ri-copd-html/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 9,
+    "intervals": 6,
+    "chains": 3,
+    "delays": [
+      5000,
+      10000
+    ]
+  },
+  "fontsFailed": [],
+  "deadFaces": []
+}

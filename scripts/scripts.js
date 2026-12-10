@@ -10,6 +10,7 @@ import {
   loadSections,
   loadCSS,
   buildBlock,
+  getMetadata,
 } from './aem.js';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
@@ -160,7 +161,9 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
-  document.documentElement.lang = 'en';
+  import('./martech.js').then((m) => m.loadConsent());
+  // a page in another locale (e.g. German chrome) names it in its Language metadata
+  document.documentElement.lang = getMetadata('language') || 'en';
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {

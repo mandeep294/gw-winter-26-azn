@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "probe": "content-diff",
+      "kind": "MISSING PLACEHOLDER",
+      "text": "Enter Search Term",
+      "root": "footer",
+      "reason": "Source a11y defect, look-neutral: the live searchbox wrapper carries role=\"contentinfo\", so the live footer root resolves to the header search field. The build keeps the same input and placeholder in the header search toggle (canon) and gives the contentinfo role to the real footer. Decided hands-off by the replica archetype agent (en-startseite-html), evidence stardust/replica/gates/en-startseite-html-1440/content-diff-iter1.txt."
+    },
+    {
+      "probe": "chrome-parity",
+      "kind": "MISSING",
+      "text": "Mobile Navigation Menu",
+      "root": "header",
+      "reason": "Look-neutral: on the live page the name sits on an empty, unrendered mobile-overlay <div> that JS fills only below 1024px. The build names the visible mobile-menu button (\"Mobile Navigation Menu\", <1024px) and the open overlay dialog; at 1440 neither side renders the control. Decided hands-off by the replica archetype agent (en-startseite-html)."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "MISSING PLACEHOLDER",
+      "text": "Suchbegriff eingeben",
+      "root": "footer",
+      "reason": "Same source a11y defect as the accepted 'Enter Search Term' entry, on the German chrome the source serves for the 404 page (en-startseite-therapiegebiete-onkologie-haematologie-html): the live searchbox wrapper carries role=\"contentinfo\", so the live footer root resolves to the header search field. The build keeps the same input and placeholder in the header search toggle and gives contentinfo to the real footer. Decided hands-off by the replica archetype agent (listing/unique/form), evidence stardust/replica/gates/en-startseite-therapiegebiete-onkologie-haematologie-html-1440/content-diff-iter1.txt."
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "a": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-ri-copd-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-ri-copd-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 15408,
+    "mode": "overlap"
+  },
+  "heightDelta": 261,
+  "differingPixels": 2192559,
+  "pct": 5.56,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-ri-copd-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 3.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 10.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 3.8
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 4.2
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 3.3
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 3.6
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 8.2
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 11.2
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 2.9
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 2.8
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 3.4
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 6.1
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 22.4
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 6.5
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 2.8
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 5.6
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 13.2
+    },
+    {
+      "y0": 14500,
+      "y1": 15000,
+      "pct": 22.8
+    },
+    {
+      "y0": 15000,
+      "y1": 15408,
+      "pct": 10.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.63,
+    "differingPixels": 1463642,
+    "compared": {
+      "width": 2560,
+      "height": 15741,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3256,
+        "shift": -6,
+        "cumulative": -6
+      },
+      {
+        "y": 4045,
+        "shift": -40,
+        "cumulative": -46
+      },
+      {
+        "y": 4232,
+        "shift": -16,
+        "cumulative": -62
+      },
+      {
+        "y": 5892,
+        "shift": 8,
+        "cumulative": -54
+      },
+      {
+        "y": 6967,
+        "shift": -40,
+        "cumulative": -94
+      },
+      {
+        "y": 7193,
+        "shift": -8,
+        "cumulative": -102
+      },
+      {
+        "y": 9128,
+        "shift": 8,
+        "cumulative": -94
+      },
+      {
+        "y": 9975,
+        "shift": -16,
+        "cumulative": -110
+      },
+      {
+        "y": 10148,
+        "shift": -16,
+        "cumulative": -126
+      },
+      {
+        "y": 10312,
+        "shift": -16,
+        "cumulative": -142
+      },
+      {
+        "y": 10522,
+        "shift": -68,
+        "cumulative": -210
+      },
+      {
+        "y": 11632,
+        "shift": -16,
+        "cumulative": -226
+      },
+      {
+        "y": 12194,
+        "shift": -41,
+        "cumulative": -267
+      },
+      {
+        "y": 12628,
+        "shift": -34,
+        "cumulative": -301
+      },
+      {
+        "y": 13062,
+        "shift": -1,
+        "cumulative": -302
+      },
+      {
+        "y": 13158,
+        "shift": -2,
+        "cumulative": -304
+      },
+      {
+        "y": 13254,
+        "shift": -2,
+        "cumulative": -306
+      },
+      {
+        "y": 13351,
+        "shift": -2,
+        "cumulative": -308
+      },
+      {
+        "y": 13448,
+        "shift": -2,
+        "cumulative": -310
+      },
+      {
+        "y": 13545,
+        "shift": -2,
+        "cumulative": -312
+      },
+      {
+        "y": 13597,
+        "shift": -1,
+        "cumulative": -313
+      },
+      {
+        "y": 13717,
+        "shift": -4,
+        "cumulative": -317
+      },
+      {
+        "y": 14498,
+        "shift": 16,
+        "cumulative": -301
+      },
+      {
+        "y": 15330,
+        "shift": 40,
+        "cumulative": -261
+      }
+    ],
+    "maxOffset": 317,
+    "totalShift": 405,
+    "insertedRows": 72,
+    "deletedRows": 333,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.2,
+        "unaligned": 3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 11.2,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 4.2,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 4.8,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.7,
+        "unaligned": 10.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 6.7,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 3.2,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 2.8,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 3.4,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 3.8,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 2.1,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 6,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 7,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 13.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 1,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 3.8,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 8.6,
+        "unaligned": 22.4
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 7,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 1.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 2.1,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 3.4,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 0.8,
+        "unaligned": 22.8
+      },
+      {
+        "y0": 15000,
+        "y1": 15500,
+        "pct": 7.6,
+        "unaligned": null
+      },
+      {
+        "y0": 15500,
+        "y1": 15669,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/en-startseite-therapiegebiete-ri-copd-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 157,
+    "totalShift": 405,
+    "pass": false
+  },
+  "reason": "offsets: 24 step(s), 405px total — −6px at y=3256, −40px at y=4045, −16px at y=4232, +8px at y=5892, −40px at y=6967, −8px at y=7193, … 18 more (bound 157px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/copd",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/copd",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "733a50e136263826",
+      "options": "44b96d6b6e68b380",
+      "reference": "32acc1ff74da7c89",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "1b79218db4c225e3",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "d4861c3988b812a8",
+      "shared code": "9fd3c26de61c587e",
+      "block accordion": "0d7b6332ff7786f1",
+      "block back-to-top": "a5d6b2f06e2b0184",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block data-table": "340a81f5edb27796",
+      "block feature-card-trio": "d7145fe488044610",
+      "block in-page-nav": "83914a53ef9abe22",
+      "block media-text-row": "ea179ec0412e19f0",
+      "block page-hero": "34e1c1ef1cbe486b",
+      "block product-info-cta-band": "d111e2fe1e258608",
+      "block references": "b60bb0b527264b95",
+      "block resource-cards": "9843157b811ecc60",
+      "block social-actions": "4190da65d660eb7d"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 525,
+          "controls": 67,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T12:01:40.589Z"
+  }
+}

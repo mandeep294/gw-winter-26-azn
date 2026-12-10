@@ -1,0 +1,26 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-1738247",
+  "title": "product-info-cta-band",
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "body",
+      "type": "richtext",
+      "required": true
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": true
+    },
+    {
+      "name": "image",
+      "type": "image"
+    }
+  ]
+}

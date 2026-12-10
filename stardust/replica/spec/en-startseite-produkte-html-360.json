@@ -1,0 +1,187 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-10T07:23:22.758Z",
+  "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+  "width": 360,
+  "main": ".root > .cmp-container > .container.responsivegrid",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 2231,
+  "scrollWidth": 360,
+  "root": ".root > .cmp-container > .container.responsivegrid",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Lexia",
+    "n": 8
+   },
+   {
+    "stack": "Inter-Bold",
+    "n": 5
+   },
+   {
+    "stack": "Inter-Regular",
+    "n": 4
+   }
+  ],
+  "loadedFaces": [
+   "icomoon normal normal",
+   "Font Awesome 900 normal",
+   "Lexia 400 normal",
+   "Inter-Regular 400 normal",
+   "Inter-Medium 500 normal",
+   "Inter-Bold 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Inter-Bold",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Bold",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Learn more"
+   },
+   {
+    "key": "26/34 400 Lexia",
+    "fontSize": 26,
+    "lineHeight": 34,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h4": 2,
+     "p": 2
+    },
+    "sample": "Forxiga®"
+   },
+   {
+    "key": "16/24 400 Inter-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Regular",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "Chronic heart failure Chronic kidney disease Type-2 diabetes"
+   },
+   {
+    "key": "36/40 400 Lexia",
+    "fontSize": 36,
+    "lineHeight": 40,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h1": 1,
+     "h2": 1
+    },
+    "sample": "Our products"
+   },
+   {
+    "key": "14/18 400 Lexia",
+    "fontSize": 14,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "li": 2
+    },
+    "sample": "Cardiovascular, Renal & Metabolism"
+   },
+   {
+    "key": "18/28 400 Inter-Regular",
+    "fontSize": 18,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Upon signing in, you will receive further information about our medications, su…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 9
+   },
+   {
+    "color": "rgb(60, 66, 66)",
+    "n": 7
+   },
+   {
+    "color": "rgb(208, 0, 111)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 16,
+   "content": 344,
+   "leftCommon": {
+    "x": 119,
+    "n": 5
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":116,"h":350,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Our products"},
+  {"i":1,"region":"main","y":466,"h":1240,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Cardiovascular, Renal & Metabolism"},
+  {"i":2,"region":"main","y":1706,"h":64,"background":"none","paddingTop":20,"paddingBottom":20,"selectorHint":"div.container.responsivegrid","firstText":"Revision date 05/2026 CH-12812"},
+  {"i":3,"region":"footer","y":38,"h":40,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.cmp-searchbox","firstText":""}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":116,"w":360,"h":350,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,350],"src":"https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/products/banner-mobile.jpg"},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":"h1","text":"Our products","x":16,"y":271,"w":328,"h":40,"fontFamily":"Lexia","fontSize":36,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Cardiovascular, Renal & Metabolism","x":0,"y":546,"w":263,"h":39,"fontFamily":"Lexia","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 0, 111)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Respiratory & Immunology","x":263,"y":546,"w":202,"h":39,"fontFamily":"Lexia","fontSize":14,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(60, 66, 66)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Upon signing in, you will receive further information about our medications, su…","x":16,"y":624,"w":328,"h":140,"fontFamily":"Inter-Regular","fontSize":18,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":5},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1,"y":805,"w":358,"h":145,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1164,471],"src":"https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/products/forxiga-desktop.jpg","href":"https://www.forxiga.ch?source=CH-9757&umedium=Other&ucampaign=myastrazeneca.ch&ucreative=Produktübersicht_Forxiga_english&uadpub=Astrazeneca"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h4","text":"Forxiga®","x":17,"y":974,"w":326,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"https://www.forxiga.ch?source=CH-9757&umedium=Other&ucampaign=myastrazeneca.ch&ucreative=Produktübersicht_Forxiga_english&uadpub=Astrazeneca"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Chronic heart failure Chronic kidney disease Type-2 diabetes","x":17,"y":1024,"w":326,"h":72,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Learn more","x":119,"y":1112,"w":122,"h":42,"fontFamily":"Inter-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.forxiga.ch?source=CH-9757&umedium=Other&ucampaign=myastrazeneca.ch&ucreative=Produktübersicht_Forxiga_english&uadpub=Astrazeneca"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Forxiga® dapagliflozin Learn more","x":101,"y":926,"w":159,"h":130,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Learn more","x":119,"y":1014,"w":122,"h":42,"fontFamily":"Inter-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.forxiga.ch?source=CH-9757&umedium=Other&ucampaign=myastrazeneca.ch&ucreative=Produktübersicht_Forxiga_english&uadpub=Astrazeneca"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1,"y":1190,"w":358,"h":156,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[360,157],"src":"https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/products/xigduo-mobile.jpg","href":"https://www.xigduo.ch?source=CH-9757&umedium=Other&ucampaign=myastrazeneca.ch&ucreative=Produktübersicht_Xigduo_english&uadpub=Astrazeneca"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h4","text":"Xigduo®","x":17,"y":1370,"w":326,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"https://www.xigduo.ch?source=CH-9757&umedium=Other&ucampaign=myastrazeneca.ch&ucreative=Produktübersicht_Xigduo_english&uadpub=Astrazeneca"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Type-2 diabetes","x":17,"y":1420,"w":326,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Learn more","x":119,"y":1460,"w":122,"h":42,"fontFamily":"Inter-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.xigduo.ch?source=CH-9757&umedium=Other&ucampaign=myastrazeneca.ch&ucreative=Produktübersicht_Xigduo_english&uadpub=Astrazeneca"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Xigduo® Dapagliflozin/Metformin HCl Learn more","x":31,"y":1276,"w":298,"h":164,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":4},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Learn more","x":119,"y":1398,"w":122,"h":42,"fontFamily":"Inter-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.xigduo.ch?source=CH-9757&umedium=Other&ucampaign=myastrazeneca.ch&ucreative=Produktübersicht_Xigduo_english&uadpub=Astrazeneca"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":0,"y":1567,"w":360,"h":119,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,475],"src":"https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/contact-us/home-banner.jpg","href":"/en/startseite/contact-us.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h2","text":"Want to know more about our products?","x":16,"y":1537,"w":328,"h":120,"fontFamily":"Lexia","fontSize":36,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"/en/startseite/contact-us.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Contact Us","x":119,"y":1673,"w":121,"h":42,"fontFamily":"Inter-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/en/startseite/contact-us.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Revision date 05/2026 CH-12812","x":16,"y":1726,"w":328,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(60, 66, 66)","lines":1}
+ ]
+}

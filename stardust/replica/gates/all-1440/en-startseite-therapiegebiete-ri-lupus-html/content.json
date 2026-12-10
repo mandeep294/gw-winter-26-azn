@@ -1,0 +1,5258 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T11:19:24.165Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html",
+  "at": "2026-12-10T11:19:24.098Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3872,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite/therapiegebiete/ri/lupus.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite/therapiegebiete/ri/lupus.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite/therapiegebiete/ri/lupus.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-05c981a58a > a.cmp-image__link",
+    "x": 130,
+    "y": 59,
+    "w": 120,
+    "h": 17,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-05c981a58a > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.cmp-megamenu__item.cmp-megamenu__item--level-0 > div.cmp-megamenu__content > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 130,
+    "y": 91,
+    "w": 41,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 201,
+    "y": 91,
+    "w": 94,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 325,
+    "y": 91,
+    "w": 28,
+    "h": 17,
+    "text": "r&i",
+    "href": "/en/startseite/therapiegebiete/ri.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item.cmp-breadcrumb__item--active > span.cmp-breadcrumb--current-pagelink",
+    "x": 382,
+    "y": 91,
+    "w": 40,
+    "h": 17,
+    "text": "Lupus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-082d804c51 > img.cmp-image__image.cmp-image--desktop",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 250,
+    "text": "",
+    "file": "banner-header"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-082d804c51 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "systemic lupus erythematosus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "text": "Systemic lupus erythematosus"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-ed804313a9 > h2.cmp-title__text.cmp-title__text--h2",
+    "x": 130,
+    "y": 404,
+    "w": 1180,
+    "h": 50,
+    "level": 2,
+    "text": "lupus - a disease with a thousand faces"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-ed804313a9 > h2.cmp-title__text.cmp-title__text--h2 > span",
+    "x": 130,
+    "y": 401,
+    "w": 833,
+    "h": 56,
+    "text": "Lupus - a disease with a thousand faces"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-89f6438625 > p",
+    "x": 130,
+    "y": 502,
+    "w": 1180,
+    "h": 72,
+    "text": "Systemic lupus erythematosus (SLE) is a that can affect various organs, includin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-89f6438625 > p",
+    "x": 130,
+    "y": 574,
+    "w": 1180,
+    "h": 48,
+    "text": "Worldwide, more than are affected by SLE , of whom around . It is estimated that"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-89f6438625 > p",
+    "x": 130,
+    "y": 622,
+    "w": 1180,
+    "h": 48,
+    "text": "In most cases, the development of SLE is , in particular exposure to UV light, E"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-89f6438625 > p",
+    "x": 130,
+    "y": 670,
+    "w": 1180,
+    "h": 72,
+    "text": "The for people suffering from SLE is substantial. The high morbidity, chronic co"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-ea41e1a54d > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 782,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "sle-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-ea41e1a54d > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 235,
+    "y": 962,
+    "w": 177,
+    "h": 34,
+    "level": 4,
+    "text": "characteristics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 235,
+    "y": 962,
+    "w": 177,
+    "h": 34,
+    "text": "Characteristics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 154,
+    "y": 1012,
+    "w": 339,
+    "h": 48,
+    "text": "SLE is a chronic autoimmune disease that can affect all organs and tissues"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-031e4ffab0 > img.cmp-image__image.cmp-image--desktop",
+    "x": 527,
+    "y": 782,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "ugd-dsektop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-031e4ffab0 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 554,
+    "y": 962,
+    "w": 332,
+    "h": 34,
+    "level": 4,
+    "text": "unequal gender distribution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 554,
+    "y": 962,
+    "w": 332,
+    "h": 34,
+    "text": "Unequal gender distribution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 551,
+    "y": 1012,
+    "w": 339,
+    "h": 48,
+    "text": "9 out of 10 of those affected are women, predominantly of childbearing age"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-0536a5ebce > img.cmp-image__image.cmp-image--desktop",
+    "x": 923,
+    "y": 782,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "prevelance-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-0536a5ebce > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 1053,
+    "y": 962,
+    "w": 127,
+    "h": 34,
+    "level": 4,
+    "text": "prevalence"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 1053,
+    "y": 962,
+    "w": 127,
+    "h": 34,
+    "text": "Prevalence"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 947,
+    "y": 1012,
+    "w": 339,
+    "h": 48,
+    "text": "The prevalence of SLE is 20-50 cases per 100,000 inhabitants"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-80d7455ceb > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 1164,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "symtome-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-80d7455ceb > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 1164,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 1164,
+    "w": 126,
+    "h": 34,
+    "text": "Symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1214,
+    "w": 575,
+    "h": 144,
+    "text": "The clinical manifestations and the pattern of organ involvement are very hetero"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1362,
+    "w": 555,
+    "h": 24,
+    "text": "Joint pain (arthralgia/arthritis) (75%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1386,
+    "w": 555,
+    "h": 24,
+    "text": "Photosensitive skin rash (55%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1410,
+    "w": 555,
+    "h": 24,
+    "text": "Tiredness (fatigue) (48%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1434,
+    "w": 555,
+    "h": 24,
+    "text": "Hair loss (alopecia) (41%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1458,
+    "w": 555,
+    "h": 24,
+    "text": "Butterfly-shaped rash (butterfly erythema) (38%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1482,
+    "w": 555,
+    "h": 24,
+    "text": "Raynaud’s syndrome (31%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1506,
+    "w": 555,
+    "h": 24,
+    "text": "Blood count changes (haematological abnormalities) (31%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1530,
+    "w": 555,
+    "h": 24,
+    "text": "Mucosal changes in the mouth (aphthae) (26%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1554,
+    "w": 555,
+    "h": 24,
+    "text": "Fever (22%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1578,
+    "w": 555,
+    "h": 48,
+    "text": "Inflammation of the costal pleura/pericardium (pleurisy/pericarditis) (12%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1626,
+    "w": 555,
+    "h": 24,
+    "text": "Sjögren’s syndrome (8%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1650,
+    "w": 555,
+    "h": 24,
+    "text": "Urine abnormalities (6%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1674,
+    "w": 555,
+    "h": 24,
+    "text": "Neuropsychiatric symptoms (6%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1698,
+    "w": 555,
+    "h": 24,
+    "text": "Weight loss/anorexia (3%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-1b71283650 > p",
+    "x": 130,
+    "y": 1734,
+    "w": 1180,
+    "h": 48,
+    "text": "If the disease is not recognised in time, the costal pleura, pleura, pericardium"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-4d213d0df3 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 1842,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "diagnose-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-4d213d0df3 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 735,
+    "y": 1842,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 735,
+    "y": 1842,
+    "w": 119,
+    "h": 34,
+    "text": "Diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 1892,
+    "w": 575,
+    "h": 72,
+    "text": "The diagnosis of SLE is usually delayed due to the often diffuse symptoms. In th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 1964,
+    "w": 575,
+    "h": 48,
+    "text": "The diagnosis of SLE is made clinically and is supported by laboratory tests tha"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 2012,
+    "w": 575,
+    "h": 48,
+    "text": "Since 2019, EULAR and ACR have established new classification criteria to better"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-78cacb67d0 > p",
+    "x": 130,
+    "y": 2122,
+    "w": 1180,
+    "h": 24,
+    "text": "The following features are considered:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-78cacb67d0 > ul > li",
+    "x": 150,
+    "y": 2150,
+    "w": 1160,
+    "h": 24,
+    "text": "Constitutional: fever"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-78cacb67d0 > ul > li",
+    "x": 150,
+    "y": 2174,
+    "w": 1160,
+    "h": 24,
+    "text": "Haematological: leukocytes <4000, thrombocytes <100,000, haemolysis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-78cacb67d0 > ul > li",
+    "x": 150,
+    "y": 2198,
+    "w": 1160,
+    "h": 24,
+    "text": "Neuropsychiatric: delirium, psychosis or epilepsy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-78cacb67d0 > ul > li",
+    "x": 150,
+    "y": 2222,
+    "w": 1160,
+    "h": 24,
+    "text": "Mucocutaneous: acute cutaneous lupus (butterfly-shaped), subacute cutaneous or d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-78cacb67d0 > ul > li",
+    "x": 150,
+    "y": 2246,
+    "w": 1160,
+    "h": 24,
+    "text": "Serosal: pleural or pericardial effusion or acute pericarditis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-78cacb67d0 > ul > li",
+    "x": 150,
+    "y": 2270,
+    "w": 1160,
+    "h": 24,
+    "text": "Muscle/skeleton: joint involvement (synovitis, pain on palpation, morning stiffn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-78cacb67d0 > ul > li",
+    "x": 150,
+    "y": 2294,
+    "w": 1160,
+    "h": 24,
+    "text": "Kidneys: lupus nephritis, proteinuria >0.5 g/day"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-78cacb67d0 > ul > li",
+    "x": 150,
+    "y": 2318,
+    "w": 1160,
+    "h": 24,
+    "text": "Immunological: antiphospholipid antibodies, low complement proteins (C3 and/or C"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-a08f087088 > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 2414,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "behandlung-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-a08f087088 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 2414,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 2414,
+    "w": 121,
+    "h": 34,
+    "text": "Treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2464,
+    "w": 575,
+    "h": 96,
+    "text": "SLE is not curable. Early diagnosis, regular screening for organ involvement (es"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2560,
+    "w": 575,
+    "h": 120,
+    "text": "Non-pharmacological measures, such as sun protection, not smoking, a healthy, ba"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-ac0ac0f833 > p",
+    "x": 130,
+    "y": 2694,
+    "w": 1180,
+    "h": 120,
+    "text": "According to the 2023 EULAR recommendations, hydroxychloroquine is recommended f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-d074382ce4 > p",
+    "x": 130,
+    "y": 2854,
+    "w": 1180,
+    "h": 20,
+    "text": "American College of Rheumatology; double-stranded DNA; European Alliance of Asso"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-482a05b6b0 > p > b",
+    "x": 130,
+    "y": 2892,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 2930,
+    "w": 1160,
+    "h": 20,
+    "text": "Kaul A, et al. Systemic lupus erythematosus. Nat Rev Dis Primers. 2016 Jun 16;2:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 2950,
+    "w": 1160,
+    "h": 20,
+    "text": "Liu Z, Davidson A. Taming lupus-a new understanding of pathogenesis is leading t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 2970,
+    "w": 1160,
+    "h": 20,
+    "text": "Fanouriakis A, et al. Update on the diagnosis and management of systemic lupus e"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 2990,
+    "w": 1160,
+    "h": 20,
+    "text": "Tian J, et al. Global epidemiology of systemic lupus erythematosus: a comprehens"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 3010,
+    "w": 1160,
+    "h": 20,
+    "text": "University Hospital Zurich, Diseases and treatments, Systemic lupus erythematosu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 747,
+    "y": 3012,
+    "w": 368,
+    "h": 15,
+    "text": "https://www.usz.ch/en/disease/systemic-lupus-erythematosus/",
+    "href": "/en/disease/systemic-lupus-erythematosus/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 3030,
+    "w": 1160,
+    "h": 20,
+    "text": "Fava A, Petri M. Systemic lupus erythematosus: Diagnosis and clinical management"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 3050,
+    "w": 1160,
+    "h": 40,
+    "text": "Rheumatism League Switzerland (2019): Systemic lupus erythematosus. Available on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 3052,
+    "w": 927,
+    "h": 35,
+    "text": "https://www.rheumaliga.ch/assets/doc/zh_dokumente/broschueren-merkblaetter/krank",
+    "href": "/assets/doc/ZH_Dokumente/Broschueren-Merkblaetter/Krankheitsbilder/Lupus.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 3090,
+    "w": 1160,
+    "h": 20,
+    "text": "Kapsala NN, et al. From first symptoms to diagnosis of systemic lupus erythemato"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 3110,
+    "w": 1160,
+    "h": 40,
+    "text": "Al Sawah S et al. Understanding Delay in Diagnosis, Access to Care and Satisfact"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 3150,
+    "w": 1160,
+    "h": 20,
+    "text": "Aringer M. EULAR/ACR classification criteria for SLE. Semin Arthritis Rheum. 201"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-7a6b13bd4d > ol > li",
+    "x": 150,
+    "y": 3170,
+    "w": 1160,
+    "h": 20,
+    "text": "Fanouriakis A, et al. EULAR recommendations for the management of systemic lupus"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--mobile-center > div#title-51d4d04c27 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 3258,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-51d4d04c27 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 3256,
+    "w": 439,
+    "h": 43,
+    "text": "Useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 3338,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 130,
+    "y": 3426,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#vivo-id-wrap > p",
+    "x": 1053,
+    "y": 3808,
+    "w": 257,
+    "h": 24,
+    "text": "CH-12949-Revision date 06/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-af2899e61c > a.cmp-image__link",
+    "x": 130,
+    "y": 3574,
+    "w": 165,
+    "h": 20,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-af2899e61c > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 3549,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-64c18f9b11 > p",
+    "x": 130,
+    "y": 3606,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a.CookieReportsLink",
+    "x": 571,
+    "y": 3551,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3599,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3647,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3695,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3551,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3599,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3647,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 155,
+    "controls": 23,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/lupus",
+  "at": "2026-12-10T11:19:21.529Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3872,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "text": "our medicines"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "label": "trigger",
+    "value": "our medicines",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "text": "therapeutic areas"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "label": "trigger",
+    "value": "therapeutic areas",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "enter search term"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "enter search term",
+    "value": "enter search term",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 315,
+    "y": 91,
+    "w": 24,
+    "h": 17,
+    "text": "r&i",
+    "href": "/en/startseite/therapiegebiete/ri.html"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 368,
+    "y": 86,
+    "w": 40,
+    "h": 28,
+    "label": "current",
+    "value": "lupus",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 368,
+    "y": 86,
+    "w": 40,
+    "h": 28,
+    "text": "Lupus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 250,
+    "text": "",
+    "file": "media_1f14be128ba9796925b73dd362fb3dce79"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#systemic-lupus-erythematosus",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "systemic lupus erythematosus"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > h2#lupus---a-disease-with-a-thousand-faces",
+    "x": 130,
+    "y": 404,
+    "w": 1180,
+    "h": 50,
+    "level": 2,
+    "text": "lupus - a disease with a thousand faces"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-like > div.social-actions-button",
+    "x": 1182,
+    "y": 454,
+    "w": 36,
+    "h": 32,
+    "text": "like"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-share > div.social-actions-button",
+    "x": 1274,
+    "y": 454,
+    "w": 36,
+    "h": 32,
+    "text": "share"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-save > div.social-actions-button",
+    "x": 1228,
+    "y": 454,
+    "w": 36,
+    "h": 32,
+    "text": "save"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 502,
+    "w": 1180,
+    "h": 72,
+    "text": "Systemic lupus erythematosus (SLE) is a that can affect various organs, includin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 574,
+    "w": 1180,
+    "h": 48,
+    "text": "Worldwide, more than are affected by SLE , of whom around . It is estimated that"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 622,
+    "w": 1180,
+    "h": 48,
+    "text": "In most cases, the development of SLE is , in particular exposure to UV light, E"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 670,
+    "w": 1180,
+    "h": 72,
+    "text": "The for people suffering from SLE is substantial. The high morbidity, chronic co"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 782,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_1883f4ad42f926651283ac15c3d8d30c9e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#characteristics",
+    "x": 235,
+    "y": 962,
+    "w": 177,
+    "h": 34,
+    "level": 4,
+    "text": "characteristics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 154,
+    "y": 1012,
+    "w": 339,
+    "h": 48,
+    "text": "SLE is a chronic autoimmune disease that can affect all organs and tissues"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 527,
+    "y": 782,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_1932dd1b2b5ecf93468d244199d489fa22"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#unequal-gender-distribution",
+    "x": 554,
+    "y": 962,
+    "w": 332,
+    "h": 34,
+    "level": 4,
+    "text": "unequal gender distribution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 551,
+    "y": 1012,
+    "w": 339,
+    "h": 48,
+    "text": "9 out of 10 of those affected are women, predominantly of childbearing age"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 923,
+    "y": 782,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_150c44c13131ff2849b4d2ea87bf52f09e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#prevalence",
+    "x": 1053,
+    "y": 962,
+    "w": 127,
+    "h": 34,
+    "level": 4,
+    "text": "prevalence"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 947,
+    "y": 1012,
+    "w": 339,
+    "h": 48,
+    "text": "The prevalence of SLE is 20-50 cases per 100,000 inhabitants"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 1164,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "media_14c0f38fe53eef62c3d5caee1d10a6669f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#symptoms",
+    "x": 130,
+    "y": 1164,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1214,
+    "w": 575,
+    "h": 144,
+    "text": "The clinical manifestations and the pattern of organ involvement are very hetero"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1362,
+    "w": 555,
+    "h": 24,
+    "text": "Joint pain (arthralgia/arthritis) (75%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1386,
+    "w": 555,
+    "h": 24,
+    "text": "Photosensitive skin rash (55%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1410,
+    "w": 555,
+    "h": 24,
+    "text": "Tiredness (fatigue) (48%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1434,
+    "w": 555,
+    "h": 24,
+    "text": "Hair loss (alopecia) (41%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1458,
+    "w": 555,
+    "h": 24,
+    "text": "Butterfly-shaped rash (butterfly erythema) (38%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1482,
+    "w": 555,
+    "h": 24,
+    "text": "Raynaud’s syndrome (31%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1506,
+    "w": 555,
+    "h": 24,
+    "text": "Blood count changes (haematological abnormalities) (31%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1530,
+    "w": 555,
+    "h": 24,
+    "text": "Mucosal changes in the mouth (aphthae) (26%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1554,
+    "w": 555,
+    "h": 24,
+    "text": "Fever (22%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1578,
+    "w": 555,
+    "h": 48,
+    "text": "Inflammation of the costal pleura/pericardium (pleurisy/pericarditis) (12%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1626,
+    "w": 555,
+    "h": 24,
+    "text": "Sjögren’s syndrome (8%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1650,
+    "w": 555,
+    "h": 24,
+    "text": "Urine abnormalities (6%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1674,
+    "w": 555,
+    "h": 24,
+    "text": "Neuropsychiatric symptoms (6%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1698,
+    "w": 555,
+    "h": 24,
+    "text": "Weight loss/anorexia (3%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 1734,
+    "w": 1180,
+    "h": 48,
+    "text": "If the disease is not recognised in time, the costal pleura, pleura, pericardium"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 1842,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "media_1be4ea8e538aa46f690711f59e1f827716"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#diagnosis",
+    "x": 735,
+    "y": 1842,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 1892,
+    "w": 575,
+    "h": 72,
+    "text": "The diagnosis of SLE is usually delayed due to the often diffuse symptoms. In th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 1964,
+    "w": 575,
+    "h": 48,
+    "text": "The diagnosis of SLE is made clinically and is supported by laboratory tests tha"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 2012,
+    "w": 575,
+    "h": 48,
+    "text": "Since 2019, EULAR and ACR have established new classification criteria to better"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.space > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2122,
+    "w": 1180,
+    "h": 24,
+    "text": "The following features are considered:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2150,
+    "w": 1160,
+    "h": 24,
+    "text": "Constitutional: fever"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2174,
+    "w": 1160,
+    "h": 24,
+    "text": "Haematological: leukocytes <4000, thrombocytes <100,000, haemolysis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2198,
+    "w": 1160,
+    "h": 24,
+    "text": "Neuropsychiatric: delirium, psychosis or epilepsy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2222,
+    "w": 1160,
+    "h": 24,
+    "text": "Mucocutaneous: acute cutaneous lupus (butterfly-shaped), subacute cutaneous or d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2246,
+    "w": 1160,
+    "h": 24,
+    "text": "Serosal: pleural or pericardial effusion or acute pericarditis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2270,
+    "w": 1160,
+    "h": 24,
+    "text": "Muscle/skeleton: joint involvement (synovitis, pain on palpation, morning stiffn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2294,
+    "w": 1160,
+    "h": 24,
+    "text": "Kidneys: lupus nephritis, proteinuria >0.5 g/day"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-text > ul > li",
+    "x": 150,
+    "y": 2318,
+    "w": 1160,
+    "h": 24,
+    "text": "Immunological: antiphospholipid antibodies, low complement proteins (C3 and/or C"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 2414,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "media_100fd54f009695a3a6932d91f2cef441dd"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#treatment",
+    "x": 130,
+    "y": 2414,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2464,
+    "w": 575,
+    "h": 96,
+    "text": "SLE is not curable. Early diagnosis, regular screening for organ involvement (es"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2560,
+    "w": 575,
+    "h": 120,
+    "text": "Non-pharmacological measures, such as sun protection, not smoking, a healthy, ba"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2694,
+    "w": 1180,
+    "h": 120,
+    "text": "According to the 2023 EULAR recommendations, hydroxychloroquine is recommended f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item.references-item-first > p",
+    "x": 130,
+    "y": 2854,
+    "w": 1180,
+    "h": 20,
+    "text": "American College of Rheumatology; double-stranded DNA; European Alliance of Asso"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item > p > strong",
+    "x": 130,
+    "y": 2892,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2930,
+    "w": 1160,
+    "h": 20,
+    "text": "Kaul A, et al. Systemic lupus erythematosus. Nat Rev Dis Primers. 2016 Jun 16;2:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2950,
+    "w": 1160,
+    "h": 20,
+    "text": "Liu Z, Davidson A. Taming lupus-a new understanding of pathogenesis is leading t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2970,
+    "w": 1160,
+    "h": 20,
+    "text": "Fanouriakis A, et al. Update on the diagnosis and management of systemic lupus e"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2990,
+    "w": 1160,
+    "h": 20,
+    "text": "Tian J, et al. Global epidemiology of systemic lupus erythematosus: a comprehens"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3010,
+    "w": 1160,
+    "h": 20,
+    "text": "University Hospital Zurich, Diseases and treatments, Systemic lupus erythematosu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 747,
+    "y": 3012,
+    "w": 368,
+    "h": 15,
+    "text": "https://www.usz.ch/en/disease/systemic-lupus-erythematosus/",
+    "href": "/en/disease/systemic-lupus-erythematosus/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3030,
+    "w": 1160,
+    "h": 20,
+    "text": "Fava A, Petri M. Systemic lupus erythematosus: Diagnosis and clinical management"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3050,
+    "w": 1160,
+    "h": 40,
+    "text": "Rheumatism League Switzerland (2019): Systemic lupus erythematosus. Available on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 3052,
+    "w": 927,
+    "h": 35,
+    "text": "https://www.rheumaliga.ch/assets/doc/zh_dokumente/broschueren-merkblaetter/krank",
+    "href": "/assets/doc/ZH_Dokumente/Broschueren-Merkblaetter/Krankheitsbilder/Lupus.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3090,
+    "w": 1160,
+    "h": 20,
+    "text": "Kapsala NN, et al. From first symptoms to diagnosis of systemic lupus erythemato"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3110,
+    "w": 1160,
+    "h": 40,
+    "text": "Al Sawah S et al. Understanding Delay in Diagnosis, Access to Care and Satisfact"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3150,
+    "w": 1160,
+    "h": 20,
+    "text": "Aringer M. EULAR/ACR classification criteria for SLE. Semin Arthritis Rheum. 201"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3170,
+    "w": 1160,
+    "h": 20,
+    "text": "Fanouriakis A, et al. EULAR recommendations for the management of systemic lupus"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title-center.section > div.default-content-wrapper > h3#useful-product-information",
+    "x": 130,
+    "y": 3258,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-content > div.cta-band-description > p",
+    "x": 130,
+    "y": 3338,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-action > p.button-wrapper > a.button.primary",
+    "x": 130,
+    "y": 3426,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.approval-code.block > div.approval-code-text > p",
+    "x": 1053,
+    "y": 3808,
+    "w": 257,
+    "h": 24,
+    "text": "CH-12949-Revision date 06/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 130,
+    "y": 3549,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 3549,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 130,
+    "y": 3607,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3551,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3599,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3647,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3695,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3551,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3599,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3647,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 157,
+    "controls": 27,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 6,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 53,
+    "textHidden": 0,
+    "image": 7,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"systemic lupus erythematosus\" (y 209) has no origin heading",
+   "text": "systemic lupus erythematosus"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"lupus - a disease with a thousand faces\" (y 404) has no origin heading",
+   "text": "lupus - a disease with a thousand faces"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"useful product information\" (y 3258) has no origin heading",
+   "text": "useful product information"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"home\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "home"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"therapy areas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "therapy areas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"r&i\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "r&i"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"like\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "like"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"share\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "share"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"save\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "save"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.usz.ch/en/disease/systemic-lupus-erythematosus/\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.usz.ch/en/disease/systemic-lupus-erythematosus/"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.rheumaliga.ch/assets/doc/zh_dokumente/broschueren-merkblaetter/krank\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.rheumaliga.ch/assets/doc/zh_dokumente/broschueren-merkblaetter/krank"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"discover now\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "discover now"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 53 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 53,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 7 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 7,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 9,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 14,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 201,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 325,
+    "y": 91,
+    "w": 24,
+    "h": 17
+   },
+   {
+    "x": 382,
+    "y": 91,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 775,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 401,
+    "w": 833,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 504,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 442,
+    "y": 504,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 667,
+    "y": 504,
+    "w": 640,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 528,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 222,
+    "y": 527,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 226,
+    "y": 528,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 547,
+    "y": 528,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 766,
+    "y": 528,
+    "w": 380,
+    "h": 20
+   },
+   {
+    "x": 1145,
+    "y": 527,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1156,
+    "y": 528,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 552,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 685,
+    "y": 552,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 949,
+    "y": 551,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 576,
+    "w": 170,
+    "h": 20
+   },
+   {
+    "x": 300,
+    "y": 576,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 442,
+    "y": 576,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 590,
+    "y": 575,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 597,
+    "y": 576,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 733,
+    "y": 576,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 858,
+    "y": 576,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 863,
+    "y": 575,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 869,
+    "y": 576,
+    "w": 383,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 600,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 344,
+    "y": 599,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 624,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 445,
+    "y": 624,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 554,
+    "y": 623,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 561,
+    "y": 624,
+    "w": 377,
+    "h": 20
+   },
+   {
+    "x": 938,
+    "y": 624,
+    "w": 360,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 648,
+    "w": 548,
+    "h": 20
+   },
+   {
+    "x": 678,
+    "y": 648,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 964,
+    "y": 648,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 968,
+    "y": 647,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 672,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 164,
+    "y": 672,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 403,
+    "y": 672,
+    "w": 334,
+    "h": 20
+   },
+   {
+    "x": 737,
+    "y": 671,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 743,
+    "y": 672,
+    "w": 534,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 696,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 404,
+    "y": 696,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 599,
+    "y": 696,
+    "w": 187,
+    "h": 20
+   },
+   {
+    "x": 786,
+    "y": 696,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 1100,
+    "y": 696,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 1104,
+    "y": 695,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1111,
+    "y": 696,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 720,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 420,
+    "y": 720,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 635,
+    "y": 720,
+    "w": 544,
+    "h": 20
+   },
+   {
+    "x": 1179,
+    "y": 719,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 235,
+    "y": 963,
+    "w": 177,
+    "h": 32
+   },
+   {
+    "x": 164,
+    "y": 1014,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 198,
+    "y": 1038,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 442,
+    "y": 1038,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 554,
+    "y": 963,
+    "w": 332,
+    "h": 32
+   },
+   {
+    "x": 566,
+    "y": 1014,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 588,
+    "y": 1038,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 846,
+    "y": 1038,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1053,
+    "y": 963,
+    "w": 127,
+    "h": 32
+   },
+   {
+    "x": 959,
+    "y": 1014,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 1039,
+    "y": 1038,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 1188,
+    "y": 1038,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1165,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1216,
+    "w": 551,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1240,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 299,
+    "y": 1240,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 306,
+    "y": 1240,
+    "w": 374,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1264,
+    "w": 513,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1288,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 459,
+    "y": 1288,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1336,
+    "w": 337,
+    "h": 20
+   },
+   {
+    "x": 467,
+    "y": 1336,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1364,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1388,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1412,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1436,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1460,
+    "w": 373,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1484,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1508,
+    "w": 443,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1532,
+    "w": 358,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1556,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1580,
+    "w": 343,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1604,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1628,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1652,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1676,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1700,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1736,
+    "w": 1170,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1760,
+    "w": 467,
+    "h": 20
+   },
+   {
+    "x": 597,
+    "y": 1760,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1843,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 1894,
+    "w": 567,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1918,
+    "w": 572,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1942,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 948,
+    "y": 1942,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1966,
+    "w": 570,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1990,
+    "w": 492,
+    "h": 20
+   },
+   {
+    "x": 1227,
+    "y": 1990,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 2014,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2038,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 897,
+    "y": 2038,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2124,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 420,
+    "y": 2124,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2152,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2176,
+    "w": 546,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2200,
+    "w": 369,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2224,
+    "w": 906,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2248,
+    "w": 440,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2272,
+    "w": 622,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2296,
+    "w": 356,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2320,
+    "w": 1122,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2415,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2466,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 270,
+    "y": 2466,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 276,
+    "y": 2466,
+    "w": 427,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2490,
+    "w": 572,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2514,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2538,
+    "w": 341,
+    "h": 20
+   },
+   {
+    "x": 471,
+    "y": 2538,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2562,
+    "w": 540,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2586,
+    "w": 549,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2610,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 387,
+    "y": 2610,
+    "w": 12,
+    "h": 12
+   },
+   {
+    "x": 399,
+    "y": 2610,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2634,
+    "w": 554,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2658,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 416,
+    "y": 2658,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2696,
+    "w": 1172,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2720,
+    "w": 1139,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2744,
+    "w": 408,
+    "h": 20
+   },
+   {
+    "x": 538,
+    "y": 2744,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 548,
+    "y": 2744,
+    "w": 750,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2768,
+    "w": 1163,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2792,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 219,
+    "y": 2792,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2856,
+    "w": 29,
+    "h": 15
+   },
+   {
+    "x": 159,
+    "y": 2856,
+    "w": 212,
+    "h": 15
+   },
+   {
+    "x": 371,
+    "y": 2856,
+    "w": 44,
+    "h": 15
+   },
+   {
+    "x": 415,
+    "y": 2856,
+    "w": 132,
+    "h": 15
+   },
+   {
+    "x": 547,
+    "y": 2856,
+    "w": 46,
+    "h": 15
+   },
+   {
+    "x": 594,
+    "y": 2856,
+    "w": 309,
+    "h": 15
+   },
+   {
+    "x": 903,
+    "y": 2856,
+    "w": 28,
+    "h": 15
+   },
+   {
+    "x": 931,
+    "y": 2856,
+    "w": 179,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2892,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2932,
+    "w": 503,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2952,
+    "w": 786,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2972,
+    "w": 780,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2992,
+    "w": 970,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3012,
+    "w": 597,
+    "h": 15
+   },
+   {
+    "x": 747,
+    "y": 3012,
+    "w": 368,
+    "h": 15
+   },
+   {
+    "x": 1115,
+    "y": 3012,
+    "w": 187,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3032,
+    "w": 671,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3052,
+    "w": 528,
+    "h": 15
+   },
+   {
+    "x": 678,
+    "y": 3052,
+    "w": 399,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3072,
+    "w": 233,
+    "h": 15
+   },
+   {
+    "x": 383,
+    "y": 3072,
+    "w": 187,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3092,
+    "w": 1076,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3112,
+    "w": 1126,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3132,
+    "w": 366,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3152,
+    "w": 592,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3172,
+    "w": 892,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3256,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 3340,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3364,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3388,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 3437,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1053,
+    "y": 3810,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3608,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3632,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3551,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3599,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3647,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3695,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3551,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3599,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3647,
+    "w": 132,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 1213,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 315,
+    "y": 91,
+    "w": 24,
+    "h": 17
+   },
+   {
+    "x": 368,
+    "y": 91,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 775,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 401,
+    "w": 833,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 504,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 442,
+    "y": 504,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 667,
+    "y": 504,
+    "w": 640,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 528,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 222,
+    "y": 527,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 226,
+    "y": 528,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 547,
+    "y": 528,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 766,
+    "y": 528,
+    "w": 380,
+    "h": 20
+   },
+   {
+    "x": 1145,
+    "y": 527,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1156,
+    "y": 528,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 552,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 685,
+    "y": 552,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 949,
+    "y": 551,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 576,
+    "w": 170,
+    "h": 20
+   },
+   {
+    "x": 300,
+    "y": 576,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 438,
+    "y": 576,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 591,
+    "y": 575,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 598,
+    "y": 576,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 734,
+    "y": 576,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 859,
+    "y": 576,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 864,
+    "y": 575,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 870,
+    "y": 576,
+    "w": 383,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 600,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 344,
+    "y": 599,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 624,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 445,
+    "y": 624,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 554,
+    "y": 623,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 561,
+    "y": 624,
+    "w": 377,
+    "h": 20
+   },
+   {
+    "x": 938,
+    "y": 624,
+    "w": 360,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 648,
+    "w": 548,
+    "h": 20
+   },
+   {
+    "x": 678,
+    "y": 648,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 964,
+    "y": 648,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 968,
+    "y": 647,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 672,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 164,
+    "y": 672,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 403,
+    "y": 672,
+    "w": 334,
+    "h": 20
+   },
+   {
+    "x": 737,
+    "y": 671,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 743,
+    "y": 672,
+    "w": 534,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 696,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 404,
+    "y": 696,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 599,
+    "y": 696,
+    "w": 187,
+    "h": 20
+   },
+   {
+    "x": 786,
+    "y": 696,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 1100,
+    "y": 696,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 1104,
+    "y": 695,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1111,
+    "y": 696,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 720,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 420,
+    "y": 720,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 635,
+    "y": 720,
+    "w": 544,
+    "h": 20
+   },
+   {
+    "x": 1179,
+    "y": 719,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 235,
+    "y": 963,
+    "w": 177,
+    "h": 32
+   },
+   {
+    "x": 166,
+    "y": 1014,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 198,
+    "y": 1038,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 442,
+    "y": 1038,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 554,
+    "y": 963,
+    "w": 332,
+    "h": 32
+   },
+   {
+    "x": 566,
+    "y": 1014,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 588,
+    "y": 1038,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 846,
+    "y": 1038,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1053,
+    "y": 963,
+    "w": 127,
+    "h": 32
+   },
+   {
+    "x": 959,
+    "y": 1014,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 1039,
+    "y": 1038,
+    "w": 149,
+    "h": 20
+   },
+   {
+    "x": 1188,
+    "y": 1038,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1165,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1216,
+    "w": 551,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1240,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 299,
+    "y": 1240,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 306,
+    "y": 1240,
+    "w": 374,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1264,
+    "w": 513,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1288,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 459,
+    "y": 1288,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1336,
+    "w": 337,
+    "h": 20
+   },
+   {
+    "x": 467,
+    "y": 1336,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1364,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1388,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1412,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1436,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1460,
+    "w": 373,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1484,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1508,
+    "w": 443,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1532,
+    "w": 358,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1556,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1580,
+    "w": 343,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1604,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1628,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1652,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1676,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1700,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1736,
+    "w": 1170,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1760,
+    "w": 467,
+    "h": 20
+   },
+   {
+    "x": 597,
+    "y": 1760,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1843,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 1894,
+    "w": 567,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1918,
+    "w": 572,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1942,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 948,
+    "y": 1942,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1966,
+    "w": 570,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1990,
+    "w": 492,
+    "h": 20
+   },
+   {
+    "x": 1227,
+    "y": 1990,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 2014,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2038,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 897,
+    "y": 2038,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2124,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 420,
+    "y": 2124,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2152,
+    "w": 152,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2176,
+    "w": 546,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2200,
+    "w": 369,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2224,
+    "w": 906,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2248,
+    "w": 440,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2272,
+    "w": 622,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2296,
+    "w": 356,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2320,
+    "w": 1122,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2415,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2466,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 270,
+    "y": 2466,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 276,
+    "y": 2466,
+    "w": 427,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2490,
+    "w": 572,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2514,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2538,
+    "w": 341,
+    "h": 20
+   },
+   {
+    "x": 471,
+    "y": 2538,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2562,
+    "w": 540,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2586,
+    "w": 549,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2610,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 387,
+    "y": 2610,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 396,
+    "y": 2610,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2634,
+    "w": 554,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2658,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 416,
+    "y": 2658,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2696,
+    "w": 1172,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2720,
+    "w": 1139,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2744,
+    "w": 408,
+    "h": 20
+   },
+   {
+    "x": 538,
+    "y": 2744,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 548,
+    "y": 2744,
+    "w": 750,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2768,
+    "w": 1163,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2792,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 219,
+    "y": 2792,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2856,
+    "w": 29,
+    "h": 15
+   },
+   {
+    "x": 159,
+    "y": 2856,
+    "w": 212,
+    "h": 15
+   },
+   {
+    "x": 371,
+    "y": 2856,
+    "w": 44,
+    "h": 15
+   },
+   {
+    "x": 415,
+    "y": 2856,
+    "w": 135,
+    "h": 15
+   },
+   {
+    "x": 551,
+    "y": 2856,
+    "w": 44,
+    "h": 15
+   },
+   {
+    "x": 594,
+    "y": 2856,
+    "w": 309,
+    "h": 15
+   },
+   {
+    "x": 903,
+    "y": 2856,
+    "w": 26,
+    "h": 15
+   },
+   {
+    "x": 929,
+    "y": 2856,
+    "w": 182,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2892,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2932,
+    "w": 499,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2952,
+    "w": 783,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2972,
+    "w": 777,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2992,
+    "w": 967,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3012,
+    "w": 597,
+    "h": 15
+   },
+   {
+    "x": 747,
+    "y": 3012,
+    "w": 368,
+    "h": 15
+   },
+   {
+    "x": 1115,
+    "y": 3012,
+    "w": 184,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3032,
+    "w": 668,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3052,
+    "w": 528,
+    "h": 15
+   },
+   {
+    "x": 678,
+    "y": 3052,
+    "w": 399,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3072,
+    "w": 233,
+    "h": 15
+   },
+   {
+    "x": 383,
+    "y": 3072,
+    "w": 184,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3092,
+    "w": 1073,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3112,
+    "w": 1126,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3132,
+    "w": 362,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3152,
+    "w": 588,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3172,
+    "w": 892,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3256,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 3340,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3364,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3388,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 3437,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1053,
+    "y": 3810,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3609,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3633,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3551,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3599,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3647,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3695,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3551,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3599,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3647,
+    "w": 132,
+    "h": 20
+   }
+  ]
+ }
+}

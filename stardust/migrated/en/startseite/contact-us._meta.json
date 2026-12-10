@@ -1,0 +1,193 @@
+{
+  "slug": "en-startseite-contact-us-html",
+  "type": "form",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "breadcrumb",
+    "social-actions",
+    "contact-form"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container--fixed"
+  ],
+  "canonShas": {
+    "header": "96df7edfb2a4",
+    "footer": "1a87182c4d42",
+    "css": "1345e1aec92e"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Contact us",
+    "description": null,
+    "canonical": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact us",
+    "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html"
+  },
+  "migratedAt": "2026-12-10T08:02:38Z",
+  "designSha": "19c6beeb1ca9",
+  "migrationJsonSha": "1aa54e8efa80",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "71a6096a82f1",
+  "sourceProposedSha": "e88dcffdf14c",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "verbatim strings from the prototype/capture; gate content probe MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "pixel-gate-1440": "0.08%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-1440/summary.md) [prototype regime]",
+    "pixel-gate-360": "0.03%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-360/summary.md) [prototype regime]",
+    "content-count": "content-diff: 175 (0 structural 🔴) — looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 1 (owner 1, auto 0) · advisory 175 (cu-360-iter1.log)",
+    "delivery-lint": "FAIL: 1 P0 · 1 P1 · 1 P2 (delivery-lint --path /en/startseite/contact-us)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "heading-level",
+      "source": "h2 Contact us",
+      "target": "h1 Contact us (styled at the h2 size)",
+      "reason": "delivery contract: exactly one <h1> per page; the source page has none"
+    }
+  ],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.myastrazeneca.ch/fr/startseite/contact-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/it/startseite/contact-us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wainzua.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/egpa/zusammenfassung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/asthma/indikation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/symbicort.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence/calquence-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/mibc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/acutecare.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/asthma.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/copd.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/lupus.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/contact-us.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/startseite/contact-us.html",
+  "outputPathDefault": null,
+  "sidecar": "en/startseite/contact-us._meta.json",
+  "driverVersion": "1"
+}

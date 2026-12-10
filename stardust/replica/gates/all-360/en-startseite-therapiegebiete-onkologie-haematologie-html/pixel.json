@@ -1,0 +1,166 @@
+{
+  "a": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-haematologie-html/origin.png",
+  "b": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-haematologie-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1113,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 224,
+  "pct": 0.06,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-haematologie-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0,
+  "textBoxes": 22,
+  "textPixels": 84651,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1113,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.06,
+    "differingPixels": 224,
+    "compared": {
+      "width": 360,
+      "height": 1113,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1113,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.06,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/haematologie",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/haematologie",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f3d332b7c584abb4",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "13ac72c7e331a74b",
+      "reference": "faeb1214d8f2617f",
+      "archetype": "caeac1c193f8b10b",
+      "captures": "c55a8507a1b05228",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "fc87d6b1bd105c6e",
+      "shared code": "7f7aa9a9fd45b879",
+      "block approval-code": "a69c9e404766a707",
+      "block page-hero": "34e1c1ef1cbe486b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 3,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 19,
+          "controls": 15,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 18,
+          "controls": 14,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-10T12:03:56.735Z"
+  }
+}

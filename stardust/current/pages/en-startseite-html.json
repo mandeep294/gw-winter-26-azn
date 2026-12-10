@@ -1,0 +1,602 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-10T06:14:34.094Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "en-startseite-html",
+  "url": "https://www.myastrazeneca.ch/en/startseite.html",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-10T06:14:34.094Z",
+  "finalUrl": "https://www.myastrazeneca.ch/en/startseite.html",
+  "title": "Home | MyAstraZeneca",
+  "description": "The information plattform for healthcare professionals. Discover comprehensive information about our therapy areas and products.",
+  "og": {
+    "title": "Home | MyAstraZeneca ",
+    "description": "The information plattform for healthcare professionals. Discover comprehensive information about our therapy areas and products.",
+    "image": "https://www.myastrazeneca.ch//content/dam/intelligentcontent/portals/hcp/ch/en/home/home-thumb.jpg",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Welcome to myAstraZeneca!"
+    },
+    {
+      "tag": "h3",
+      "text": "Our therapy areas"
+    },
+    {
+      "tag": "h4",
+      "text": "Cardiovascular, Renal and Metabolism (CVRM)"
+    },
+    {
+      "tag": "h4",
+      "text": "Respiratory & Immunology"
+    },
+    {
+      "tag": "h4",
+      "text": "Oncology & Hematology"
+    },
+    {
+      "tag": "h3",
+      "text": "Useful product information"
+    }
+  ],
+  "body": [
+    "DE",
+    "EN",
+    "FR",
+    "IT",
+    "Our medicines Cardiovascular, Renal & Metabolism Heart Failure Forxiga® (Dapagliflozin) Chronic Kidney Disease (CKD) Forxiga® (Dapagliflozin) Type 2 diabetes Forxiga® (Dapagliflozin) Xigduo® (Dapagliflozin/Metformin HCI) Amyloidosis Wainzua® (Eplontersen) Respiratory & Immunology COPD Trixeo® (Formoterol/Glycopyrronium/Budesonid) Eosinophilic granulomatosis with polyangiitis (EGPA) Fasenra® (Benralizumab) Systemic lupus erythematosus (SLE) Saphnelo® (Anifrolumab) Asthma Fasenra® (Benralizumab) Symbicort® (Budesonid/Formoterol) Tezspire® (Tezepelumab) Oncology & Hematology Breast Cancer Lynparza® (Olaparib) Enhertu® (Trastuzumab Deruxtecan) Truqap® (Capivasertib) Hematology Calquence® (Acalabrutinib) Hepatocellular Carcinoma Imfinzi® (Durvalumab) + Imjudo® (Tremelimumab) Biliary Tract Cancer Imfinzi® (Durvalumab) Lung Cancer Enhertu® (Trastuzumab Deruxtecan) Imfinzi® (Durvalumab) Tagrisso® (Osimertinib) Ovarian Cancer Lynparza® (Olaparib) Endometrial Cancer Imfinzi® (Durvalumab) Prostate Cancer Lynparza® (Olaparib) Muscle Invasive Bladder Cancer Imfinzi® (Durvalumab) Pancreatic Cancer Lynparza® (Olaparib) Gastric Cancer & Gastroesophageal adenocarcinoma (GC/GEJC) Enhertu® (Trastuzumab Deruxtecan) Imfinzi® (Durvalumab) Tumor Agnostic Enhertu® (Trastuzumab Deruxtecan) View all Medicines",
+    "Therapeutic Areas Cardiovascular, Renal & Metabolism Acute care Chronic Kidney Disease (CKD) Diabetes Heart failure Respiratory & Immunology Asthma COPD Systemic lupus erythematosus (SLE) Oncology Breast Cancer Liver and gallbladder cancer Ovarian cancer Haematology Lung cancer",
+    "Contact us",
+    "Welcome to myAstraZeneca!",
+    "Discover comprehensive information about our therapy areas and products.",
+    "The information platform for health care professionals.",
+    "On our portal we offer you information about our therapy areas, indications and products - compact, up-to-date and to the highest quality standards.",
+    "Cardiovascular, Renal and Metabolism (CVRM)",
+    "CVRM diseases are complex and interconnected. It’s by understanding their interconnections and targeting the mechanisms that drive them that we’ll be able to detect, diagnose and treat people earlier and more effectively. Stop disease progression and, ultimately improve and save the lives of the millions of patients living with these diseases. Click on the links below to learn more:",
+    "Chronical Kidney Disease Diabetes Type 2 Heart failure",
+    "See the pATTRns",
+    "Respiratory & Immunology",
+    "We are focused on chronic respiratory diseases including asthma and chronic obstructive pulmonary disease (COPD), as well as immune-driven diseases such as lupus. We follow the science to address tough and complex, unsolved problems - targeting the underlying biology and developing effective new drug modalities and combinations with the ultimate ambition of achieving disease modification and clinical remission. Click on the links below to learn more:",
+    "Asthma COPD Lupus",
+    "Oncology & Hematology",
+    "We are investigating combinations of biologic and small molecule therapies for the treatment of cancer. These combinations target the tumour directly and some help boost the body’s own immune system to induce tumour cell death. Click on the links below to learn more:",
+    "Biliary carcinoma Breast cancer Ovarian cancer Hematology Hepatocellular carcinoma Lung cancers",
+    "We apply our broad expertise in the areas of research and development throughout the entire lifecycle of a medication. Discover our indications or browse through all our products.",
+    "Revision date 05/2026 CH-12812",
+    "This website is intended for healthcare professionals in Switzerland only.",
+    "Cookie policy",
+    "Contact",
+    "Terms of use",
+    "Report side effects",
+    "Report quality complaint",
+    "Medical enquiries"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "DE",
+      "href": "/de/startseite.html"
+    },
+    {
+      "label": "EN",
+      "href": "/en/startseite.html"
+    },
+    {
+      "label": "FR",
+      "href": "/fr/startseite.html"
+    },
+    {
+      "label": "IT",
+      "href": "/it/startseite.html"
+    },
+    {
+      "label": "Contact us",
+      "href": "/en/startseite/contact-us.html"
+    },
+    {
+      "label": "Login",
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite.html"
+    },
+    {
+      "label": "Chronical Kidney Disease",
+      "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+    },
+    {
+      "label": "Diabetes Type 2",
+      "href": "/en/startseite/therapiegebiete/cvrm/diabetes.html"
+    },
+    {
+      "label": "Heart failure",
+      "href": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html"
+    },
+    {
+      "label": "See the pATTRns",
+      "href": "/en/see-the-pattrns/home.html"
+    },
+    {
+      "label": "Asthma",
+      "href": "/en/startseite/therapiegebiete/ri/asthma.html"
+    },
+    {
+      "label": "COPD",
+      "href": "/en/startseite/therapiegebiete/ri/copd.html"
+    },
+    {
+      "label": "Lupus",
+      "href": "/en/startseite/therapiegebiete/ri/lupus.html"
+    },
+    {
+      "label": "Biliary carcinoma",
+      "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+    },
+    {
+      "label": "Breast cancer",
+      "href": "/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+    },
+    {
+      "label": "Ovarian cancer",
+      "href": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+    },
+    {
+      "label": "Hematology",
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html"
+    },
+    {
+      "label": "Hepatocellular carcinoma",
+      "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+    },
+    {
+      "label": "Lung cancers",
+      "href": "/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+    },
+    {
+      "label": "Discover now",
+      "href": "/en/startseite/produkte.html"
+    },
+    {
+      "label": "Cookie policy",
+      "href": "//policy.cookiereports.com/b50c8635-en-gb.html"
+    },
+    {
+      "label": "Contact",
+      "href": "https://www.astrazeneca.ch/en/contact-us.html"
+    },
+    {
+      "label": "Terms of use",
+      "href": "https://www.astrazeneca.ch/en/terms-of-use.html"
+    },
+    {
+      "label": "Report side effects",
+      "href": "https://contactazmedical.astrazeneca.com/content/astrazeneca-champion/global/en/amp-form.html"
+    },
+    {
+      "label": "Report quality complaint",
+      "href": "mailto:Swiss-QA@astrazeneca.com"
+    },
+    {
+      "label": "Medical enquiries",
+      "href": "mailto:medinfo.ch@astrazeneca.com"
+    }
+  ],
+  "links": [
+    "https://www.myastrazeneca.ch/de/startseite.html",
+    "https://www.myastrazeneca.ch/en/startseite.html",
+    "https://www.myastrazeneca.ch/fr/startseite.html",
+    "https://www.myastrazeneca.ch/it/startseite.html",
+    "https://forxiga.ch/",
+    "https://www.myastrazeneca.ch/de/wainzua.html",
+    "https://www.myastrazeneca.ch/de/trixeo/uberblick.html",
+    "https://www.myastrazeneca.ch/de/fasenra/egpa/zusammenfassung.html",
+    "https://saphnelo.ch/",
+    "https://www.myastrazeneca.ch/de/fasenra/asthma/indikation.html",
+    "https://www.myastrazeneca.ch/de/symbicort.html",
+    "https://tezspire.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA.html",
+    "http://www.enhertu.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/truqap.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/calquence/calquence-overview.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/uhcc.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+    "https://imfinzi.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/tagrisso.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/mibc.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+    "https://enhertu.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/acutecare.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/asthma.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/hematology.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+    "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite.html",
+    "https://www.myastrazeneca.ch/en/see-the-pattrns/home.html",
+    "https://policy.cookiereports.com/b50c8635-en-gb.html",
+    "https://www.astrazeneca.ch/en/contact-us.html",
+    "https://www.azprivacy.astrazeneca.com/europe/switzerland/ch-en/privacy-notices.html",
+    "https://www.astrazeneca.ch/en/terms-of-use.html",
+    "https://contactazmedical.astrazeneca.com/content/astrazeneca-champion/global/en/amp-form.html",
+    "mailto:Swiss-QA@astrazeneca.com",
+    "mailto:medinfo.ch@astrazeneca.com"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.myastrazeneca.ch/content/experience-fragments/intelligentcontent/portals/hcp/ch/en/Header/master/_jcr_content/root/image.coreimg.svg/1789487620440/astrazeneca-logo.svg",
+        "alt": "AstraZeneca Logo",
+        "w": 82,
+        "h": 20
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/icons/astrazeneca-logo.svg",
+        "alt": "AstraZeneca Logo",
+        "w": 82,
+        "h": 20
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container_copy/teaser.coreimg.80.1920.jpeg/1743379590821/banner-home-page-desktop.jpeg",
+        "alt": "",
+        "w": 1080,
+        "h": 183
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/banner-home-page-mobile.jpg",
+        "alt": "",
+        "w": 475,
+        "h": 462
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container/container_1646591385/teaser_copy.coreimg.80.1920.jpeg/1795788630493/cvrm-desktop.jpeg",
+        "alt": "",
+        "w": 1440,
+        "h": 489
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/cvrm-mobile.jpg",
+        "alt": "",
+        "w": 1676,
+        "h": 571
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container/container_1646591385/teaser_copy_1045094369.coreimg.80.1920.jpeg/1795788661076/randi-diseases-desktop.jpeg",
+        "alt": "",
+        "w": 1440,
+        "h": 490
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/randi-diseases-mobile.jpg",
+        "alt": "",
+        "w": 1107,
+        "h": 377
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container/container_1646591385/teaser_copy_83723111.coreimg.80.1920.jpeg/1791468578891/onco-desktop.jpeg",
+        "alt": "",
+        "w": 1440,
+        "h": 492
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/onco-mobile.jpg",
+        "alt": "",
+        "w": 1845,
+        "h": 632
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container/container_285268105_/teaser.coreimg.80.1920.jpeg/1795789053506/nutzliche-produktinformationen.jpeg",
+        "alt": "Nützliche Produktinformationen",
+        "w": 431,
+        "h": 210
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/de/home/productinformation/nutzliche-produktinformationen-mob.jpg",
+        "alt": "",
+        "w": 360,
+        "h": 225
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/experience-fragments/intelligentcontent/portals/hcp/ch/en/footer/master/_jcr_content/root/container/image.coreimg.svg/1724337901081/astrazeneca-logo.svg",
+        "alt": "Connessiallasalute.it",
+        "w": 82,
+        "h": 20
+      }
+    ],
+    "allImgCount": 13,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--bgColor-core-1": "#830051",
+    "--bgColor-core-2": "#4F0031",
+    "--bgColor-core-3": "#D0006F",
+    "--bgColor-secondary-1": "#F0AB00",
+    "--bgColor-secondary-2": "#9DB0AC",
+    "--bgColor-secondary-3": "#3C4242",
+    "--bgColor-supporting-1": "#EBEFEE",
+    "--bgColor-supporting-2": "#ffffff",
+    "--textColor-body-1": "#3C4242",
+    "--textColor-body-2": "#ffffff",
+    "--textColor-placeholder-1": "#B2B4B4",
+    "--textColor-placeholder-2": "#656969",
+    "--textColor-title-1": "#830051",
+    "--textColor-title-2": "#D0006F",
+    "--textColor-warning": "#D0006F",
+    "--textColor-label-1": "#8D8F8F",
+    "--textColor-label-2": "#656969",
+    "--textColor-interaction": "#D0006F",
+    "--borderColor-1": "#EBEFEE",
+    "--borderColor-2": "#D8DFDE",
+    "--borderColor-3": "#D8DADA",
+    "--borderColor-4": "#3C4242",
+    "--borderColor-5": "#ffffff",
+    "--borderColor-6": "#D0006F",
+    "--borderColor-7": "#B2B4B4",
+    "--borderColor-8": "#656969",
+    "--button-primary-bgColor": "#D0006F",
+    "--button-secondary-bgColor": "#ffffff",
+    "--button-tertiary-bgColor": "#ffffff",
+    "--button-primary-borderColor": "#D0006F",
+    "--button-secondary-borderColor": "#D0006F",
+    "--button-tertiary-borderColor": "#3C4242",
+    "--button-primary-textColor": "#ffffff",
+    "--button-secondary-textColor": "#D0006F",
+    "--button-tertiary-textColor": "#3C4242",
+    "--popup-backdrop-color": "#3C4242",
+    "--table-bgColor-1": "#C4CFCD",
+    "--tableHeader": "#D8DFDE",
+    "--tableRowBG-1": "#ffffff",
+    "--tableRowBG-2": "#EBEFEE",
+    "--tableHighlight": "#E6CCDC",
+    "--tabsOn": "#D0006F",
+    "--tabsOff": "#EBEFEE",
+    "--inpage-textColor-1": "#E366A9",
+    "--icon-color-light": "#ffffff",
+    "--icon-color-dark": "#3C4242"
+  },
+  "_signals": {
+    "filteredInterstitials": 1,
+    "distinctHeadings": 6,
+    "mainTextLen": 5433,
+    "realImageCount": 13,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 2058
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.myastrazeneca.ch",
+        "path": "/bin/secureCookies",
+        "query": [
+          "cookieName"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.myastrazeneca.ch/bin/secureCookies",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "astrazenecauklimited.tt.omtrdc.net",
+        "path": "/rest/v1/delivery",
+        "query": [
+          "client",
+          "sessionId",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://astrazenecauklimited.tt.omtrdc.net/rest/v1/delivery",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/init",
+        "query": [
+          "dh",
+          "dnt",
+          "dw",
+          "gdpr",
+          "href",
+          "ori",
+          "p",
+          "page",
+          "pxr",
+          "ref",
+          "res",
+          "ret",
+          "s",
+          "time",
+          "title",
+          "to",
+          "tz",
+          "u",
+          "url",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 13,
+        "hits": 1,
+        "example": "https://us01.rec.mouseflow.com/init",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/html",
+        "query": [
+          "gz",
+          "page",
+          "session",
+          "website"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://us01.rec.mouseflow.com/html",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "tags.tiqcdn.com",
+        "count": 4
+      },
+      {
+        "host": "policy.cookiereports.com",
+        "count": 2
+      },
+      {
+        "host": "rum.hlx.page",
+        "count": 1
+      },
+      {
+        "host": "cdn.mouseflow.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [
+      "aem-sites"
+    ],
+    "forms": [
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite.html",
+        "hasAction": false,
+        "method": "get",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 2,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 1,
+      "thirdPartyEndpoints": 3,
+      "thirdPartyScriptHosts": 4,
+      "inlineDataBlobs": 0,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/en-startseite-html.png",
+  "renderedHtml": "pages/en-startseite-html.html",
+  "slots": {
+    "pageType": "landing",
+    "hero-headline": {
+      "value": "Welcome to myAstraZeneca!",
+      "source": "census headings h1: div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1"
+    },
+    "hero-subcopy": {
+      "value": "Discover comprehensive information about our therapy areas and products.",
+      "source": "census text p (18px/28px Inter-Regular) in div.teaser--home-hero"
+    },
+    "hero-image": {
+      "value": {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container_copy/teaser.coreimg.80.1920.jpeg/1743379590821/banner-home-page-desktop.jpeg",
+        "mobile": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/banner-home-page-mobile.jpg"
+      },
+      "source": "div.teaser.teaser--home-hero"
+    },
+    "intro": {
+      "value": [
+        "The information platform for health care professionals.",
+        "On our portal we offer you information about our therapy areas, indications and products - compact, up-to-date and to the highest quality standards."
+      ],
+      "source": "body"
+    },
+    "section-title": {
+      "value": "Our therapy areas",
+      "source": "#title-be7af99f75 > h3"
+    },
+    "feature-cards": {
+      "value": [
+        {
+          "title": "Cardiovascular, Renal and Metabolism (C…",
+          "selector": "#teaser-b7fbefcd26 > div:nth-of-type(2) > h4",
+          "links": [
+            "Chronical Kidney Disease",
+            "Diabetes Type 2",
+            "Heart failure",
+            "See the pATTRns"
+          ]
+        },
+        {
+          "title": "Respiratory & Immunology",
+          "selector": "#container-40bacb47d5 > div:nth-of-type(2) > div > div:nth-of-type(2) > h4",
+          "links": [
+            "Asthma",
+            "COPD",
+            "Lupus"
+          ]
+        },
+        {
+          "title": "Oncology & Hematology",
+          "selector": "#container-40bacb47d5 > div:nth-of-type(3) > div > div:nth-of-type(2) > h4",
+          "links": [
+            "Biliary carcinoma",
+            "Breast cancer",
+            "Ovarian cancer",
+            "Hematology",
+            "Hepatocellular carcinoma",
+            "Lung cancers"
+          ]
+        }
+      ],
+      "source": "module candidate-72e792b"
+    },
+    "cta-band": {
+      "value": {
+        "title": "Useful product information",
+        "cta": "Discover now",
+        "image": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container/container_285268105_/teaser.coreimg.80.1920.jpeg/1795789053506/nutzliche-produktinformationen.jpeg"
+      },
+      "source": "module candidate-1738247"
+    },
+    "meta": {
+      "value": "Revision date 05/2026 CH-12812",
+      "source": "body text"
+    }
+  }
+}

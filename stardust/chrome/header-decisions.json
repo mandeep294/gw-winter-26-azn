@@ -1,0 +1,9 @@
+{
+  "decisions": [
+    {
+      "finding": "control-missing@390 menu",
+      "class": "instrument",
+      "reason": "Pairing defect, not a missing control: the source mobile-menu toggle (button.megamenu-hamburger-box) has no accessible name, so the comparer looks for a build control named \"\"; the build ships the same toggle at the same box (measure.mjs --against @360: Δ0, published gate-all 360 15/15) with aria-label \"Mobile Navigation Menu\" (a11y, look-neutral), recorded by chrome-explore as a drawer whose drill-down (Back / level title / children) mirrors the source states. Same class as at the prototype stage."
+    }
+  ]
+}

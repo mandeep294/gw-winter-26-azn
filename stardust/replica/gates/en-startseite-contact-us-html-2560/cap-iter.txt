@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.myastrazeneca.ch/en/startseite/contact-us.html
+  shell     1180px  max-width div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid > div.cmp-container  (tier 4, holds 100% of the text)
+  other    3 capped box(es) outside the section tier (in the JSON) — e.g. 1180px div.root.container > div.cmp-container > div.experiencefragment > div.cmp-experiencefragment.cmp-experiencefragment--Header
+  modules  3 sections: none capped · full-bleed ×3
+  contentMaxWidth 1180px (shell) · shellMaxWidth 1180px · root body.page.basicpage > div.root.container > div.cmp-container > div.container.responsivegrid
+build  http://localhost:8791/en-startseite-contact-us-html-proposed.html
+  shell     1180px  max-width div.root > div.cmp-container > main.container.responsivegrid > div.container--fixed.contact-shell  (tier 1, holds 100% of the text)
+  modules  3 sections: none capped · full-bleed ×3
+  contentMaxWidth 1180px (shell) · shellMaxWidth 1180px · root body.page.basicpage > div.root > div.cmp-container > main.container.responsivegrid
+rows
+  ✓ wrapper cap: live 1180px = build 1180px (±20)
+  ✓ module 1/3: full-bleed on both
+  ✓ module 2/3: full-bleed on both
+  ✓ module 3/3: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/en-startseite-contact-us-html-2560/cap-iter.json)

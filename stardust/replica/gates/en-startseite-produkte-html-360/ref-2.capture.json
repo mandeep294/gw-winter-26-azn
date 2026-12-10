@@ -1,0 +1,28 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+  "width": 360,
+  "vh": 900,
+  "height": 2231,
+  "chunks": 3,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 7,
+    "intervals": 5,
+    "chains": 2,
+    "delays": [
+      5000,
+      10000
+    ]
+  },
+  "at": "2026-12-10T07:38:28.138Z"
+}

@@ -1,0 +1,229 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3337,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 7637,
+  "pct": 0.16,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0.88,
+  "textBoxes": 147,
+  "textPixels": 845036,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3337,
+      "pct": 0.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.16,
+    "differingPixels": 7637,
+    "compared": {
+      "width": 1440,
+      "height": 3337,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3337,
+        "pct": 0.2,
+        "unaligned": 0.2
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.16,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f3d332b7c584abb4",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "733a50e136263826",
+      "options": "fe668ab9ae716176",
+      "reference": "7fc4411c89d60f97",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "ddab08979582ffee",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "02025433b7a8f984",
+      "shared code": "9fd3c26de61c587e",
+      "block approval-code": "a69c9e404766a707",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block feature-card-trio": "d7145fe488044610",
+      "block media-text-row": "ea179ec0412e19f0",
+      "block page-hero": "34e1c1ef1cbe486b",
+      "block product-info-cta-band": "d111e2fe1e258608",
+      "block references": "b60bb0b527264b95",
+      "block social-actions": "4190da65d660eb7d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 3,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 9,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 14,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 119,
+          "controls": 27,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 117,
+          "controls": 23,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T11:16:44.603Z"
+  }
+}

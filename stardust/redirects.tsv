@@ -1,0 +1,18 @@
+# Source	Destination — migration rows (.html dropped) + root → English home (source root serves the out-of-scope German home)
+/	/en/startseite
+/index.html	/en/startseite
+/en/startseite/contact-us.html	/en/startseite/contact-us
+/en/startseite.html	/en/startseite
+/en/startseite/produkte.html	/en/startseite/produkte
+/en/startseite/therapiegebiete/cvrm/acutecare.html	/en/startseite/therapiegebiete/cvrm/acutecare
+/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html	/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz
+/en/startseite/therapiegebiete/cvrm/diabetes.html	/en/startseite/therapiegebiete/cvrm/diabetes
+/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html	/en/startseite/therapiegebiete/cvrm/herzinsuffizienz
+/en/startseite/therapiegebiete/onkologie/brustkrebs.html	/en/startseite/therapiegebiete/onkologie/brustkrebs
+/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html	/en/startseite/therapiegebiete/onkologie/eierstockkrebs
+/en/startseite/therapiegebiete/onkologie/haematologie.html	/en/startseite/therapiegebiete/onkologie/haematologie
+/en/startseite/therapiegebiete/onkologie/leberkrebs.html	/en/startseite/therapiegebiete/onkologie/leberkrebs
+/en/startseite/therapiegebiete/onkologie/lungenkrebs.html	/en/startseite/therapiegebiete/onkologie/lungenkrebs
+/en/startseite/therapiegebiete/ri/asthma.html	/en/startseite/therapiegebiete/ri/asthma
+/en/startseite/therapiegebiete/ri/copd.html	/en/startseite/therapiegebiete/ri/copd
+/en/startseite/therapiegebiete/ri/lupus.html	/en/startseite/therapiegebiete/ri/lupus

@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T07:31:42.151Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T07:35:53.305Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-10T07:38:35.511Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-10T07:50:11.232Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter5",
+          "at": "2026-12-10T07:53:53.295Z",
+          "verdict": "pass",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "Round iter2 was spent on a capture defect, not the build: the frozen origin reference still carried the CookieReports banner (pixel 43.86%, identical to iter1; evidence stardust/replica/gates/en-startseite-produkte-html-1440/pixel-iter2.json, stardust/replica/gates/en-startseite-produkte-html-1440/verdict-iter2.json); iter3 fixed the capture with --consent '#CookieReportsBannerAZ .wscrOk' and passed at 0.06%. iter4 then failed on the motion fix (sticky tab bar left the flow, -54px), now corrected.",
+          "at": "2026-12-10T07:53:06.282Z",
+          "counted": 4
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T08-42-53-931Z",
+          "at": "2026-12-10T08:43:37.723Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T08-47-29-130Z",
+          "at": "2026-12-10T08:48:13.309Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T08-48-31-762Z",
+          "at": "2026-12-10T08:49:14.905Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T09-06-39-417Z",
+          "at": "2026-12-10T09:08:03.330Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T11-13-02-801Z",
+          "at": "2026-12-10T11:14:18.971Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "generatedAt": "2026-12-10T12:35:44.659Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.myastrazeneca.ch/",
+    "liveHost": "main--63d55235--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 15,
+    "prototyped": 15,
+    "deployed": 15,
+    "optimised": 15
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 15
+  },
+  "pages": [
+    {
+      "slug": "en-startseite-html",
+      "path": "/en/startseite",
+      "stage": "optimised",
+      "templateId": "en-startseite-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-contact-us-html",
+      "path": "/en/startseite/contact-us",
+      "stage": "optimised",
+      "templateId": "en-startseite-contact-us-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-produkte-html",
+      "path": "/en/startseite/produkte",
+      "stage": "optimised",
+      "templateId": "en-startseite-produkte-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/acutecare",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/diabetes",
+      "stage": "optimised",
+      "templateId": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/haematologie",
+      "stage": "optimised",
+      "templateId": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+      "path": "/en/startseite/therapiegebiete/ri/asthma",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-copd-html",
+      "path": "/en/startseite/therapiegebiete/ri/copd",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+      "path": "/en/startseite/therapiegebiete/ri/lupus",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "article",
+      "archetype": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+      "pageCount": 10,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 10
+      }
+    },
+    {
+      "id": "en-startseite-contact-us-html",
+      "archetype": "en-startseite-contact-us-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "en-startseite-html",
+      "archetype": "en-startseite-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "en-startseite-produkte-html",
+      "archetype": "en-startseite-produkte-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "archetype": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    }
+  ],
+  "blocks": {
+    "total": 10,
+    "converted": 0
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": null
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 18
+    },
+    "byAutofix": {}
+  }
+}

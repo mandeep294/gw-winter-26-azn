@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+  "width": 360,
+  "at": "2026-12-10T07:43:53.987Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-10T07:43:53.987Z",
+    "height": 6609
+  }
+}

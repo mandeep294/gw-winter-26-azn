@@ -1,0 +1,51 @@
+/* in-page-nav — source .container--customMenu > .text--in-page-nav-hr */
+main > .section > div.in-page-nav-wrapper {
+  max-width: none;
+  padding: 10px 0;
+  border-top: 1px solid var(--border-color-1, #ebefee);
+  border-bottom: 1px solid var(--border-color-1, #ebefee);
+}
+
+.in-page-nav {
+  max-width: var(--content-max);
+  margin: var(--text-gap) auto;
+  padding: 0 16px;
+}
+
+.in-page-nav .in-page-nav-list {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+}
+
+.in-page-nav .in-page-nav-item {
+  padding: 8px 16px;
+  border-left: 2px solid #f0ab00;
+  white-space: nowrap;
+}
+
+.in-page-nav .in-page-nav-item p {
+  margin: 0;
+  line-height: 18px;
+}
+
+.in-page-nav a:any-link {
+  color: #d0006f;
+  font-family: var(--font-bold);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 18px;
+  text-decoration: underline;
+}
+
+.in-page-nav strong {
+  font-weight: inherit;
+}
+
+@media (width >= 1280px) {
+  .in-page-nav {
+    padding: 0;
+  }
+}

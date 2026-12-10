@@ -1,0 +1,28 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 1521,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 7,
+    "intervals": 5,
+    "chains": 2,
+    "delays": [
+      5000,
+      10000
+    ]
+  },
+  "at": "2026-12-10T07:47:54.258Z"
+}

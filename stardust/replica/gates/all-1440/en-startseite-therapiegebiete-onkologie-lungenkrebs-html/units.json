@@ -1,0 +1,660 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T11:18:15.198Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+  "at": "2026-12-10T11:08:36.280Z",
+  "docH": 3312
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+  "at": "2026-12-10T11:18:15.148Z",
+  "docH": 3311
+ },
+ "results": [
+  {
+   "sel": ".container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-b83013541d > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:log in icon",
+       "role": "image",
+       "text": "log in icon",
+       "edsText": "log in icon",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 163
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 163,
+        "w": 387,
+        "h": 170
+       },
+       "eds": {
+        "x": 0,
+        "y": 163,
+        "w": 387,
+        "h": 170,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:incidence",
+       "role": "heading",
+       "text": "incidence",
+       "edsText": "incidence",
+       "byPosition": false,
+       "origin": {
+        "x": 136,
+        "y": 187,
+        "w": 114,
+        "h": 34
+       },
+       "eds": {
+        "x": 136,
+        "y": 187,
+        "w": 114,
+        "h": 34,
+        "sel": "h4#incidence",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:with over 2.5 million new cases per year",
+       "role": "text",
+       "text": "with over 2.5 million new cases per year, lung cancer is the",
+       "edsText": "with over 2.5 million new cases per year, lung cancer is the",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 237,
+        "w": 339,
+        "h": 72
+       },
+       "eds": {
+        "x": 24,
+        "y": 237,
+        "w": 339,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:3",
+       "role": "text",
+       "text": "3",
+       "edsText": "3",
+       "byPosition": false,
+       "origin": {
+        "x": 328,
+        "y": 287,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 328,
+        "y": 287,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 163,
+       "absY": 759,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 130,
+       "y": 759,
+       "w": 387,
+       "h": 333
+      },
+      "eds": {
+       "x": 130,
+       "y": 759,
+       "w": 387,
+       "h": 333
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-b83013541d > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:log in icon",
+       "role": "image",
+       "text": "log in icon",
+       "edsText": "log in icon",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 157
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 157,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 157,
+        "w": 387,
+        "h": 177
+       },
+       "eds": {
+        "x": 0,
+        "y": 157,
+        "w": 387,
+        "h": 177,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:mortality",
+       "role": "heading",
+       "text": "mortality",
+       "edsText": "mortality",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 181,
+        "w": 107,
+        "h": 34
+       },
+       "eds": {
+        "x": 140,
+        "y": 181,
+        "w": 107,
+        "h": 34,
+        "sel": "h4#mortality",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:in switzerland, an average of around 9 p",
+       "role": "text",
+       "text": "in switzerland, an average of around 9 people die from lung ",
+       "edsText": "in switzerland, an average of around 9 people die from lung ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 231,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 231,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:2",
+       "role": "text",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 342,
+        "y": 256,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 342,
+        "y": 256,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 157,
+       "absY": 759,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 527,
+       "y": 759,
+       "w": 387,
+       "h": 333
+      },
+      "eds": {
+       "x": 527,
+       "y": 759,
+       "w": 387,
+       "h": 333
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-b83013541d > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:log in icon",
+       "role": "image",
+       "text": "log in icon",
+       "edsText": "log in icon",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 157
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 157,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 157,
+        "w": 387,
+        "h": 177
+       },
+       "eds": {
+        "x": 0,
+        "y": 157,
+        "w": 387,
+        "h": 177,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:survival rate",
+       "role": "heading",
+       "text": "survival rate",
+       "edsText": "survival rate",
+       "byPosition": false,
+       "origin": {
+        "x": 120,
+        "y": 181,
+        "w": 148,
+        "h": 34
+       },
+       "eds": {
+        "x": 120,
+        "y": 181,
+        "w": 148,
+        "h": 34,
+        "sel": "h4#survival-rate",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:3-year survival rates for nsclc range fr",
+       "role": "text",
+       "text": "3-year survival rates for nsclc range from 84% in stage i to",
+       "edsText": "3-year survival rates for nsclc range from 84% in stage i to",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 231,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 231,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 157,
+       "absY": 759,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 923,
+       "y": 759,
+       "w": 387,
+       "h": 333
+      },
+      "eds": {
+       "x": 923,
+       "y": 759,
+       "w": 387,
+       "h": 333
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 14,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

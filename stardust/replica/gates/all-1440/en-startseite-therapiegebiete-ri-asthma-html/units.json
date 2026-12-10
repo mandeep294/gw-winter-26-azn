@@ -1,0 +1,691 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T11:18:33.095Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/asthma.html",
+  "at": "2026-12-10T11:09:14.037Z",
+  "docH": 3430
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/asthma",
+  "at": "2026-12-10T11:18:33.057Z",
+  "docH": 3430
+ },
+ "results": [
+  {
+   "sel": ".container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-da4cafda3e > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:prevalence",
+       "role": "heading",
+       "text": "prevalence",
+       "edsText": "prevalence",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 180,
+        "w": 127,
+        "h": 34
+       },
+       "eds": {
+        "x": 130,
+        "y": 180,
+        "w": 127,
+        "h": 34,
+        "sel": "h4#prevalence",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:the prevalence of asthma has increased w",
+       "role": "text",
+       "text": "the prevalence of asthma has increased worldwide in recent d",
+       "edsText": "the prevalence of asthma has increased worldwide in recent d",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:6",
+       "role": "text",
+       "text": "6",
+       "edsText": "6",
+       "byPosition": false,
+       "origin": {
+        "x": 299,
+        "y": 256,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 299,
+        "y": 256,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 156,
+       "absY": 966,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 130,
+       "y": 982,
+       "w": 387,
+       "h": 302
+      },
+      "eds": {
+       "x": 130,
+       "y": 966,
+       "w": 387,
+       "h": 302
+      },
+      "dx": 0,
+      "dy": -16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-da4cafda3e > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:switzerland",
+       "role": "heading",
+       "text": "switzerland",
+       "edsText": "switzerland",
+       "byPosition": false,
+       "origin": {
+        "x": 123,
+        "y": 180,
+        "w": 140,
+        "h": 34
+       },
+       "eds": {
+        "x": 123,
+        "y": 180,
+        "w": 140,
+        "h": 34,
+        "sel": "h4#switzerland",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:approximately 10% of children and 7% of ",
+       "role": "text",
+       "text": "approximately 10% of children and 7% of adults in switzerlan",
+       "edsText": "approximately 10% of children and 7% of adults in switzerlan",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:4",
+       "role": "text",
+       "text": "4",
+       "edsText": "4",
+       "byPosition": false,
+       "origin": {
+        "x": 343,
+        "y": 256,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 343,
+        "y": 256,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 156,
+       "absY": 966,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 527,
+       "y": 982,
+       "w": 387,
+       "h": 302
+      },
+      "eds": {
+       "x": 527,
+       "y": 966,
+       "w": 387,
+       "h": 302
+      },
+      "dx": 0,
+      "dy": -16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-da4cafda3e > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:mortality",
+       "role": "heading",
+       "text": "mortality",
+       "edsText": "mortality",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 180,
+        "w": 107,
+        "h": 34
+       },
+       "eds": {
+        "x": 140,
+        "y": 180,
+        "w": 107,
+        "h": 34,
+        "sel": "h4#mortality",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:one person dies of asthma in switzerland",
+       "role": "text",
+       "text": "one person dies of asthma in switzerland about every 5 days",
+       "edsText": "one person dies of asthma in switzerland about every 5 days",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:5",
+       "role": "text",
+       "text": "5",
+       "edsText": "5",
+       "byPosition": false,
+       "origin": {
+        "x": 263,
+        "y": 256,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 263,
+        "y": 256,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 156,
+       "absY": 966,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 923,
+       "y": 982,
+       "w": 387,
+       "h": 302
+      },
+      "eds": {
+       "x": 923,
+       "y": 966,
+       "w": 387,
+       "h": 302
+      },
+      "dx": 0,
+      "dy": -16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 15,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

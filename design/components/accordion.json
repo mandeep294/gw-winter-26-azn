@@ -1,0 +1,38 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "accordion",
+  "title": "Accordion",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".accordion-item"
+    },
+    {
+      "part": "header",
+      "selector": ".accordion-header"
+    },
+    {
+      "part": "panel",
+      "selector": ".accordion-panel"
+    }
+  ],
+  "properties": [
+    {
+      "name": "question",
+      "type": "heading",
+      "required": true,
+      "part": "header"
+    },
+    {
+      "name": "answer",
+      "type": "richtext",
+      "required": true,
+      "part": "panel"
+    }
+  ]
+}

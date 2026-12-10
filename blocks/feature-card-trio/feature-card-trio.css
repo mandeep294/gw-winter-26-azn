@@ -1,0 +1,86 @@
+/* feature-card-trio — canon .cards > .card (teaser--image-top-text-bottom) */
+.feature-card-trio {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: var(--space-md) 0;
+}
+
+.feature-card-trio .card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-card-trio .card-image picture {
+  display: block;
+}
+
+.feature-card-trio .card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.feature-card-trio .media-desktop {
+  display: none;
+}
+
+.feature-card-trio .card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 16px;
+  background: var(--bg-color-supporting-1);
+  text-align: center;
+}
+
+.feature-card-trio .card-title,
+.feature-card-trio .card-description {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.feature-card-trio.wide-title .card-title {
+  width: 100%;
+}
+
+.feature-card-trio .card-title :is(h2, h3, h4, h5) {
+  color: inherit;
+}
+
+.feature-card-trio .card-description p {
+  margin: 0;
+}
+
+/* the source leaves one blank line (24px) above each link list (the line-broken paragraph of links) */
+.feature-card-trio .card-description p:has(br):has(a) {
+  margin-top: 24px;
+}
+
+@media (width >= 768px) {
+  .feature-card-trio {
+    flex-flow: row wrap;
+  }
+
+  .feature-card-trio .card {
+    flex: 1 1 calc(33.33% - 6.67px);
+    max-width: calc(33.33% - 6.67px);
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  .feature-card-trio .media-desktop {
+    display: block;
+  }
+
+  .feature-card-trio .media-mobile {
+    display: none;
+  }
+
+  .feature-card-trio .card-content {
+    padding: 24px;
+  }
+}

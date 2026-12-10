@@ -1,0 +1,1560 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-10T06:29:08.541Z",
+    "readArtifacts": [
+      "https://www.myastrazeneca.ch/en/startseite.html",
+      "stardust/current/pages/en-startseite-contact-us-html.json",
+      "stardust/current/pages/en-startseite-html.json",
+      "stardust/current/pages/en-startseite-produkte-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-cvrm-acutecare-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-cvrm-diabetes-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-onkologie-brustkrebs-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-onkologie-eierstockkrebs-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-onkologie-haematologie-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-onkologie-leberkrebs-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-onkologie-lungenkrebs-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-ri-asthma-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-ri-copd-html.json",
+      "stardust/current/pages/en-startseite-therapiegebiete-ri-lupus-html.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_crawl-log.json",
+      "stardust/replica/sizing.json",
+      "https://www.myastrazeneca.ch/content/experience-fragments/intelligentcontent/portals/hcp/ch/en/Header/master/_jcr_content/root/image.coreimg.svg/1789487620440/astrazeneca-logo.svg"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.55.0",
+    "notes": [
+      "Palette capped at 8: dropped #f0ab00 (weight 14, border only — #container-6dbe9e10aa > div > div > ul > li:nth-of-type(1) on ri/copd.html; also the gold \"AZ\" mark fill in assets/logo.svg and --bgColor-secondary-1). Other declared but unmeasured tokens: #4F0031 (--bgColor-core-2), #9DB0AC (--bgColor-secondary-2), #E366A9 (--inpage-textColor-1), #E6CCDC (--tableHighlight), #C4CFCD (--table-bgColor-1).",
+      "Radius divergence: home mode is 8px (6 elements: therapy-area teaser cards #container-40bacb47d5 > div, #teaser-b7fbefcd26); cross-page mode is 4px (158 elements: buttons #loginHeader, \"Discover now\", contact-form list items). Area-weighted mode is 8px (cards).",
+      "Census aggregate.logo reported source \"none\"; the logo is an <img> in the Header experience fragment (alt \"AstraZeneca Logo\") and was located from pages/en-startseite-html.json#media.imgs[0] and the rendered DOM.",
+      "Font files: the census FontFaceSet lists Lexia 400, Inter-Regular 400, Inter-Medium 500, Inter-Bold 700 and icomoon as loaded, but no captured artifact holds a font file URL or @font-face text (fonts come from same-origin clientlib CSS, e.g. /etc.clientlibs/intelligentcontent/clientlibs/theme/brands/wese-hcp-portal-v1.css, which was not captured). files[].url is null.",
+      "Weights are encoded in family names (Inter-Regular / Inter-Medium / Inter-Bold), so computed font-weight is 400 everywhere; the effective weight is the face name.",
+      "heroImage: the home banner (banner-home-page-desktop.jpeg, ~1440x238 at y 83 in the screenshot) fails the aspect filter [0.3, 3.0] (≈6:1); no other first-viewport candidate ≥100000 px², so heroImage is null per § heroImage resolution.",
+      "Spacing: the census measures no paddings/gaps; baseUnit and scale are left empty (not measured), containerMaxWidth comes from stardust/replica/sizing.json.",
+      "en-startseite-therapiegebiete-onkologie-haematologie-html is a soft 404 (HTTP 200, title \"Error 404\", German chrome); its values are included in the cross-page tables but it carries no brand-specific content. The site’s own links point to /en/startseite/therapiegebiete/onkologie/hematology.html (home card, mega menu), which was not captured.",
+      "Black (#000000) has the largest bgArea only because hero/teaser image wrappers are filled black behind the banner images."
+    ]
+  },
+  "site": {
+    "name": "myAstraZeneca Switzerland",
+    "tagline": "The information plattform for healthcare professionals. Discover comprehensive information about our therapy areas and products.",
+    "originUrl": "https://www.myastrazeneca.ch",
+    "locale": "en",
+    "audience": "healthcare professionals in Switzerland (footer disclaimer)"
+  },
+  "origins": [
+    {
+      "origin": "https://www.myastrazeneca.ch",
+      "role": "primary",
+      "pagesCaptured": 15,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": ".cmp-experiencefragment--Header img.cmp-image__image.cmp-image--desktop",
+    "sourceUrl": "https://www.myastrazeneca.ch/content/experience-fragments/intelligentcontent/portals/hcp/ch/en/Header/master/_jcr_content/root/image.coreimg.svg/1789487620440/astrazeneca-logo.svg",
+    "alt": "AstraZeneca Logo",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsicWidth": 82,
+    "intrinsicHeight": 20,
+    "fills": [
+      "#830051",
+      "#F0AB00",
+      "white"
+    ],
+    "variantsSeen": [
+      "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/icons/astrazeneca-logo.svg (header, .cmp-image--mobile)",
+      "https://www.myastrazeneca.ch/content/experience-fragments/intelligentcontent/portals/hcp/ch/en/footer/master/_jcr_content/root/container/image.coreimg.svg/1724337901081/astrazeneca-logo.svg (footer)"
+    ],
+    "synthesized": false,
+    "synthesizedBasis": null
+  },
+  "favicon": {
+    "url": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/icon-favicon.ico",
+    "localPath": "stardust/current/assets/favicon.ico",
+    "format": "ico",
+    "source": "_crawl-log.json#favicon"
+  },
+  "palette": [
+    {
+      "role": "text-primary",
+      "value": "#3c4242",
+      "occurrences": 3866,
+      "bgArea": 556646,
+      "usedAs": [
+        "text",
+        "border",
+        "background"
+      ],
+      "usedBy": {
+        "text": 3033,
+        "border": 214,
+        "link": 445,
+        "background": 34,
+        "heading": 140
+      },
+      "sourceSelectors": [
+        "#languagenavigation-dbed02cb33 > ul > li:nth-of-type(2) > a",
+        "nav > ul > li:nth-of-type(1) > div > span:nth-of-type(1)",
+        "nav > ul > li:nth-of-type(1) > a > span"
+      ],
+      "sources": [
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html"
+      ],
+      "citations": [
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "#languagenavigation-dbed02cb33 > ul > li:nth-of-type(2) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+          "selector": "nav > ul > li:nth-of-type(1) > div > span:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+          "selector": "nav > ul > li:nth-of-type(1) > a > span",
+          "prop": "text"
+        }
+      ],
+      "token": {
+        "customProperty": "--textColor-body-1",
+        "declaredOn": "every captured page (pages/<slug>.json#customProps)"
+      }
+    },
+    {
+      "role": "primary",
+      "value": "#d0006f",
+      "occurrences": 466,
+      "bgArea": 285600,
+      "usedAs": [
+        "text",
+        "border",
+        "background"
+      ],
+      "usedBy": {
+        "text": 128,
+        "border": 78,
+        "background": 46,
+        "button-background": 46,
+        "button-border": 76,
+        "link": 62,
+        "button-text": 30
+      },
+      "sourceSelectors": [
+        "#languagenavigation-dbed02cb33 > ul > li:nth-of-type(1) > a",
+        "#loginHeader",
+        "#container-1b62b1a24f > div > div:nth-of-type(14) > div > div > div:nth-of-type(3) > a"
+      ],
+      "sources": [
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-contact-us-html",
+        "en-startseite-produkte-html"
+      ],
+      "citations": [
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "#languagenavigation-dbed02cb33 > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+          "selector": "#languagenavigation-dbed02cb33 > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "#loginHeader",
+          "prop": "border"
+        }
+      ],
+      "token": {
+        "customProperty": "--button-primary-bgColor / --textColor-interaction / --bgColor-core-3",
+        "declaredOn": "every captured page (pages/<slug>.json#customProps)"
+      }
+    },
+    {
+      "role": "secondary",
+      "value": "#830051",
+      "occurrences": 282,
+      "bgArea": null,
+      "usedAs": [
+        "text"
+      ],
+      "usedBy": {
+        "text": 144,
+        "link": 6,
+        "heading": 132
+      },
+      "sourceSelectors": [
+        "#definition > div:nth-of-type(1) > div > h2 > span",
+        "div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > h2 > span",
+        "#container-91dffdc3fd > div:nth-of-type(1) > div > div:nth-of-type(2) > h4 > a"
+      ],
+      "sources": [
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "en-startseite-html"
+      ],
+      "citations": [
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "#definition > div:nth-of-type(1) > div > h2 > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+          "selector": "div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > h2 > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "#container-91dffdc3fd > div:nth-of-type(1) > div > div:nth-of-type(2) > h4 > a",
+          "prop": "link"
+        }
+      ],
+      "token": {
+        "customProperty": "--textColor-title-1 / --bgColor-core-1",
+        "declaredOn": "every captured page (pages/<slug>.json#customProps)"
+      },
+      "note": "heading colour (h2/h3) and the AstraZeneca wordmark fill in assets/logo.svg"
+    },
+    {
+      "role": "surface",
+      "value": "#ebefee",
+      "occurrences": 182,
+      "bgArea": 5970456,
+      "usedAs": [
+        "border",
+        "background"
+      ],
+      "usedBy": {
+        "border": 106,
+        "background": 76
+      },
+      "sourceSelectors": [
+        "#restyle > div:nth-of-type(1) > div > div:nth-of-type(1)",
+        "#definition > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div:nth-of-type(2)",
+        "body > div:nth-of-type(1) > div > div:nth-of-type(1)"
+      ],
+      "sources": [
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-produkte-html",
+        "en-startseite-html"
+      ],
+      "citations": [
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "#restyle > div:nth-of-type(1) > div > div:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "#definition > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div:nth-of-type(2)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+          "selector": "body > div:nth-of-type(1) > div > div:nth-of-type(1)",
+          "prop": "border"
+        }
+      ],
+      "token": {
+        "customProperty": "--bgColor-supporting-1 / --borderColor-1",
+        "declaredOn": "every captured page (pages/<slug>.json#customProps)"
+      }
+    },
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 179,
+      "bgArea": 591500,
+      "usedAs": [
+        "text",
+        "background"
+      ],
+      "usedBy": {
+        "text": 90,
+        "button-text": 46,
+        "background": 11,
+        "heading": 30,
+        "link": 2
+      },
+      "sourceSelectors": [
+        "#container-85cf26a1d3 > div > div > div:nth-of-type(2) > h1 > p",
+        "div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1 > p:nth-of-type(1)",
+        "#container-1b62b1a24f > div > div:nth-of-type(14) > div > div > div:nth-of-type(3) > a"
+      ],
+      "sources": [
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-contact-us-html"
+      ],
+      "citations": [
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+          "selector": "#container-85cf26a1d3 > div > div > div:nth-of-type(2) > h1 > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1 > p:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "#container-1b62b1a24f > div > div:nth-of-type(14) > div > div > div:nth-of-type(3) > a",
+          "prop": "button-text"
+        }
+      ],
+      "token": {
+        "customProperty": "--bgColor-supporting-2",
+        "declaredOn": "every captured page (pages/<slug>.json#customProps)"
+      },
+      "note": "page canvas (body background is the white default; census counts only explicit fills) and on-image text colour in heroes"
+    },
+    {
+      "role": "accent-1",
+      "value": "#a9a9a9",
+      "occurrences": 88,
+      "bgArea": null,
+      "usedAs": [
+        "text"
+      ],
+      "usedBy": {
+        "link": 44,
+        "text": 44
+      },
+      "sourceSelectors": [
+        "nav > ul > li:nth-of-type(2) > a"
+      ],
+      "sources": [
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "citations": [
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/acutecare.html",
+          "selector": "nav > ul > li:nth-of-type(2) > a",
+          "prop": "link"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+          "selector": "nav > ul > li:nth-of-type(2) > a",
+          "prop": "link"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+          "selector": "nav > ul > li:nth-of-type(2) > a",
+          "prop": "link"
+        }
+      ],
+      "note": "breadcrumb ancestor-link text (nav > ul > li:nth-of-type(2) > a)"
+    },
+    {
+      "role": "accent-2",
+      "value": "#000000",
+      "occurrences": 28,
+      "bgArea": 6888082,
+      "usedAs": [
+        "background"
+      ],
+      "usedBy": {
+        "background": 28
+      },
+      "sourceSelectors": [
+        "#container-85cf26a1d3 > div > div > div:nth-of-type(1)",
+        "#container-aa0cbd9faa > div > div > div:nth-of-type(1)",
+        "#container-58cd07fa2e > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(1)"
+      ],
+      "sources": [
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html"
+      ],
+      "citations": [
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+          "selector": "#container-85cf26a1d3 > div > div > div:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+          "selector": "#container-aa0cbd9faa > div > div > div:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+          "selector": "#container-58cd07fa2e > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(1)",
+          "prop": "background"
+        }
+      ],
+      "note": "backing fill of hero/teaser image containers (covered by the banner image at render); largest bgArea but not a visible surface"
+    },
+    {
+      "role": "border",
+      "value": "#d8dada",
+      "occurrences": 16,
+      "bgArea": null,
+      "usedAs": [
+        "border"
+      ],
+      "usedBy": {
+        "border": 16
+      },
+      "sourceSelectors": [
+        "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(2) > input",
+        "#container-2ea8a6fd26 > div > div",
+        "#container-fe59e10e23 > div:nth-of-type(3) > div > div:nth-of-type(1) > div"
+      ],
+      "sources": [
+        "en-startseite-contact-us-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-ri-copd-html"
+      ],
+      "citations": [
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+          "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(2) > input",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+          "selector": "#container-2ea8a6fd26 > div > div",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+          "selector": "#container-fe59e10e23 > div:nth-of-type(3) > div > div:nth-of-type(1) > div",
+          "prop": "border"
+        }
+      ],
+      "token": {
+        "customProperty": "--borderColor-3",
+        "declaredOn": "every captured page (pages/<slug>.json#customProps)"
+      },
+      "note": "cluster also holds rgb(216,223,222) = --borderColor-2 (#D8DFDE)"
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Lexia",
+      "stack": "Lexia",
+      "classification": "serif (slab)",
+      "weights": [
+        400
+      ],
+      "sizes": [
+        "56px",
+        "46px",
+        "36px",
+        "26px"
+      ],
+      "lineHeights": [
+        "60px",
+        "50px",
+        "40px",
+        "34px"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "div.teaser--home-hero h1",
+        "#title-be7af99f75 > h3",
+        "#teaser-b7fbefcd26 > div:nth-of-type(2) > h4"
+      ],
+      "usage": "all headings h1–h4, nav and breadcrumb labels (census families: Lexia 302 headings, 28 text)",
+      "sizesByLevel": {
+        "h1": {
+          "fontSize": "56px",
+          "fontWeight": 400,
+          "lineHeight": "60px",
+          "letterSpacing": "normal",
+          "count": 14,
+          "score": 209.53
+        },
+        "h2": {
+          "fontSize": "46px",
+          "fontWeight": 400,
+          "lineHeight": "50px",
+          "letterSpacing": "normal",
+          "count": 21,
+          "score": 210.8
+        },
+        "h3": {
+          "fontSize": "36px",
+          "fontWeight": 400,
+          "lineHeight": "40px",
+          "letterSpacing": "normal",
+          "count": 37,
+          "score": 218.98
+        },
+        "h4": {
+          "fontSize": "26px",
+          "fontWeight": 400,
+          "lineHeight": "34px",
+          "letterSpacing": "normal",
+          "count": 158,
+          "score": 326.81
+        }
+      },
+      "sizesByLevel360": {
+        "h1": {
+          "fontSize": "36px",
+          "lineHeight": "40px"
+        },
+        "h2": {
+          "fontSize": "36px",
+          "lineHeight": "40px"
+        },
+        "h3": {
+          "fontSize": "26px",
+          "lineHeight": "34px"
+        },
+        "h4": {
+          "fontSize": "26px",
+          "lineHeight": "34px"
+        }
+      },
+      "colors": {
+        "h1": "#ffffff (on hero image)",
+        "h2": "#830051",
+        "h3": "#830051",
+        "h4": "#3c4242 (teasers) / #830051 (title-color-core variant)"
+      }
+    },
+    "bodyFamily": {
+      "name": "Inter-Regular",
+      "stack": "Inter-Regular",
+      "weights": [
+        400
+      ],
+      "sizes": [
+        "16px",
+        "18px",
+        "12px"
+      ],
+      "lineHeights": [
+        "24px",
+        "28px",
+        "20px"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "div.cmp-text > p",
+        "div.teaser--home-hero .cmp-teaser__description p (18px lead)",
+        "#text-61c2a0b5aa > p (12px, Inter-Medium)"
+      ],
+      "companionFaces": [
+        {
+          "family": "Inter-Bold",
+          "use": "primary buttons (16px)",
+          "count": 46
+        },
+        {
+          "family": "Inter-Medium",
+          "use": "Login button and small text (12px)",
+          "count": 34
+        }
+      ]
+    },
+    "monoFamily": null,
+    "levels": {
+      "h1": {
+        "fontSize": "56px",
+        "fontWeight": 400,
+        "lineHeight": "60px",
+        "letterSpacing": "normal",
+        "count": 14,
+        "score": 209.53
+      },
+      "h2": {
+        "fontSize": "46px",
+        "fontWeight": 400,
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "count": 21,
+        "score": 210.8
+      },
+      "h3": {
+        "fontSize": "36px",
+        "fontWeight": 400,
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "count": 37,
+        "score": 218.98
+      },
+      "h4": {
+        "fontSize": "26px",
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "normal",
+        "count": 158,
+        "score": 326.81
+      }
+    },
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.217,
+        1.278,
+        1.385
+      ],
+      "matchedScale": null,
+      "sizesPx": [
+        56,
+        46,
+        36,
+        26
+      ],
+      "bodyPx": 16
+    },
+    "loadStrategy": null,
+    "files": [
+      {
+        "url": null,
+        "family": "Lexia",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": null,
+        "sourceCssRule": null,
+        "status": "loaded (FontFaceSet)",
+        "licensingFlag": "private"
+      },
+      {
+        "url": null,
+        "family": "Inter-Regular",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": null,
+        "sourceCssRule": null,
+        "status": "loaded (FontFaceSet)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": null,
+        "family": "Inter-Medium",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": null,
+        "sourceCssRule": null,
+        "status": "loaded (FontFaceSet)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": null,
+        "family": "Inter-Bold",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": null,
+        "sourceCssRule": null,
+        "status": "loaded (FontFaceSet)",
+        "licensingFlag": "open"
+      }
+    ],
+    "declaredButUnused": [
+      "LexiaLight",
+      "LexiaItalic",
+      "LexiaVariable",
+      "LexiaVariableItalic",
+      "Montserrat 400/500/700/800",
+      "Inter-Thin … Inter-BlackItalic (16 faces)",
+      "Font Awesome 900"
+    ],
+    "citation": {
+      "file": "stardust/current/_computed-styles.json",
+      "path": "aggregate.type + pages[url][1440].fonts"
+    }
+  },
+  "spacing": {
+    "baseUnit": null,
+    "scale": [],
+    "sectionPadding": null,
+    "containerMaxWidth": "1180px",
+    "gridGap": null,
+    "containerSource": "stardust/replica/sizing.json#containerMaxWidth (cap-probe; .cmp-experiencefragment--Header max-width 1180px; content column x=130 at 1440)",
+    "observedPaddings": {
+      "button-primary": "8px 16px",
+      "button-login": "6px 16px"
+    },
+    "heroContentCap": "1220px (div.teaser--home-hero .cmp-teaser__content, sizing.json caps[0])"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "4px",
+      "secondary": "8px",
+      "pill": null,
+      "primarySources": [
+        "en-startseite-html",
+        "en-startseite-contact-us-html"
+      ],
+      "secondarySources": [
+        "en-startseite-html",
+        "en-startseite-produkte-html"
+      ],
+      "occurrences": {
+        "4px": 158,
+        "8px": 88,
+        "2px": 30
+      },
+      "areaMode": "8px"
+    },
+    "shadows": [],
+    "gradients": [],
+    "patterns": [
+      {
+        "name": "hero-with-image",
+        "evidence": "div.teaser.teaser--home-hero: full-bleed banner photo with white Lexia h1 (+ optional 18px lead) on 14/15 pages (all but contact-us)"
+      },
+      {
+        "name": "feature-3up",
+        "evidence": "teaser--image-top-text-bottom + teaser--bgColor-supporting-1: three #ebefee cards with an image top, centred h4 + copy — home therapy areas and the key-figure trio on all 11 therapy-area pages"
+      },
+      {
+        "name": "media-text-alternating",
+        "evidence": "teaser--text-image (+ --text-left): Symptoms / Diagnosis / Treatment rows alternating image side on 10 therapy-area pages; hexagon-montage illustration"
+      },
+      {
+        "name": "cta-band",
+        "evidence": "\"Useful product information\" h3 + copy + magenta \"Discover now\" button on 11 pages"
+      },
+      {
+        "name": "nav-mega",
+        "evidence": ".cmp-megamenu four-level menu \"Our medicines\" / \"Therapeutic Areas\" on every page"
+      },
+      {
+        "name": "references-footnotes",
+        "evidence": "superscript citation numbers in body copy + small-print numbered \"References:\" list (div.text.text--small) on 11 therapy-area pages"
+      },
+      {
+        "name": "tabs",
+        "evidence": "produkte: .cmp-tabs by therapy area (CVRM / R&I / Oncology & Hematology), active tab #d0006f underline"
+      },
+      {
+        "name": "card-grid",
+        "evidence": "produkte: 14 teaser--border-base product cards (#3c4242 overlay, white Lexia name, \"Learn more\" button)"
+      },
+      {
+        "name": "accordion",
+        "evidence": "ri/copd: .cmp-accordion FAQ (6 items) + in-page anchor nav"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#d0006f",
+        "color": "#ffffff",
+        "borderRadius": "4px",
+        "padding": "8px 16px",
+        "border": "1px solid #d0006f",
+        "fontFamily": "Inter-Bold",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "shadow": null,
+        "hoverDelta": "none (census hover.changed=false)",
+        "labels": [
+          "Discover now",
+          "Learn more",
+          "Contact Us",
+          "Send",
+          "Download the GOLD Pocket Guide"
+        ],
+        "citation": {
+          "url": "https://www.myastrazeneca.ch/en/startseite.html",
+          "selector": "#container-6b8bc27a49 > div > div > div:nth-of-type(2) > div:nth-of-type(2) > a"
+        }
+      },
+      "secondary": {
+        "background": null,
+        "color": "#d0006f",
+        "borderRadius": "4px",
+        "padding": "6px 16px",
+        "border": "1px solid #d0006f",
+        "fontFamily": "Inter-Medium",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "shadow": null,
+        "hoverDelta": "none (census hover.changed=false)",
+        "labels": [
+          "Login"
+        ],
+        "note": "computed background is transparent on the white header; --button-secondary-bgColor is #ffffff",
+        "citation": {
+          "url": "https://www.myastrazeneca.ch/en/startseite.html",
+          "selector": "#loginHeader"
+        }
+      }
+    },
+    "links": {
+      "color": "#3c4242",
+      "textDecoration": "underline",
+      "hoverColor": "#d0006f",
+      "citation": {
+        "url": "https://www.myastrazeneca.ch/en/startseite.html",
+        "selector": "#languagenavigation-dbed02cb33 > ul > li:nth-of-type(1) > a"
+      }
+    },
+    "dualCTAPattern": null,
+    "cards": {
+      "background": "#ebefee",
+      "borderRadius": "8px",
+      "padding": null,
+      "shadow": null,
+      "border": null,
+      "citation": {
+        "url": "https://www.myastrazeneca.ch/en/startseite.html",
+        "selector": "#teaser-b7fbefcd26"
+      }
+    },
+    "inputs": {
+      "borderRadius": null,
+      "padding": null,
+      "border": null,
+      "borderColor": "#d8dada",
+      "focusRing": null,
+      "citation": {
+        "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+        "selector": "form > div:nth-of-type(1) > div:nth-of-type(2) > input"
+      },
+      "note": "only the border colour is measured (census borderColors); width/radius/padding not captured"
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 15,
+      "headingSequence": [
+        "Our medicines",
+        "Therapeutic Areas",
+        "Contact us"
+      ],
+      "ctaLabels": [
+        "Login"
+      ],
+      "parts": [
+        "utility bar: language navigation (#languagenavigation-*) DE | EN | FR | IT",
+        "logo <img> (.cmp-image__image.cmp-image--desktop / --mobile)",
+        "mega menu (.cmp-megamenu, 4 levels: area > indication > product)",
+        "search toggle (.cmp-searchbox, icomoon U+F002)",
+        "Login outline button (#loginHeader)"
+      ],
+      "variance": "en-startseite-therapiegebiete-onkologie-haematologie-html renders the German header (Kontaktieren Sie uns / Anmelden) because the URL serves the DE 404 page",
+      "exampleSlug": "en-startseite-html",
+      "exampleSelector": ".cmp-experiencefragment--Header",
+      "exampleBlockRef": {
+        "file": "stardust/current/pages/en-startseite-html.html",
+        "chars": "34119-76948",
+        "textChars": 1642
+      },
+      "examplePages": [
+        "en-startseite-contact-us-html",
+        "en-startseite-html",
+        "en-startseite-produkte-html"
+      ],
+      "pages": [
+        "en-startseite-contact-us-html",
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-haematologie-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "en-startseite-therapiegebiete-ri-asthma-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-ri-lupus-html"
+      ],
+      "citation": {
+        "url": "https://www.myastrazeneca.ch/en/startseite.html",
+        "selector": "#loginHeader",
+        "prop": "census buttons[]"
+      }
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 15,
+      "headingSequence": [],
+      "ctaLabels": [
+        "Cookie policy",
+        "Contact",
+        "Privacy notice",
+        "Terms of use",
+        "Report side effects",
+        "Report quality complaint",
+        "Medical enquiries"
+      ],
+      "parts": [
+        "footer logo <img> (footer/master …/astrazeneca-logo.svg, alt \"Connessiallasalute.it\")",
+        "audience disclaimer \"This website is intended for healthcare professionals in Switzerland only.\"",
+        "two link columns (#FooterLinks)"
+      ],
+      "exampleSlug": "en-startseite-html",
+      "exampleSelector": ".cmp-experiencefragment--footer",
+      "exampleBlockRef": {
+        "file": "stardust/current/pages/en-startseite-html.html",
+        "chars": "102568-107465"
+      },
+      "pages": [
+        "en-startseite-contact-us-html",
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-haematologie-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "en-startseite-therapiegebiete-ri-asthma-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-ri-lupus-html"
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "kind": "breadcrumb",
+      "occurrences": 14,
+      "headingSequence": [],
+      "ctaLabels": [
+        "Home",
+        "Therapy areas",
+        "<area: CVRM | R&I | Oncology>"
+      ],
+      "style": "Lexia 14px; ancestors #3c4242 / #a9a9a9, current page #d0006f; separator ::after \"Font Awesome\" U+F04B (play triangle)",
+      "exampleSlug": "en-startseite-therapiegebiete-ri-asthma-html",
+      "exampleSelector": ".cmp-breadcrumb",
+      "pages": [
+        "en-startseite-contact-us-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-haematologie-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "en-startseite-therapiegebiete-ri-asthma-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-ri-lupus-html"
+      ],
+      "note": "absent on the home page"
+    },
+    {
+      "name": "language-navigation",
+      "kind": "nav-secondary",
+      "occurrences": 15,
+      "headingSequence": [],
+      "ctaLabels": [
+        "DE",
+        "EN",
+        "FR",
+        "IT"
+      ],
+      "variance": {
+        "en-startseite-contact-us-html": "EN FR IT",
+        "en-startseite-html": "DE EN FR IT",
+        "en-startseite-produkte-html": "EN FR IT",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html": "EN",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html": "EN FR IT",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html": "EN FR IT",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html": "EN FR IT",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html": "EN FR IT",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html": "EN FR IT",
+        "en-startseite-therapiegebiete-onkologie-haematologie-html": "DE",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html": "EN",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html": "EN FR IT",
+        "en-startseite-therapiegebiete-ri-asthma-html": "EN FR IT",
+        "en-startseite-therapiegebiete-ri-copd-html": "EN FR IT",
+        "en-startseite-therapiegebiete-ri-lupus-html": "EN FR IT"
+      },
+      "exampleSlug": "en-startseite-html",
+      "exampleSelector": "#languagenavigation-dbed02cb33",
+      "pages": [
+        "en-startseite-contact-us-html",
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-haematologie-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "en-startseite-therapiegebiete-ri-asthma-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-ri-lupus-html"
+      ]
+    },
+    {
+      "name": "social-actions",
+      "kind": "other",
+      "occurrences": 12,
+      "headingSequence": [],
+      "ctaLabels": [
+        "like (fa-heart U+E91D)",
+        "bookmark (fa-star-full U+E91B)",
+        "share (fa-share2 U+E915)",
+        "mail.svg"
+      ],
+      "exampleSlug": "en-startseite-therapiegebiete-ri-asthma-html",
+      "exampleSelector": "div.socialFeatures",
+      "pages": [
+        "en-startseite-contact-us-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "en-startseite-therapiegebiete-ri-asthma-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-ri-lupus-html"
+      ]
+    },
+    {
+      "name": "approval-code-revision-date",
+      "kind": "other",
+      "occurrences": 13,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "samples": {
+        "en-startseite-html": "Revision date 05/2026 CH-12812",
+        "en-startseite-produkte-html": "Revision date 05/2026 CH-12812",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html": "CH-9812-Revision date 05/2024",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html": "CH-12901 Revision date 05/2026",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html": "CH-12953-Revision date 06/2026",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html": "CH-12946-Revision date 06/2026",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html": "CH-12902 05/2026",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html": "CH-12868 Revision date 06/2026",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html": "CH-13077 -Revision date 07/2026",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html": "CH-12843-Revision date 06/2026",
+        "en-startseite-therapiegebiete-ri-asthma-html": "CH-12797 Revision date 05/2026",
+        "en-startseite-therapiegebiete-ri-copd-html": "CH-12804 05/2026",
+        "en-startseite-therapiegebiete-ri-lupus-html": "CH-12949-Revision date 06/2026"
+      },
+      "exampleSlug": "en-startseite-html",
+      "exampleSelector": "div.cmp-text (text \"Revision date 05/2026 CH-12812\", right-aligned above the footer)",
+      "pages": [
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "en-startseite-therapiegebiete-ri-asthma-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-ri-lupus-html"
+      ]
+    },
+    {
+      "name": "useful-product-information-band",
+      "kind": "cta-band",
+      "occurrences": 11,
+      "headingSequence": [
+        "Useful product information"
+      ],
+      "ctaLabels": [
+        "Discover now"
+      ],
+      "exampleSlug": "en-startseite-therapiegebiete-ri-asthma-html",
+      "exampleSelector": "div.teaser.teaser--text-left (h3 \"Useful product information\")",
+      "pages": [
+        "en-startseite-html",
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "en-startseite-therapiegebiete-ri-asthma-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-ri-lupus-html"
+      ]
+    }
+  ],
+  "iconFont": {
+    "family": "icomoon",
+    "additionalFamilies": [
+      "Font Awesome"
+    ],
+    "localPath": null,
+    "sourceCss": null,
+    "glyphCount": 12,
+    "glyphs": [
+      {
+        "class": "cmp-searchbox__icon fa fa-search",
+        "codepoint": "\\F002",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 30,
+        "name": "search"
+      },
+      {
+        "class": "fa fa-times-circle cmp-searchbox__clearText hidden",
+        "codepoint": "\\F00D",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 30,
+        "name": "times-circle"
+      },
+      {
+        "class": "icon-arrow-down",
+        "codepoint": "\\F078",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 30,
+        "name": "arrow-down"
+      },
+      {
+        "class": "cmp-breadcrumb__item",
+        "codepoint": "\\F04B",
+        "pseudo": "::after",
+        "fontFamily": "Font Awesome",
+        "count": 26,
+        "name": "breadcrumb"
+      },
+      {
+        "class": "cmp-socialFeatures__close-icon-class icon-class fa-close",
+        "codepoint": "\\E90C",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 24,
+        "name": "close"
+      },
+      {
+        "class": "cmp-socialFeatures__favorite-icon-class icon-class fa-star-full",
+        "codepoint": "\\E91B",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 24,
+        "name": "star-full"
+      },
+      {
+        "class": "cmp-socialFeatures__like-icon-class icon-class fa-heart",
+        "codepoint": "\\E91D",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 24,
+        "name": "heart"
+      },
+      {
+        "class": "cmp-socialFeatures__share-icon-class icon-class fa-share2",
+        "codepoint": "\\E915",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 24,
+        "name": "share2"
+      },
+      {
+        "class": "cmp-accordion__icon",
+        "codepoint": "\\F054",
+        "pseudo": "::before",
+        "fontFamily": "Font Awesome",
+        "count": 2,
+        "name": "accordion"
+      },
+      {
+        "class": "cmp-text__arrow cmp-text__arrow--left",
+        "codepoint": "\\F053",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 2,
+        "name": "left"
+      },
+      {
+        "class": "cmp-text__arrow cmp-text__arrow--right",
+        "codepoint": "\\F054",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 2,
+        "name": "right"
+      },
+      {
+        "class": "fa fa-spinner fa-spin hidden",
+        "codepoint": "\\F110",
+        "pseudo": "::before",
+        "fontFamily": "icomoon",
+        "count": 2,
+        "name": "spinner"
+      }
+    ],
+    "note": "font files not captured (no URL in captures)"
+  },
+  "voice": {
+    "heroHeadline": "Welcome to myAstraZeneca!",
+    "heroSubcopy": "Discover comprehensive information about our therapy areas and products.",
+    "heroImage": null,
+    "heroImageCandidateRejected": {
+      "url": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container_copy/teaser.coreimg.80.1920.jpeg/1743379590821/banner-home-page-desktop.jpeg",
+      "reason": "aspect ≈6:1 outside [0.3, 3.0]",
+      "domPath": "div.teaser.teaser--home-hero"
+    },
+    "heroMedium": null,
+    "primaryCTALabel": "Discover now",
+    "ctaSamples": [
+      "Discover now",
+      "Learn more",
+      "Contact Us",
+      "Login",
+      "Download the GOLD Pocket Guide"
+    ],
+    "navItems": [
+      "Our medicines",
+      "Therapeutic Areas",
+      "Contact us",
+      "Login"
+    ],
+    "footerHeadings": [],
+    "footerLinks": [
+      "Cookie policy",
+      "Contact",
+      "Privacy notice",
+      "Terms of use",
+      "Report side effects",
+      "Report quality complaint",
+      "Medical enquiries"
+    ],
+    "firstParagraph": "The information platform for health care professionals.",
+    "secondParagraph": "On our portal we offer you information about our therapy areas, indications and products - compact, up-to-date and to the highest quality standards.",
+    "tone": {
+      "guess": "professional-formal",
+      "evidence": "clinical third-person copy with superscript citations, epidemiology figures, \"healthcare professionals in Switzerland only\" disclaimer; no second-person marketing hooks beyond \"Discover now\""
+    }
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "EN",
+        "total": 14,
+        "pageCount": 14,
+        "pages": [
+          "en-startseite-contact-us-html",
+          "en-startseite-html",
+          "en-startseite-produkte-html",
+          "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "en-startseite-therapiegebiete-ri-asthma-html",
+          "en-startseite-therapiegebiete-ri-copd-html",
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      },
+      {
+        "label": "Contact us",
+        "total": 14,
+        "pageCount": 14,
+        "pages": [
+          "en-startseite-contact-us-html",
+          "en-startseite-html",
+          "en-startseite-produkte-html",
+          "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "en-startseite-therapiegebiete-ri-asthma-html",
+          "en-startseite-therapiegebiete-ri-copd-html",
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      },
+      {
+        "label": "Login",
+        "total": 14,
+        "pageCount": 14,
+        "pages": [
+          "en-startseite-contact-us-html",
+          "en-startseite-html",
+          "en-startseite-produkte-html",
+          "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "en-startseite-therapiegebiete-ri-asthma-html",
+          "en-startseite-therapiegebiete-ri-copd-html",
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      },
+      {
+        "label": "Cookie policy",
+        "total": 14,
+        "pageCount": 14,
+        "pages": [
+          "en-startseite-contact-us-html",
+          "en-startseite-html",
+          "en-startseite-produkte-html",
+          "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "en-startseite-therapiegebiete-ri-asthma-html",
+          "en-startseite-therapiegebiete-ri-copd-html",
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      },
+      {
+        "label": "Contact",
+        "total": 14,
+        "pageCount": 14,
+        "pages": [
+          "en-startseite-contact-us-html",
+          "en-startseite-html",
+          "en-startseite-produkte-html",
+          "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "en-startseite-therapiegebiete-ri-asthma-html",
+          "en-startseite-therapiegebiete-ri-copd-html",
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      },
+      {
+        "label": "Terms of use",
+        "total": 14,
+        "pageCount": 14,
+        "pages": [
+          "en-startseite-contact-us-html",
+          "en-startseite-html",
+          "en-startseite-produkte-html",
+          "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "en-startseite-therapiegebiete-ri-asthma-html",
+          "en-startseite-therapiegebiete-ri-copd-html",
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      },
+      {
+        "label": "Report side effects",
+        "total": 14,
+        "pageCount": 14,
+        "pages": [
+          "en-startseite-contact-us-html",
+          "en-startseite-html",
+          "en-startseite-produkte-html",
+          "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "en-startseite-therapiegebiete-ri-asthma-html",
+          "en-startseite-therapiegebiete-ri-copd-html",
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      },
+      {
+        "label": "Report quality complaint",
+        "total": 14,
+        "pageCount": 14,
+        "pages": [
+          "en-startseite-contact-us-html",
+          "en-startseite-html",
+          "en-startseite-produkte-html",
+          "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "en-startseite-therapiegebiete-ri-asthma-html",
+          "en-startseite-therapiegebiete-ri-copd-html",
+          "en-startseite-therapiegebiete-ri-lupus-html"
+        ]
+      }
+    ],
+    "closedListHits": [
+      {
+        "label": "Contact us",
+        "total": 14,
+        "pageCount": 14
+      },
+      {
+        "label": "Contact",
+        "total": 14,
+        "pageCount": 14
+      },
+      {
+        "label": "Learn more",
+        "total": 4,
+        "pageCount": 1
+      },
+      {
+        "label": "Contact Us",
+        "total": 1,
+        "pageCount": 1
+      }
+    ],
+    "headingFrequency": [
+      {
+        "text": "Useful product information",
+        "total": 11,
+        "pageCount": 11,
+        "level": 3
+      },
+      {
+        "text": "Mortality",
+        "total": 10,
+        "pageCount": 10,
+        "level": 4
+      },
+      {
+        "text": "Diagnosis",
+        "total": 10,
+        "pageCount": 10,
+        "level": 4
+      },
+      {
+        "text": "Symptoms",
+        "total": 9,
+        "pageCount": 9,
+        "level": 4
+      },
+      {
+        "text": "Treatment",
+        "total": 9,
+        "pageCount": 9,
+        "level": 4
+      },
+      {
+        "text": "Switzerland",
+        "total": 3,
+        "pageCount": 3,
+        "level": 4
+      },
+      {
+        "text": "Incidence",
+        "total": 3,
+        "pageCount": 3,
+        "level": 4
+      }
+    ],
+    "toneMetrics": {
+      "headingsTotal": 151,
+      "headingsUppercasePercent": 1,
+      "distinctHeadings": 99,
+      "distinctCtaLabels": 121
+    }
+  },
+  "crossPromo": {
+    "detected": true,
+    "anchorHeading": "Useful product information",
+    "cluster": [
+      {
+        "text": "Useful product information",
+        "total": 11,
+        "pageCount": 11,
+        "overlap": 11
+      },
+      {
+        "text": "Mortality",
+        "total": 10,
+        "pageCount": 10,
+        "overlap": 9
+      },
+      {
+        "text": "Diagnosis",
+        "total": 10,
+        "pageCount": 10,
+        "overlap": 9
+      },
+      {
+        "text": "Symptoms",
+        "total": 9,
+        "pageCount": 9,
+        "overlap": 8
+      },
+      {
+        "text": "Treatment",
+        "total": 9,
+        "pageCount": 9,
+        "overlap": 8
+      }
+    ],
+    "pages": [
+      "en-startseite-html",
+      "en-startseite-therapiegebiete-cvrm-acutecare-html",
+      "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+      "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+      "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+      "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+      "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+      "en-startseite-therapiegebiete-ri-asthma-html",
+      "en-startseite-therapiegebiete-ri-copd-html",
+      "en-startseite-therapiegebiete-ri-lupus-html"
+    ],
+    "pageCount": 11,
+    "totalPages": 15,
+    "note": "Mechanical cluster. The anchor is the \"Useful product information\" CTA band (h3 + copy + \"Discover now\"); the other cluster members (Mortality, Diagnosis, Symptoms, Treatment) are the article-template section headings that co-occur on the same therapy-area pages, not part of the band."
+  },
+  "embedDominated": [],
+  "register": "brand",
+  "registerEvidence": "public informational portal with marketing hero and CTA bands; product detail sits behind Login (produkte: \"Upon signing in, you will receive further information about our medications\") — no data tables/filters/tools on captured pages"
+}

@@ -1,0 +1,33 @@
+[live-session] waiting to pace live navigations to main--63d55235--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 793 ms
+content-presence @ 1440px (chrome) — origin https://www.myastrazeneca.ch/en/startseite.html (docH 2058, 57 items, HTTP 200) vs served https://main--63d55235--aemcoder.aem.page/en/startseite (docH 2058, 57 items, HTTP 200)
+scope: whole page (one side has no <main> / --main root) (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 4/14 | 0/0 | 0/7 | 0/5 | MISSING LINK, EXTRA LINK, COUNT TEXT, COUNT IMAGES |
+  🔴 MISSING LINK: "de" → /de/startseite.html in band "(top)" (origin y 8) not on the served page
+  🔴 MISSING LINK: "en" → /en/startseite.html in band "(top)" (origin y 8) not on the served page
+  🔴 MISSING LINK: "fr" → /fr/startseite.html in band "(top)" (origin y 8) not on the served page
+  🔴 MISSING LINK: "it" → /it/startseite.html in band "(top)" (origin y 8) not on the served page
+  🟡 EXTRA HEADING: served h1 "welcome to myastrazeneca!" (y 143) has no origin heading
+  🟡 EXTRA HEADING: served h3 "our therapy areas" (y 511) has no origin heading
+  🟡 EXTRA HEADING: served h3 "useful product information" (y 1294) has no origin heading
+  🟡 EXTRA LINK: "chronical kidney disease" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "diabetes type 2" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "heart failure" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "see the pattrns" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "asthma" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "copd" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "lupus" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "biliary carcinoma" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "breast cancer" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "ovarian cancer" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "hematology" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "hepatocellular carcinoma" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "lung cancers" served in band "(top)", no origin link or button
+  🟡 EXTRA LINK: "discover now" served in band "(top)", no origin link or button
+  🟡 COUNT TEXT: band "(top)": 0 origin → 7 served visible
+  🟡 COUNT IMAGES: band "(top)": 0 origin → 5 served visible
+Content: MISSING 4 (headings 0, links 4) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 0 hidden 0 / moved 0 extra 14 / count deltas 2
+Findings: 23 (4 structural 🔴)
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/en-startseite-html-1440/content-presence-pub2.json

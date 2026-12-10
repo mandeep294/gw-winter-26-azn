@@ -1,0 +1,691 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T07:52:35.789Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+  "at": "2026-12-10T07:52:18.932Z",
+  "docH": 6609
+ },
+ "eds": {
+  "url": "http://localhost:8791/en-startseite-therapiegebiete-cvrm-diabetes-html-proposed.html",
+  "at": "2026-12-10T07:52:35.727Z",
+  "docH": 6609
+ },
+ "results": [
+  {
+   "sel": ".container--3-column-wrap > .cmp-container > .teaser=.cards > .card",
+   "family": "stat-feature-cards",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-2bd1f17ae8 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.container--fixed.container--tb-space-md > div.cards > article.card.teaser--image-top-text-bottom"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 146,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 146,
+        "w": 360,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 146,
+        "w": 360,
+        "h": 146,
+        "sel": "div.card__content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:incidence",
+       "role": "heading",
+       "text": "incidence",
+       "edsText": "incidence",
+       "byPosition": false,
+       "origin": {
+        "x": 123,
+        "y": 170,
+        "w": 114,
+        "h": 34
+       },
+       "eds": {
+        "x": 123,
+        "y": 170,
+        "w": 114,
+        "h": 34,
+        "sel": "h4.card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:around 500,000 people are living with di",
+       "role": "text",
+       "text": "around 500,000 people are living with diabetes in switzerlan",
+       "edsText": "around 500,000 people are living with diabetes in switzerlan",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 220,
+        "w": 328,
+        "h": 48
+       },
+       "eds": {
+        "x": 16,
+        "y": 220,
+        "w": 328,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:1",
+       "role": "text",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 266,
+        "y": 246,
+        "w": 5,
+        "h": 12
+       },
+       "eds": {
+        "x": 266,
+        "y": 246,
+        "w": 5,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 360,
+       "h": 146,
+       "absY": 1376,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 1376,
+       "w": 360,
+       "h": 292
+      },
+      "eds": {
+       "x": 0,
+       "y": 1376,
+       "w": 360,
+       "h": 292
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-2bd1f17ae8 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.container--fixed.container--tb-space-md > div.cards > article.card.teaser--image-top-text-bottom"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 146,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 146,
+        "w": 360,
+        "h": 170
+       },
+       "eds": {
+        "x": 0,
+        "y": 146,
+        "w": 360,
+        "h": 170,
+        "sel": "div.card__content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:secondary diseases",
+       "role": "heading",
+       "text": "secondary diseases",
+       "edsText": "secondary diseases",
+       "byPosition": false,
+       "origin": {
+        "x": 63,
+        "y": 170,
+        "w": 234,
+        "h": 34
+       },
+       "eds": {
+        "x": 63,
+        "y": 170,
+        "w": 234,
+        "h": 34,
+        "sel": "h4.card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:diabetes is one of the main causes of ki",
+       "role": "text",
+       "text": "diabetes is one of the main causes of kidney failure, heart ",
+       "edsText": "diabetes is one of the main causes of kidney failure, heart ",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 220,
+        "w": 328,
+        "h": 72
+       },
+       "eds": {
+        "x": 16,
+        "y": 220,
+        "w": 328,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:2",
+       "role": "text",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 315,
+        "y": 269,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 315,
+        "y": 269,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 360,
+       "h": 146,
+       "absY": 1678,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 1678,
+       "w": 360,
+       "h": 316
+      },
+      "eds": {
+       "x": 0,
+       "y": 1678,
+       "w": 360,
+       "h": 316
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-2bd1f17ae8 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.container--fixed.container--tb-space-md > div.cards > article.card.teaser--image-top-text-bottom"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 146,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 146,
+        "w": 360,
+        "h": 170
+       },
+       "eds": {
+        "x": 0,
+        "y": 146,
+        "w": 360,
+        "h": 170,
+        "sel": "div.card__content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:mortality",
+       "role": "heading",
+       "text": "mortality",
+       "edsText": "mortality",
+       "byPosition": false,
+       "origin": {
+        "x": 126,
+        "y": 170,
+        "w": 107,
+        "h": 34
+       },
+       "eds": {
+        "x": 126,
+        "y": 170,
+        "w": 107,
+        "h": 34,
+        "sel": "h4.card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:in 2019, diabetes and diabetes-related k",
+       "role": "text",
+       "text": "in 2019, diabetes and diabetes-related kidney disease caused",
+       "edsText": "in 2019, diabetes and diabetes-related kidney disease caused",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 220,
+        "w": 328,
+        "h": 72
+       },
+       "eds": {
+        "x": 16,
+        "y": 220,
+        "w": 328,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:6",
+       "role": "text",
+       "text": "6",
+       "edsText": "6",
+       "byPosition": false,
+       "origin": {
+        "x": 244,
+        "y": 270,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 244,
+        "y": 270,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 360,
+       "h": 146,
+       "absY": 2003,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 2003,
+       "w": 360,
+       "h": 316
+      },
+      "eds": {
+       "x": 0,
+       "y": 2003,
+       "w": 360,
+       "h": 316
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 15,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

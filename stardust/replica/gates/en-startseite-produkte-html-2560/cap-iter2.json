@@ -1,0 +1,459 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-10T07:55:12.256Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+      "http://localhost:8791/en-startseite-produkte-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+    "http://localhost:8791/en-startseite-produkte-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.container.responsivegrid",
+      "isBody": false,
+      "leaves": 22,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "other",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "div.root.container > div.cmp-container > div.experiencefragment > div.cmp-experiencefragment.cmp-experiencefragment--Header",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 1220,
+        "via": "max-width",
+        "selector": "#container-85cf26a1d3 > div.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content",
+        "tier": 7,
+        "share": 0.05,
+        "section": 0,
+        "w1": 1220,
+        "maxWidth": "1220px"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "#container-1c7b01eb80 > div.container.responsivegrid > div.cmp-container",
+        "tier": 6,
+        "share": 0,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "#container-1c7b01eb80 > div.tabs.panelcontainer > div.cmp-tabs > div.cmp-tabs__tablist-wrapper",
+        "tier": 7,
+        "share": 0.14,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 651,
+        "via": "fixed",
+        "selector": "div.tabs.panelcontainer > div.cmp-tabs > div.cmp-tabs__tablist-wrapper > ol.cmp-tabs__tablist",
+        "tier": 8,
+        "share": 0.14,
+        "section": 1,
+        "w1": 651,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 263,
+        "via": "fixed",
+        "selector": "div.cmp-tabs > div.cmp-tabs__tablist-wrapper > ol.cmp-tabs__tablist > li.cmp-tabs__tab.cmp-tabs__tab--active",
+        "tier": 9,
+        "share": 0.05,
+        "section": 1,
+        "w1": 263,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "#container-5cce7a0f96",
+        "tier": 12,
+        "share": 0.05,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid > div.cmp-container",
+        "tier": 12,
+        "share": 0.64,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 387,
+        "via": "fixed",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.container.responsivegrid > div.cmp-container > div.container.responsivegrid",
+        "tier": 13,
+        "share": 0.32,
+        "section": 1,
+        "w1": 387,
+        "maxWidth": "calc(33.33% - 6.67px)"
+      },
+      {
+        "kind": "module",
+        "px": 387,
+        "via": "fixed",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.container.responsivegrid > div.cmp-container > div.container.responsivegrid",
+        "tier": 13,
+        "share": 0.32,
+        "section": 1,
+        "w1": 387,
+        "maxWidth": "calc(33.33% - 6.67px)"
+      },
+      {
+        "kind": "module",
+        "px": 377,
+        "via": "fixed",
+        "selector": "div.container.responsivegrid > div > div > div",
+        "tier": 16,
+        "share": 0.14,
+        "section": 1,
+        "w1": 377,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "#container-1c7b01eb80 > div.container.responsivegrid > div.cmp-container",
+        "tier": 6,
+        "share": 0.09,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 836,
+        "via": "fixed",
+        "selector": "#teaser-dfe7a4cf9e > div.cmp-teaser__content > h2.cmp-teaser__title",
+        "tier": 10,
+        "share": 0.05,
+        "section": 1,
+        "w1": 836,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "#last-vivo-id",
+        "tier": 4,
+        "share": 0.05,
+        "section": 2,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "other",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "div.root.container > div.cmp-container > div.experiencefragment > div.cmp-experiencefragment.cmp-experiencefragment--footer",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "other",
+        "px": 300,
+        "via": "max-width",
+        "selector": "div.cmp-experiencefragment.cmp-experiencefragment--footer > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "tier": 9,
+        "share": 0,
+        "section": -1,
+        "w1": 300,
+        "maxWidth": "300px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": 1220,
+        "capSelector": "#container-85cf26a1d3 > div.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content"
+      },
+      {
+        "index": 1,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": 1180,
+        "capSelector": "#container-1c7b01eb80 > div.container.responsivegrid > div.cmp-container"
+      },
+      {
+        "index": 2,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": 1180,
+        "capSelector": "#last-vivo-id"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1180,
+    "contentFrom": "module",
+    "maxCap": 1220,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 134
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.page.basicpage > div.root > div.cmp-container > main.container.responsivegrid",
+      "isBody": false,
+      "leaves": 22,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1220,
+        "via": "max-width",
+        "selector": "main.container.responsivegrid > section.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content",
+        "tier": 3,
+        "share": 0.05,
+        "section": 0,
+        "w1": 1220,
+        "maxWidth": "1220px"
+      },
+      {
+        "kind": "module",
+        "px": 335,
+        "via": "fixed",
+        "selector": "div.cmp-teaser > div.cmp-teaser__content > h1.cmp-teaser__title > span",
+        "tier": 5,
+        "share": 0.05,
+        "section": 0,
+        "w1": 335,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "div.cmp-container > main.container.responsivegrid > div.listing-body > div.container--fixed.container--tb-space-md",
+        "tier": 2,
+        "share": 0,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "main.container.responsivegrid > div.listing-body > div.tabs.tabs--list-items-fixed-width > div.tabs__tablist-wrapper",
+        "tier": 3,
+        "share": 0.14,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 651,
+        "via": "fixed",
+        "selector": "div.listing-body > div.tabs.tabs--list-items-fixed-width > div.tabs__tablist-wrapper > ol.tabs__tablist",
+        "tier": 4,
+        "share": 0.14,
+        "section": 1,
+        "w1": 651,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 263,
+        "via": "fixed",
+        "selector": "#tab-cvrm",
+        "tier": 5,
+        "share": 0.05,
+        "section": 1,
+        "w1": 263,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "#tabpanel-cvrm > div.container--fixed.container--tb-space",
+        "tier": 4,
+        "share": 0.05,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "#tabpanel-cvrm > div.container--fixed.container--tb-space",
+        "tier": 4,
+        "share": 0.64,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 387,
+        "via": "fixed",
+        "selector": "#tabpanel-cvrm > div.container--fixed.container--tb-space > div.product-cards > div.product-card",
+        "tier": 6,
+        "share": 0.32,
+        "section": 1,
+        "w1": 387,
+        "maxWidth": "calc(33.33% - 6.67px)"
+      },
+      {
+        "kind": "module",
+        "px": 387,
+        "via": "fixed",
+        "selector": "#tabpanel-cvrm > div.container--fixed.container--tb-space > div.product-cards > div.product-card",
+        "tier": 6,
+        "share": 0.32,
+        "section": 1,
+        "w1": 387,
+        "maxWidth": "calc(33.33% - 6.67px)"
+      },
+      {
+        "kind": "module",
+        "px": 377,
+        "via": "fixed",
+        "selector": "div.product-cards > div.product-card > div.product-card__overlay > div.product-card__overlay-content",
+        "tier": 8,
+        "share": 0.14,
+        "section": 1,
+        "w1": 377,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "main.container.responsivegrid > div.listing-body > div.band.container--tb-space > div.band__inner",
+        "tier": 3,
+        "share": 0.09,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 836,
+        "via": "fixed",
+        "selector": "section.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content > h2.cmp-teaser__title",
+        "tier": 7,
+        "share": 0.05,
+        "section": 1,
+        "w1": 836,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "div.root > div.cmp-container > main.container.responsivegrid > div.container--fixed.container--tb-space-md",
+        "tier": 1,
+        "share": 0.05,
+        "section": 2,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.root > div.cmp-container > main.container.responsivegrid > section.teaser.teaser--home-hero",
+        "px": 1220,
+        "capSelector": "main.container.responsivegrid > section.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content"
+      },
+      {
+        "index": 1,
+        "selector": "div.root > div.cmp-container > main.container.responsivegrid > div.listing-body",
+        "px": 1180,
+        "capSelector": "div.cmp-container > main.container.responsivegrid > div.listing-body > div.container--fixed.container--tb-space-md"
+      },
+      {
+        "index": 2,
+        "selector": "div.root > div.cmp-container > main.container.responsivegrid > div.container--fixed.container--tb-space-md",
+        "px": 1180,
+        "capSelector": "div.root > div.cmp-container > main.container.responsivegrid > div.container--fixed.container--tb-space-md"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1180,
+    "contentFrom": "module",
+    "maxCap": 1220,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 92
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1180px = build 1180px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "1220px = 1220px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "1180px = 1180px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "1180px = 1180px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/en-startseite-produkte-html-2560/cap-iter2.json"
+}

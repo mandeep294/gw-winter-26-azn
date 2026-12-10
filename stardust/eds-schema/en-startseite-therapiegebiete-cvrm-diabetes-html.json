@@ -1,0 +1,20 @@
+{
+ "source": "http://localhost:8817/en-startseite-therapiegebiete-cvrm-diabetes-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "teaser",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Diabetes"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  }
+ ]
+}

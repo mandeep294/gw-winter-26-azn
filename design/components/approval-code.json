@@ -1,0 +1,28 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "approval-code",
+  "title": "Approval code",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "inline"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "text",
+      "selector": ".approval-code-text",
+      "description": "revision date / approval code, placed below the footer"
+    }
+  ],
+  "properties": [
+    {
+      "name": "code",
+      "type": "text",
+      "required": true,
+      "part": "text"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "references",
+  "title": "References",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".references-item"
+    }
+  ],
+  "properties": [
+    {
+      "name": "content",
+      "type": "richtext",
+      "required": true,
+      "part": "item"
+    }
+  ]
+}

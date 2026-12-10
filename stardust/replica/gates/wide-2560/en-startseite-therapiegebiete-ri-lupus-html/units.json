@@ -1,0 +1,691 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T12:01:26.579Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html",
+  "at": "2026-12-10T12:01:08.214Z",
+  "docH": 4067
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/lupus",
+  "at": "2026-12-10T12:01:26.503Z",
+  "docH": 4067
+ },
+ "results": [
+  {
+   "sel": ".container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-12ec63a633 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:characteristics",
+       "role": "heading",
+       "text": "characteristics",
+       "edsText": "characteristics",
+       "byPosition": false,
+       "origin": {
+        "x": 105,
+        "y": 180,
+        "w": 177,
+        "h": 34
+       },
+       "eds": {
+        "x": 105,
+        "y": 180,
+        "w": 177,
+        "h": 34,
+        "sel": "h4#characteristics",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:sle is a chronic autoimmune disease that",
+       "role": "text",
+       "text": "sle is a chronic autoimmune disease that can affect all orga",
+       "edsText": "sle is a chronic autoimmune disease that can affect all orga",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:6",
+       "role": "text",
+       "text": "6",
+       "edsText": "6",
+       "byPosition": false,
+       "origin": {
+        "x": 312,
+        "y": 256,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 312,
+        "y": 256,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 156,
+       "absY": 976,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 690,
+       "y": 976,
+       "w": 387,
+       "h": 302
+      },
+      "eds": {
+       "x": 690,
+       "y": 976,
+       "w": 387,
+       "h": 302
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-12ec63a633 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:unequal gender distribution",
+       "role": "heading",
+       "text": "unequal gender distribution",
+       "edsText": "unequal gender distribution",
+       "byPosition": false,
+       "origin": {
+        "x": 27,
+        "y": 180,
+        "w": 332,
+        "h": 34
+       },
+       "eds": {
+        "x": 27,
+        "y": 180,
+        "w": 332,
+        "h": 34,
+        "sel": "h4#unequal-gender-distribution",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:9 out of 10 of those affected are women,",
+       "role": "text",
+       "text": "9 out of 10 of those affected are women, predominantly of ch",
+       "edsText": "9 out of 10 of those affected are women, predominantly of ch",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:5",
+       "role": "text",
+       "text": "5",
+       "edsText": "5",
+       "byPosition": false,
+       "origin": {
+        "x": 319,
+        "y": 256,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 319,
+        "y": 256,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 156,
+       "absY": 976,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1087,
+       "y": 976,
+       "w": 387,
+       "h": 302
+      },
+      "eds": {
+       "x": 1087,
+       "y": 976,
+       "w": 387,
+       "h": 302
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-12ec63a633 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:prevalence",
+       "role": "heading",
+       "text": "prevalence",
+       "edsText": "prevalence",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 180,
+        "w": 127,
+        "h": 34
+       },
+       "eds": {
+        "x": 130,
+        "y": 180,
+        "w": 127,
+        "h": 34,
+        "sel": "h4#prevalence",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:the prevalence of sle is 20-50 cases per",
+       "role": "text",
+       "text": "the prevalence of sle is 20-50 cases per 100,000 inhabitants",
+       "edsText": "the prevalence of sle is 20-50 cases per 100,000 inhabitants",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:5",
+       "role": "text",
+       "text": "5",
+       "edsText": "5",
+       "byPosition": false,
+       "origin": {
+        "x": 265,
+        "y": 256,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 265,
+        "y": 256,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 156,
+       "absY": 976,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1483,
+       "y": 976,
+       "w": 387,
+       "h": 302
+      },
+      "eds": {
+       "x": 1483,
+       "y": 976,
+       "w": 387,
+       "h": 302
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 15,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

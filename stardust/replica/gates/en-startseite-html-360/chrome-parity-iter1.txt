@@ -1,0 +1,15 @@
+chrome-parity: --live-cache stardust/replica/gates/en-startseite-html-360/chrome-live.json was probed for a different url/width/regions/overlay state — re-probing live
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.myastrazeneca.ch/en/startseite.html
+  build: http://localhost:8791/en-startseite-html-proposed.html
+
+■ header: INPUT ERROR — no verdict
+  region live:  unresolved — no header resolved (no landmark, no <header>, nothing auto-detected)
+  region build: header.experiencefragment.cmp-experiencefragment--customMenu — outermost <header>, box 0,29 360×57; selector body > div > div > header
+  REGION       live: no header resolved (no landmark, no <header>, nothing auto-detected) — input error, no parity verdict: pass --region header=<liveSel>|<buildSel>
+
+■ footer: ✓ parity — 8 paired of 8/8 texts, 1/1 icons
+  region live:  div.experiencefragment.cmp-experiencefragment--footerSocial — auto-detected (no usable <footer> landmark), box 0,3100 360×461; selector #container-dbd2d303b2 > div:nth-of-type(5)
+  region build: footer.experiencefragment.cmp-experiencefragment--footerSocial — outermost <footer>, box 0,3100 360×461; selector body > div > div > footer
+
+⚠ input error (exit 4) — no parity verdict: header (live: no header resolved (no landmark, no <header>, nothing auto-detected))

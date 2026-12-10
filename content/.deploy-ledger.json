@@ -1,0 +1,20 @@
+{
+  "/en/startseite/therapiegebiete/cvrm/acutecare": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T11:12:24.700Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/onkologie/haematologie": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T12:02:45.212Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

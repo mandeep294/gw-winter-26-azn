@@ -1,0 +1,357 @@
+[live-session] waiting to pace live navigations to www.myastrazeneca.ch (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/en-startseite-html-1440/vdiff-iter2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1608,
+  "textLen": 1985,
+  "images": [
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "120x29",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-home-page-desktop.jpeg",
+    "natural": "1080x183",
+    "rendered": "1440x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-home-page-mobile.jpg",
+    "natural": "475x462",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cvrm-desktop.jpeg",
+    "natural": "1440x489",
+    "rendered": "387x131",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cvrm-mobile.jpg",
+    "natural": "1676x571",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "randi-diseases-desktop.jpeg",
+    "natural": "1440x490",
+    "rendered": "387x132",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "randi-diseases-mobile.jpg",
+    "natural": "1107x377",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "onco-desktop.jpeg",
+    "natural": "1440x492",
+    "rendered": "387x132",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "onco-mobile.jpg",
+    "natural": "1845x632",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "nutzliche-produktinformationen.jpeg",
+    "natural": "431x210",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nutzliche-produktinformationen-mob.jpg",
+    "natural": "360x225",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Welcome to myAstraZeneca!",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your Speciality",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "46px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your Interests",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "46px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our therapy areas",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Useful product information",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-container",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-teaser",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "text",
+    "width": 1180,
+    "left": 130
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1608,
+  "textLen": 1984,
+  "images": [
+   {
+    "src": "az-logo.svg",
+    "natural": "82x20",
+    "rendered": "120x29",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "az-logo.svg",
+    "natural": "82x20",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-home-page-desktop.jpeg",
+    "natural": "1440x245",
+    "rendered": "1440x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cvrm-desktop.jpeg",
+    "natural": "1920x653",
+    "rendered": "387x131",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "randi-diseases-desktop.jpeg",
+    "natural": "1920x654",
+    "rendered": "387x132",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "onco-desktop.jpeg",
+    "natural": "1920x657",
+    "rendered": "387x132",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nutzliche-produktinformationen.jpeg",
+    "natural": "575x280",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nutzliche-produktinformationen-mob.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "az-logo.svg",
+    "natural": "82x20",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Welcome to myAstraZeneca!",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our therapy areas",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Useful product information",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__content",
+    "width": 1220,
+    "left": 110
+   },
+   {
+    "sel": "text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cards",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cta-band",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "vivo",
+    "width": 1180,
+    "left": 130
+   }
+  ]
+ }
+}

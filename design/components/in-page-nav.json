@@ -1,0 +1,34 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "in-page-nav",
+  "title": "In-page navigation",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".in-page-nav-list"
+    },
+    {
+      "part": "item",
+      "selector": ".in-page-nav-item"
+    }
+  ],
+  "properties": [
+    {
+      "name": "link",
+      "type": "link",
+      "required": true,
+      "part": "item"
+    },
+    {
+      "name": "target",
+      "type": "text",
+      "required": false,
+      "part": "item"
+    }
+  ]
+}

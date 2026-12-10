@@ -1,0 +1,317 @@
+{
+  "a": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-eierstockkrebs-html/origin.png",
+  "b": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-eierstockkrebs-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6753,
+    "mode": "overlap"
+  },
+  "heightDelta": 26,
+  "differingPixels": 172504,
+  "pct": 7.1,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-eierstockkrebs-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 10.42,
+  "textBoxes": 219,
+  "textPixels": 828065,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 20
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 18
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 22.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 12.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 11.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 9.2
+    },
+    {
+      "y0": 6500,
+      "y1": 6753,
+      "pct": 3.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.53,
+    "differingPixels": 12866,
+    "compared": {
+      "width": 360,
+      "height": 6779,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3496,
+        "shift": -10,
+        "cumulative": -10
+      },
+      {
+        "y": 4171,
+        "shift": -10,
+        "cumulative": -20
+      },
+      {
+        "y": 6012,
+        "shift": -6,
+        "cumulative": -26
+      }
+    ],
+    "maxOffset": 26,
+    "totalShift": 26,
+    "insertedRows": 0,
+    "deletedRows": 26,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.8,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 20
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2,
+        "unaligned": 18
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 22.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 12.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.2,
+        "unaligned": 9.2
+      },
+      {
+        "y0": 6500,
+        "y1": 6779,
+        "pct": 0.2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-eierstockkrebs-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 68,
+    "totalShift": 26,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f3d332b7c584abb4",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "733a50e136263826",
+      "options": "13ac72c7e331a74b",
+      "reference": "d4e282151bbb8c04",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "4117d78555fd3819",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "5d471e23fb86d389",
+      "shared code": "9fd3c26de61c587e",
+      "block approval-code": "a69c9e404766a707",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block feature-card-trio": "d7145fe488044610",
+      "block media-text-row": "ea179ec0412e19f0",
+      "block page-hero": "34e1c1ef1cbe486b",
+      "block product-info-cta-band": "d111e2fe1e258608",
+      "block references": "b60bb0b527264b95",
+      "block social-actions": "4190da65d660eb7d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 3,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 11,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 16,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 113,
+          "controls": 27,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 111,
+          "controls": 23,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T11:25:59.068Z"
+  }
+}

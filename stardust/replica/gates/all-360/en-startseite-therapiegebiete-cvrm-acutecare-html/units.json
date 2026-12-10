@@ -1,0 +1,691 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T11:22:32.969Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/acutecare.html",
+  "at": "2026-12-10T11:22:08.109Z",
+  "docH": 9502
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/acutecare",
+  "at": "2026-12-10T11:22:32.908Z",
+  "docH": 9459
+ },
+ "results": [
+  {
+   "sel": ".container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-37f8135591 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.wide-title > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 157
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 157,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 157,
+        "w": 360,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 157,
+        "w": 360,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:switzerland",
+       "role": "heading",
+       "text": "switzerland",
+       "edsText": "switzerland",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 181,
+        "w": 328,
+        "h": 34
+       },
+       "eds": {
+        "x": 16,
+        "y": 181,
+        "w": 328,
+        "h": 34,
+        "sel": "h4#switzerland",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:around 1% of swiss people take anticoagu",
+       "role": "text",
+       "text": "around 1% of swiss people take anticoagulants every day",
+       "edsText": "around 1% of swiss people take anticoagulants every day",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 231,
+        "w": 328,
+        "h": 48
+       },
+       "eds": {
+        "x": 16,
+        "y": 231,
+        "w": 328,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:1",
+       "role": "text",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 272,
+        "y": 257,
+        "w": 5,
+        "h": 12
+       },
+       "eds": {
+        "x": 272,
+        "y": 257,
+        "w": 5,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 360,
+       "h": 157,
+       "absY": 1422,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 1422,
+       "w": 360,
+       "h": 303
+      },
+      "eds": {
+       "x": 0,
+       "y": 1422,
+       "w": 360,
+       "h": 303
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-37f8135591 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.wide-title > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 157
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 157,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 157,
+        "w": 360,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 157,
+        "w": 360,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:mortality",
+       "role": "heading",
+       "text": "mortality",
+       "edsText": "mortality",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 181,
+        "w": 328,
+        "h": 34
+       },
+       "eds": {
+        "x": 16,
+        "y": 181,
+        "w": 328,
+        "h": 34,
+        "sel": "h4#mortality",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:the mortality rate after major bleeds is",
+       "role": "text",
+       "text": "the mortality rate after major bleeds is 17.7%",
+       "edsText": "the mortality rate after major bleeds is 17.7%",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 231,
+        "w": 328,
+        "h": 48
+       },
+       "eds": {
+        "x": 16,
+        "y": 231,
+        "w": 328,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:7",
+       "role": "text",
+       "text": "7",
+       "edsText": "7",
+       "byPosition": false,
+       "origin": {
+        "x": 198,
+        "y": 257,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 198,
+        "y": 257,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 360,
+       "h": 157,
+       "absY": 1735,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 1735,
+       "w": 360,
+       "h": 303
+      },
+      "eds": {
+       "x": 0,
+       "y": 1735,
+       "w": 360,
+       "h": 303
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-37f8135591 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.wide-title > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 157
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 157,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 157,
+        "w": 360,
+        "h": 146
+       },
+       "eds": {
+        "x": 0,
+        "y": 157,
+        "w": 360,
+        "h": 146,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:haemostasis",
+       "role": "heading",
+       "text": "haemostasis",
+       "edsText": "haemostasis",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 181,
+        "w": 328,
+        "h": 34
+       },
+       "eds": {
+        "x": 16,
+        "y": 181,
+        "w": 328,
+        "h": 34,
+        "sel": "h4#haemostasis",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:without effective haemostasis, mortality",
+       "role": "text",
+       "text": "without effective haemostasis, mortality increases by a fact",
+       "edsText": "without effective haemostasis, mortality increases by a fact",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 231,
+        "w": 328,
+        "h": 48
+       },
+       "eds": {
+        "x": 16,
+        "y": 231,
+        "w": 328,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:7",
+       "role": "text",
+       "text": "7",
+       "edsText": "7",
+       "byPosition": false,
+       "origin": {
+        "x": 280,
+        "y": 257,
+        "w": 6,
+        "h": 12
+       },
+       "eds": {
+        "x": 280,
+        "y": 257,
+        "w": 6,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 360,
+       "h": 157,
+       "absY": 2048,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 2048,
+       "w": 360,
+       "h": 303
+      },
+      "eds": {
+       "x": 0,
+       "y": 2048,
+       "w": 360,
+       "h": 303
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 15,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

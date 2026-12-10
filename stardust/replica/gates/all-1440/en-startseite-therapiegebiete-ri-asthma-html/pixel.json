@@ -1,0 +1,235 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-ri-asthma-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-ri-asthma-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3430,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 372464,
+  "pct": 7.54,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-ri-asthma-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 12.89,
+  "textBoxes": 171,
+  "textPixels": 819730,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 16.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3430,
+      "pct": 0.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.01,
+    "differingPixels": 49952,
+    "compared": {
+      "width": 1440,
+      "height": 3446,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 643,
+        "shift": -16,
+        "cumulative": -16
+      },
+      {
+        "y": 2820,
+        "shift": 16,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 16,
+    "totalShift": 32,
+    "insertedRows": 16,
+    "deletedRows": 16,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.3,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 10
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 16.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 13
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.1,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3430,
+        "pct": 0.2,
+        "unaligned": 0.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-ri-asthma-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 34,
+    "totalShift": 32,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/asthma",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/asthma",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/asthma.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f3d332b7c584abb4",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "733a50e136263826",
+      "options": "fe668ab9ae716176",
+      "reference": "d14a6fef29a1028c",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "59e81b2e6b76e03f",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "2d4ae6d0fee60214",
+      "shared code": "9fd3c26de61c587e",
+      "block approval-code": "a69c9e404766a707",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block feature-card-trio": "d7145fe488044610",
+      "block media-text-row": "ea179ec0412e19f0",
+      "block page-hero": "34e1c1ef1cbe486b",
+      "block product-info-cta-band": "d111e2fe1e258608",
+      "block references": "b60bb0b527264b95",
+      "block social-actions": "4190da65d660eb7d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 3,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 13,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 18,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 145,
+          "controls": 31,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 144,
+          "controls": 27,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T11:18:35.553Z"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "en-startseite-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-produkte-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-contact-us-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-cvrm-acutecare-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-cvrm-diabetes-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-ri-lupus-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-ri-copd-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-ri-asthma-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-onkologie-leberkrebs-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-onkologie-haematologie-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-onkologie-brustkrebs-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  },
+  "en-startseite-therapiegebiete-onkologie-lungenkrebs-html": {
+    "main": ".root > .cmp-container > .container.responsivegrid=main",
+    "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)"
+  }
+}

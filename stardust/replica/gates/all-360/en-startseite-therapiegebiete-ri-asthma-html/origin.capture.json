@@ -1,0 +1,21 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-ri-asthma-html/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 7,
+    "intervals": 5,
+    "chains": 2,
+    "delays": [
+      5000,
+      10000
+    ]
+  },
+  "fontsFailed": [],
+  "deadFaces": []
+}

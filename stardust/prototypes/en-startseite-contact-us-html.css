@@ -1,0 +1,98 @@
+/* en-startseite-contact-us-html (form archetype) — on top of canon.css.
+   Values lifted from the source theme (wese-hcp-portal-v1: dynamicformv2, breadcrumb, socialfeatures, title,
+   text) and the measured specs stardust/replica/spec/en-startseite-contact-us-html-{1440,360}.json.
+   Owned here (not canon): breadcrumb, social actions (same rules as the listing archetype), centred title/text,
+   contact form. Submit sends nothing (stardust/dynamic-features.md row 3): en-startseite-contact-us-html.js. */
+
+/* ---- Breadcrumb (sits between the header and <main>, as on the source) ---- */
+.breadcrumb .cmp-breadcrumb {
+  width: 100%; max-width: 100%; margin: auto; padding: 0 16px;
+  font-family: var(--font-title); font-size: 10px; line-height: 18px; font-weight: 400;
+}
+.cmp-breadcrumb__list { margin: 0; padding: 0; list-style: none; }
+.cmp-breadcrumb__item { display: inline-block; padding: 6px 0; margin-right: 12px; vertical-align: middle; }
+.cmp-breadcrumb__item:last-child { margin-right: 0; }
+/* separator: the source's Font Awesome "play" glyph (no captured file) drawn as a triangle */
+.cmp-breadcrumb__item:not(:last-child)::after {
+  content: ""; display: inline-block; position: relative; bottom: 1px; margin-left: 6px;
+  width: 0; height: 0; font-size: 8px;
+  border-left: .75em solid currentColor; border-top: .45em solid transparent; border-bottom: .45em solid transparent;
+}
+.cmp-breadcrumb__item-link { text-decoration: none; }
+.cmp-breadcrumb__item--active, .cmp-breadcrumb__item--active span { color: var(--textColor-interaction); }
+@media (min-width: 768px) {
+  .breadcrumb .cmp-breadcrumb { padding: 0 20px; font-size: 14px; line-height: 16px; }
+  .cmp-breadcrumb__item:not(:last-child)::after { font-size: 10px; bottom: 2px; }
+}
+@media (min-width: 1280px) {
+  .breadcrumb .cmp-breadcrumb { max-width: var(--content-max); padding: 0; }
+}
+
+/* ---- Social actions (static: dynamic-features.md) ---- */
+.social-actions { display: grid; padding: 0 16px; }
+.social-actions__list { display: flex; justify-content: flex-start; gap: 10px; margin: 0; padding: 0; list-style: none;
+  width: fit-content; }
+.social-actions__item { padding: 0; }
+.social-actions__share { order: 3; }
+.social-actions__icon { display: block; padding: 4px 8px; border-radius: 4px; }
+.social-actions__icon .icon { display: inline-block; font-size: 20px; line-height: 20px; color: var(--textColor-interaction); }
+.social-actions__share .icon { font-size: 18px; }
+.icon-heart::before { content: "\e91d"; }
+.icon-bookmark::before { content: "\e91b"; }
+.icon-share::before { content: "\e915"; }
+@media (min-width: 768px) {
+  .social-actions { padding: 0; }
+}
+
+/* ---- Intro: centred title + text (container--fixed container--tb-space-md, no bottom space as measured) ---- */
+.contact-title { margin-top: var(--space-md); }
+.contact-text { margin: var(--text-gap) 0; }
+.title--center, .text--center { text-align: center; }
+.container--tb-space { padding-top: 20px; padding-bottom: 20px; }
+
+/* ---- Contact form (dynamicformv2) ---- */
+.contact-body { margin-bottom: var(--space-md); }
+.dynamicformv2 .cmp-dynamicform__generated-form { padding: 0 16px; }
+.cmp-dynamicform__form-validation { display: flex; flex-wrap: wrap; }
+.cmp-dynamicform__form-group { width: 100%; margin: 16px 0; }
+.cmp-dynamicform__form-group:empty { margin: 0; }
+.cmp-dynamicform__control-label {
+  display: block; margin-bottom: 4px; font-family: var(--font-medium); font-size: 16px; line-height: 20px; font-weight: 700;
+}
+.cmp-dynamicform__control-label:empty { margin: 0; }
+.cmp-dynamicform__control-label .text-danger { line-height: 18px; margin-left: -2px; }
+.text-danger { font-family: var(--font-medium); font-size: 12px; line-height: 20px; font-weight: 400; color: var(--textColor-interaction); }
+.cmp-dynamicform__generated-form-error { display: none; margin: 0; }
+.cmp-dynamicform__form-group.has-error .cmp-dynamicform__generated-form-error { display: block; }
+.form-control {
+  display: block; margin: 0; color: var(--textColor-body-1); font-family: var(--font-body); font-size: 16px; line-height: 24px;
+  background-color: var(--bgColor-supporting-2); border: 1px solid var(--borderColor-3); border-radius: 4px;
+  box-sizing: content-box; padding: 16px 18px; width: calc(100% - 38px); height: 32px;
+}
+textarea.form-control { height: 104px; }
+select.form-control {
+  padding: 16px 24px 16px 18px; width: calc(100% - 44px); -webkit-appearance: none; -moz-appearance: none; appearance: none;
+  background: rgba(0, 0, 0, 0) url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAADeSURBVHgB7ZRBDoIwEEWnsHHp3gTKLUxkUXsCl95CbwDuvI4nEBPvQUM8gBeAOmNCgkBkSoyrvqQwKe1/maYBwOP5KRutj2ulJMxE4d5UqUN3LmyLVOtMAJxx7FZSXh7GPMEBCq+FuEIQ7KM4hsqYG80HnTXi/RBChrjQpZM23OLebtZHB1VZFlGS0AeFkiW3k0F405zuRZEPBHMkU+EDgYuEEz4q4Ei44YSAL+DNyvGVUW2tNbW12wXW3PBJwZiErh03nAhhgv5xAQ1mOEvQl7iEO0PHhb+CHDyev/IC0NKRV26Yt4UAAAAASUVORK5CYII=") no-repeat;
+  background-position: calc(100% - 8px) center; background-size: 16px;
+}
+.cmp-dynamicform__form-checkbox { margin: 0 0 12px; }
+.cmp-dynamicform__form-checkbox .cmp-dynamicform__form-label-container { display: none; }
+.checkbox a { color: var(--textColor-interaction); text-decoration: underline; }
+.checkbox input[type="checkbox"] { margin: 0; font: inherit; accent-color: var(--bgColor-core-3); }
+.button-group { text-align: center; }
+.button-group button {
+  display: inline-block; padding: 8px 16px; border: 1px solid var(--button-primary-borderColor); border-radius: 4px;
+  background-color: var(--button-primary-bgColor); color: var(--button-primary-textColor); font-family: var(--font-bold);
+  font-size: 16px; line-height: 24px; font-weight: normal; cursor: pointer;
+}
+.button-group button:hover { opacity: .8; }
+.button-group button:last-child { display: none; }
+/* "no backend connected" notice — shown only after a submit (nothing is sent) */
+.cmp-dynamicform__form-error-msg { margin: 0 0 20px; padding: 12px 16px; border: 1px solid var(--borderColor-3); border-radius: 4px;
+  text-align: center; }
+.cmp-dynamicform__form-error-msg[hidden] { display: none; }
+@media (min-width: 768px) {
+  .cmp-dynamicform__form-group { margin: 20px 0; }
+  .cmp-dynamicform__form-checkbox { margin: 0 0 22px; }
+}
+@media (min-width: 768px) { .dynamicformv2 .cmp-dynamicform__generated-form { padding: 0; } }

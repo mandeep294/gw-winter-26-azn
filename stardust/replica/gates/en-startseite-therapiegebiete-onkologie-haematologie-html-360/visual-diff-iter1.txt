@@ -1,0 +1,202 @@
+[live-session] waiting to pace live navigations to www.myastrazeneca.ch (15000 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/en-startseite-therapiegebiete-onkologie-haematologie-html-360/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 566,
+  "textLen": 208,
+  "images": [
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "165x40",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "165x40",
+    "rendered": "82x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "error-banner.jpeg",
+    "natural": "360x62",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "error-banner-mobile.jpg",
+    "natural": "432x420",
+    "rendered": "360x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "165x40",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "404 Error",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bitte besuchen Sie einen",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "26px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "der folgenden Links:",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "26px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-teaser__description",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-text",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 566,
+  "textLen": 208,
+  "images": [
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "82x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "e404-error-banner-mobile.jpg",
+    "natural": "432x420",
+    "rendered": "360x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "404 Error",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bitte besuchen Sie einen",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "26px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "der folgenden Links:",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "26px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__description",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "title",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "title",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "text",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ }
+}

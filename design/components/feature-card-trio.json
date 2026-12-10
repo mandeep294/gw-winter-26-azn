@@ -1,0 +1,65 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "feature-card-trio",
+  "title": "Feature card trio",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "card",
+      "selector": ".card",
+      "repeats": true
+    },
+    {
+      "part": "image",
+      "selector": ".card-image"
+    },
+    {
+      "part": "title",
+      "selector": ".card-title"
+    },
+    {
+      "part": "description",
+      "selector": ".card-description"
+    }
+  ],
+  "properties": [
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "description": "one row per card",
+      "of": [
+        {
+          "name": "image-desktop",
+          "type": "image",
+          "required": true,
+          "part": "image"
+        },
+        {
+          "name": "image-mobile",
+          "type": "image",
+          "required": false,
+          "part": "image"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true,
+          "description": "<h4> card title",
+          "part": "title"
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "required": true,
+          "description": "paragraphs; a line-broken paragraph of links is a link list",
+          "part": "description"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "social-actions",
+  "title": "Social actions",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".social-actions-list"
+    },
+    {
+      "part": "button",
+      "selector": ".social-actions-button",
+      "description": "role=button, icomoon glyph"
+    }
+  ],
+  "properties": [
+    {
+      "name": "actions",
+      "type": "richtext",
+      "required": true,
+      "part": "list",
+      "description": "one item per action"
+    }
+  ]
+}

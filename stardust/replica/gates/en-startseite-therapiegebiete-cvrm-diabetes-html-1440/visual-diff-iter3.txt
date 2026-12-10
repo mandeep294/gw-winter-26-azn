@@ -1,0 +1,453 @@
+[live-session] waiting to pace live navigations to www.myastrazeneca.ch (15000 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/en-startseite-therapiegebiete-cvrm-diabetes-html-1440/vdiff-iter3/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2851,
+  "textLen": 5677,
+  "images": [
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "120x29",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-header.jpeg",
+    "natural": "1440x250",
+    "rendered": "1440x251",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-header-mobile.jpg",
+    "natural": "475x488",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mail.svg",
+    "natural": "32x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "inzidenz-desktop.png",
+    "natural": "1617x655",
+    "rendered": "387x157",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "inzidenz-mob.jpg",
+    "natural": "2021x819",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "folgeerkrankung-desktop.png",
+    "natural": "1618x655",
+    "rendered": "387x157",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "folgeerkrankung-mob.jpg",
+    "natural": "2023x819",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "mortalitaat-desktop.png",
+    "natural": "1617x655",
+    "rendered": "387x157",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mortalitaat-mob.jpg",
+    "natural": "2426x983",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "symptome-desktop.jpeg",
+    "natural": "898x438",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "symptome-mob.jpg",
+    "natural": "324x203",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "diagnose-desktop.jpeg",
+    "natural": "863x420",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "diagnose-mob.jpg",
+    "natural": "324x203",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "behandlung-desktop.jpeg",
+    "natural": "773x376",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "behandlung-mob.jpg",
+    "natural": "324x203",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "produkt-informationen-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Diabetes",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Diabetes at a glance - subject-s",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "46px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Useful product information",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-socialFeatures__base",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-container",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-teaser",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-teaser",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-teaser",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1180,
+    "left": 130
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2851,
+  "textLen": 5675,
+  "images": [
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "120x29",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-header.jpeg",
+    "natural": "1920x334",
+    "rendered": "1440x251",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mail.svg",
+    "natural": "32x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "inzidenz-desktop.png",
+    "natural": "1617x655",
+    "rendered": "387x157",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "folgeerkrankung-desktop.png",
+    "natural": "1618x655",
+    "rendered": "387x157",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mortalitaat-desktop.png",
+    "natural": "1617x655",
+    "rendered": "387x157",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "symptome-desktop.jpeg",
+    "natural": "1198x584",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "diagnose-desktop.jpeg",
+    "natural": "1151x561",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "behandlung-desktop.jpeg",
+    "natural": "1031x502",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "produkt-informationen-mobile.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Diabetes",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Diabetes at a glance - subject-s",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "46px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Useful product information",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__content",
+    "width": 1220,
+    "left": 110
+   },
+   {
+    "sel": "title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "social-actions",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cards",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "media-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "media-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "media-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "text",
+    "width": 1180,
+    "left": 130
+   }
+  ]
+ }
+}

@@ -1,0 +1,722 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T11:17:02.331Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+  "at": "2026-12-10T11:07:14.400Z",
+  "docH": 4643
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/brustkrebs",
+  "at": "2026-12-10T11:17:02.238Z",
+  "docH": 4523
+ },
+ "results": [
+  {
+   "sel": ".container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-533ff3f5d0 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 170
+       },
+       "eds": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 170,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:mortality",
+       "role": "heading",
+       "text": "mortality",
+       "edsText": "mortality",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 180,
+        "w": 107,
+        "h": 34
+       },
+       "eds": {
+        "x": 140,
+        "y": 180,
+        "w": 107,
+        "h": 34,
+        "sel": "h4#mortality",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:women died from breast cancer worldwide ",
+       "role": "text",
+       "text": "women died from breast cancer worldwide in 2022¹",
+       "edsText": "women died from breast cancer worldwide in 2022¹",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 72
+       },
+       "eds": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:665’684",
+       "role": "text",
+       "text": "665’684",
+       "edsText": "665’684",
+       "byPosition": false,
+       "origin": {
+        "x": 160,
+        "y": 232,
+        "w": 66,
+        "h": 20
+       },
+       "eds": {
+        "x": 160,
+        "y": 232,
+        "w": 66,
+        "h": 20,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 156,
+       "absY": 936,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 130,
+       "y": 960,
+       "w": 387,
+       "h": 326
+      },
+      "eds": {
+       "x": 130,
+       "y": 936,
+       "w": 387,
+       "h": 326
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-533ff3f5d0 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 170
+       },
+       "eds": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 170,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:distribution",
+       "role": "heading",
+       "text": "distribution",
+       "edsText": "distribution",
+       "byPosition": false,
+       "origin": {
+        "x": 123,
+        "y": 180,
+        "w": 141,
+        "h": 34
+       },
+       "eds": {
+        "x": 123,
+        "y": 180,
+        "w": 141,
+        "h": 34,
+        "sel": "h4#distribution",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:of all cancer cases in women in switzerl",
+       "role": "text",
+       "text": "of all cancer cases in women in switzerland are breast cance",
+       "edsText": "of all cancer cases in women in switzerland are breast cance",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 72
+       },
+       "eds": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:32%",
+       "role": "text",
+       "text": "32%",
+       "edsText": "32%",
+       "byPosition": false,
+       "origin": {
+        "x": 176,
+        "y": 232,
+        "w": 34,
+        "h": 20
+       },
+       "eds": {
+        "x": 176,
+        "y": 232,
+        "w": 34,
+        "h": 20,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 156,
+       "absY": 936,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 527,
+       "y": 960,
+       "w": 387,
+       "h": 326
+      },
+      "eds": {
+       "x": 527,
+       "y": 936,
+       "w": 387,
+       "h": 326
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-533ff3f5d0 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:poor-prognosis.png",
+       "role": "image",
+       "text": "poor-prognosis.png",
+       "edsText": "poor-prognosis.png",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 156,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 170
+       },
+       "eds": {
+        "x": 0,
+        "y": 156,
+        "w": 387,
+        "h": 170,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:poor prognosis",
+       "role": "heading",
+       "text": "poor prognosis",
+       "edsText": "poor prognosis",
+       "byPosition": false,
+       "origin": {
+        "x": 105,
+        "y": 180,
+        "w": 177,
+        "h": 34
+       },
+       "eds": {
+        "x": 105,
+        "y": 180,
+        "w": 177,
+        "h": 34,
+        "sel": "h4#poor-prognosis",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:5-year survival rate — early detection i",
+       "role": "text",
+       "text": "5-year survival rate — early detection is crucial",
+       "edsText": "5-year survival rate — early detection is crucial",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 72
+       },
+       "eds": {
+        "x": 24,
+        "y": 230,
+        "w": 339,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:89%",
+       "role": "text",
+       "text": "89%",
+       "edsText": "89%",
+       "byPosition": false,
+       "origin": {
+        "x": 176,
+        "y": 232,
+        "w": 35,
+        "h": 20
+       },
+       "eds": {
+        "x": 176,
+        "y": 232,
+        "w": 35,
+        "h": 20,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:2,13",
+       "role": "text",
+       "text": "2,13",
+       "edsText": "2,13",
+       "byPosition": false,
+       "origin": {
+        "x": 209,
+        "y": 280,
+        "w": 19,
+        "h": 12
+       },
+       "eds": {
+        "x": 209,
+        "y": 280,
+        "w": 19,
+        "h": 12,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/0/400",
+        "eds": "10/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 156,
+       "absY": 936,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 923,
+       "y": 960,
+       "w": 387,
+       "h": 326
+      },
+      "eds": {
+       "x": 923,
+       "y": 936,
+       "w": 387,
+       "h": 326
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 16,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

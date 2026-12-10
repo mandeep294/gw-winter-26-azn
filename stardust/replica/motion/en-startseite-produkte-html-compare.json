@@ -1,0 +1,89 @@
+{
+  "live": "stardust/replica/motion/en-startseite-produkte-html-live.json",
+  "build": "stardust/replica/motion/en-startseite-produkte-html-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 10,
+    "parity": 5,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 5,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "no header element observed on live; build header static",
+      "line": "motion header scroll-morph: dead on live — not required (no header element observed on live; build header static)"
+    },
+    {
+      "cls": "widget",
+      "name": ".cmp-tabs__tab:nth-child(2)",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .cmp-tabs__tab:nth-child(2): dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-tabs__tab",
+      "state": "parity",
+      "note": "self.color; n/a",
+      "line": "motion hover .cmp-tabs__tab: parity (self.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-container--protected-cta-content a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-container--protected-cta-content a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-breadcrumb__item-link",
+      "state": "parity",
+      "note": "self.color; n/a",
+      "line": "motion hover .cmp-breadcrumb__item-link: parity (self.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cmp-socialFeatures__icon",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .cmp-socialFeatures__icon: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".teaser--text-center .cmp-teaser__action-link",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .teaser--text-center .cmp-teaser__action-link: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "class",
+      "name": "cmp-tabs__tab--active",
+      "state": "parity",
+      "note": "added 1× on live, 1× on build",
+      "line": "motion class cmp-tabs__tab--active: parity (added 1× on live, 1× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "cmp-tabs__tablist--sticky",
+      "state": "parity",
+      "note": "added 2× on live, 2× on build",
+      "line": "motion class cmp-tabs__tablist--sticky: parity (added 2× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "cmp-tabs__tabpanel--active",
+      "state": "parity",
+      "note": "added 1× on live, 1× on build",
+      "line": "motion class cmp-tabs__tabpanel--active: parity (added 1× on live, 1× on build)"
+    }
+  ]
+}

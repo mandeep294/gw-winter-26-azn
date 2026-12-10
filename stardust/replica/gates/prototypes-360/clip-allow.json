@@ -1,0 +1,6 @@
+{
+  "en-startseite-produkte-html": {
+    "max": 2,
+    "reason": "Source defect replicated: the live page clips the same two controls (band h2 link 30px, Contact Us 29px inside the teaser--home-hero overflow box) at 360 — clip-probe on the live URL, stardust/replica/gates/en-startseite-produkte-html-360/clip-live.json (Clipped: 2); accept-residual recorded in that gate dir's rounds.json."
+  }
+}

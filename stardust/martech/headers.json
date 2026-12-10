@@ -1,0 +1,9 @@
+{
+ "content-security-policy": "upgrade-insecure-requests;",
+ "server": "Apache",
+ "via": "1.1 1663ab9f721cd5a095be2ee300c9cdbc.cloudfront.net (CloudFront)",
+ "x-amz-cf-pop": "SFO53-P11",
+ "x-cache": "Miss from cloudfront",
+ "x-content-type-options": "nosniff",
+ "x-frame-options": "deny, SAMEORIGIN"
+}

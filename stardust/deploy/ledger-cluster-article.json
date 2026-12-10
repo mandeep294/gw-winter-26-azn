@@ -1,0 +1,92 @@
+{
+  "/en/startseite/therapiegebiete/cvrm/acutecare": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:43:09.236Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:43:16.270Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:43:22.083Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/onkologie/brustkrebs": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:43:28.036Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/onkologie/eierstockkrebs": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:43:33.532Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/onkologie/leberkrebs": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:43:39.744Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/onkologie/lungenkrebs": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:43:45.952Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/ri/asthma": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:43:50.864Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/ri/copd": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:43:56.522Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/startseite/therapiegebiete/ri/lupus": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-10T10:44:03.623Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

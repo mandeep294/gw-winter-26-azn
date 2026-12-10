@@ -1,0 +1,155 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-10T12:07:58.386Z",
+  "origin": "https://main--63d55235--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "like / bookmark / share buttons",
+   "id": "social-actions",
+   "class": "A",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "3 × .social-actions .social-actions-item (min 1)",
+   "thirdParty": "",
+   "ms": 2046,
+   "environmentLimit": null
+  },
+  {
+   "feature": "contact form + captcha",
+   "id": "contact-form",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "7 × form.contact-form-form input, form.contact-form-form select, form.contact-form-form textarea (min 7)",
+   "thirdParty": "",
+   "ms": 1871,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header search box",
+   "id": "header-search",
+   "class": "S",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × .searchbox-field input (min 1)",
+   "thirdParty": "",
+   "ms": 1890,
+   "environmentLimit": null
+  },
+  {
+   "feature": "language navigation",
+   "id": "language-switcher",
+   "class": "I18N",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × .languagenavigation li a (min 3)",
+   "thirdParty": "",
+   "ms": 1864,
+   "environmentLimit": null
+  },
+  {
+   "feature": "primary navigation mega menu",
+   "id": "megamenu",
+   "class": "X",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "67 × .megamenu-content (min 2)",
+   "thirdParty": "",
+   "ms": 1871,
+   "environmentLimit": null
+  },
+  {
+   "feature": "CookieReports consent panel",
+   "id": "cmp-cookiereports",
+   "class": "T",
+   "status": "scaffolded-awaiting-owner",
+   "type": "consent-gate",
+   "pass": true,
+   "detail": "no request to 2 gated host pattern(s) before consent",
+   "thirdParty": "",
+   "ms": 5876,
+   "environmentLimit": null
+  },
+  {
+   "feature": "CookieReports consent panel",
+   "id": "cmp-cookiereports",
+   "class": "T",
+   "status": "scaffolded-awaiting-owner",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (2 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6122,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Tealium iQ (utag.js)",
+   "id": "tag-tealium",
+   "class": "T",
+   "status": "scaffolded-awaiting-owner",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (2 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6123,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Helix RUM",
+   "id": "rum",
+   "class": "T",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 5 page(s)",
+   "thirdParty": "",
+   "ms": 9391,
+   "environmentLimit": null
+  },
+  {
+   "feature": "in-page accordion / product tabs",
+   "id": "copd-accordion",
+   "class": "X",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "6 × .accordion-item .accordion-header (min 1)",
+   "thirdParty": "",
+   "ms": 1947,
+   "environmentLimit": null
+  },
+  {
+   "feature": "in-page accordion / product tabs",
+   "id": "copd-accordion",
+   "class": "X",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "3 × .product-tabs-tab (min 3)",
+   "thirdParty": "",
+   "ms": 1868,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (2 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6146,
+   "environmentLimit": null
+  }
+ ]
+}

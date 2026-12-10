@@ -1,0 +1,14 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.myastrazeneca.ch/en/startseite/produkte.html
+  other    3 capped box(es) outside the section tier (in the JSON) — e.g. 1180px div.root.container > div.cmp-container > div.experiencefragment > div.cmp-experiencefragment.cmp-experiencefragment--Header
+  modules  3 sections: capped 1180 ×2, 1220 ×1 · full-bleed ×0
+  contentMaxWidth 1180px (module) · shellMaxWidth fluid · root body.page.basicpage > div.root.container > div.cmp-container > div.container.responsivegrid
+build  http://localhost:8791/en-startseite-produkte-html-proposed.html
+  modules  3 sections: capped 1180 ×2, 1220 ×1 · full-bleed ×0
+  contentMaxWidth 1180px (module) · shellMaxWidth fluid · root body.page.basicpage > div.root > div.cmp-container > main.container.responsivegrid
+rows
+  ✓ content cap: live 1180px = build 1180px (±20, shared module cap)
+  ✓ module 1/3: 1220px = 1220px
+  ✓ module 2/3: 1180px = 1180px
+  ✓ module 3/3: 1180px = 1180px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/en-startseite-produkte-html-2560/cap-iter2.json)

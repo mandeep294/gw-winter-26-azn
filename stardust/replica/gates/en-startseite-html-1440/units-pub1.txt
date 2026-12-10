@@ -1,0 +1,42 @@
+origin: cached en-startseite-html-1440-units (2026-12-10T07:58:14.192Z)
+[live-session] waiting to pace live navigations to main--63d55235--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 917 ms
+unit-geometry @ 1440px, tol 4px — https://www.myastrazeneca.ch/en/startseite.html vs https://main--63d55235--aemcoder.aem.page/en/startseite
+unit 1 of therapy-area-cards (required) .container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card: origin 130,591 387×623 vs served 130,591 387×623 → Δx 0 Δy 0 Δw 0 Δh 0; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.cmp-image__image.cmp-image" | 0,0 387×131 | 0,0 387×131 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.cmp-teaser__content#1" | 0,131 387×492 | 0,131 387×492 | 0 | 0 | 0 | 0 | ✓ |
+| heading "cardiovascular, renal and metabolism" | 24,155 339×68 | 24,155 339×68 | 0 | 0 | 0 | 0 | ✓ |
+| text "cvrm diseases are complex and interc" | 24,239 339×240 | 24,239 339×240 | 0 | 0 | 0 | 0 | ✓ |
+| link "chronical kidney disease" | 97,505 192×20 | 97,505 192×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "diabetes type 2" | 132,529 123×20 | 132,529 123×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "heart failure" | 147,553 93×20 | 147,553 93×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "see the pattrns" | 128,577 130×20 | 128,577 130×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | — | 0,0 387×131 | | | | | 🟡 extra |
+unit 2 of therapy-area-cards (required) .container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card: origin 527,591 387×623 vs served 527,591 387×623 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.cmp-image__image.cmp-image" | 0,0 387×132 | 0,0 387×132 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.cmp-teaser__content#1" | 0,132 387×492 | 0,132 387×492 | 0 | 0 | 0 | 0 | ✓ |
+| heading "respiratory & immunology" | 36,156 315×34 | 36,156 315×34 | 0 | 0 | 0 | 0 | ✓ |
+| text "we are focused on chronic respirator" | 24,206 339×288 | 24,206 339×288 | 0 | 0 | 0 | 0 | ✓ |
+| link "asthma" | 165,520 58×20 | 165,520 58×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "copd" | 171,544 45×20 | 171,544 45×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "lupus" | 170,568 46×20 | 170,568 46×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | — | 0,0 387×132 | | | | | 🟡 extra |
+unit 3 of therapy-area-cards (required) .container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card: origin 923,591 387×623 vs served 923,591 387×623 → Δx 0 Δy 0 Δw 0 Δh 0; 10 elements: 10 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img.cmp-image__image.cmp-image" | 0,0 387×132 | 0,0 387×132 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.cmp-teaser__content#1" | 0,132 387×491 | 0,132 387×491 | 0 | 0 | 0 | 0 | ✓ |
+| heading "oncology & hematology" | 50,156 287×34 | 50,156 287×34 | 0 | 0 | 0 | 0 | ✓ |
+| text "we are investigating combinations of" | 24,206 339×168 | 24,206 339×168 | 0 | 0 | 0 | 0 | ✓ |
+| link "biliary carcinoma" | 129,400 129×20 | 129,400 129×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "breast cancer" | 141,424 105×20 | 141,424 105×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "ovarian cancer" | 136,448 114×20 | 136,448 114×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "hematology" | 148,472 91×20 | 148,472 91×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "hepatocellular carcinoma" | 97,496 192×20 | 97,496 192×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "lung cancers" | 142,520 102×20 | 142,520 102×20 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | — | 0,0 387×132 | | | | | 🟡 extra |
+Units: 3 compared; elements within 25, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/en-startseite-html-1440/units-pub1.json

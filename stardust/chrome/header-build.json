@@ -1,0 +1,6092 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:8791/en-startseite-html-proposed.html",
+ "at": "2026-12-10T07:05:41.757Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "390": {
+   "root": "body>div>div>header",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div>div>header>div>div:nth-of-type(1)>a",
+     "href": "http://localhost:8791/en/startseite.html",
+     "expanded": null,
+     "rect": [
+      16,
+      48,
+      82,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Mobile Navigation Menu",
+     "key": "mobile navigation menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>div>div>header>div>div:nth-of-type(2)>div>button",
+     "expanded": "false",
+     "rect": [
+      354,
+      45,
+      20,
+      28
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Contact us",
+          "href": "http://localhost:8791/en/startseite/contact-us.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Our medicines",
+         "Therapeutic Areas"
+        ],
+        "options": 0,
+        "rect": [
+         16,
+         43,
+         358,
+         170
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-001-Mobile-Navigation-Menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Contact us",
+          "href": "http://localhost:8791/en/startseite/contact-us.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Our medicines",
+         "Therapeutic Areas"
+        ],
+        "options": 0,
+        "rect": [
+         16,
+         43,
+         358,
+         170
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-002-Mobile-Navigation-Menu-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Our medicines",
+       "key": "our medicines",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#megamenu>ul>li:nth-of-type(1)>button:nth-of-type(2)",
+       "expanded": "false",
+       "rect": [
+        16,
+        93,
+        358,
+        35
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "View all Medicines",
+            "href": "http://localhost:8791/en/startseite/produkte.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Back",
+           "Cardiovascular, Renal & Metabolism",
+           "Respiratory & Immunology",
+           "Oncology & Hematology"
+          ],
+          "options": 0,
+          "rect": [
+           16,
+           86,
+           358,
+           702
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-003-Our-medicines-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [
+           {
+            "text": "View all Medicines",
+            "href": "http://localhost:8791/en/startseite/produkte.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Back",
+           "Cardiovascular, Renal & Metabolism",
+           "Respiratory & Immunology",
+           "Oncology & Hematology"
+          ],
+          "options": 0,
+          "rect": [
+           16,
+           86,
+           358,
+           702
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-004-Our-medicines-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#megamenu>ul>li:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          16,
+          93,
+          358,
+          33
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [
+             {
+              "text": "Contact us",
+              "href": "http://localhost:8791/en/startseite/contact-us.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Therapeutic Areas"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             86,
+             358,
+             126
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-005-Back-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [
+             {
+              "text": "Contact us",
+              "href": "http://localhost:8791/en/startseite/contact-us.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Therapeutic Areas"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             86,
+             358,
+             126
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-006-Back-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Cardiovascular, Renal & Metabolism",
+         "key": "cardiovascular renal metabolism",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(1)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          16,
+          161,
+          358,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back",
+             "Heart Failure",
+             "Chronic Kidney Disease (CKD)",
+             "Type 2 diabetes",
+             "Amyloidosis"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             208
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-007-Cardiovascular-Renal-Metabolism-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back",
+             "Heart Failure",
+             "Chronic Kidney Disease (CKD)",
+             "Type 2 diabetes",
+             "Amyloidosis"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             208
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-008-Cardiovascular-Renal-Metabolism-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": [
+          {
+           "name": "Back",
+           "key": "back",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(1)>button:nth-of-type(1)",
+           "expanded": null,
+           "rect": [
+            16,
+            93,
+            358,
+            33
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "View all Medicines",
+                "href": "http://localhost:8791/en/startseite/produkte.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Our medicines",
+               "Respiratory & Immunology",
+               "Oncology & Hematology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-009-Back-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "View all Medicines",
+                "href": "http://localhost:8791/en/startseite/produkte.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Our medicines",
+               "Respiratory & Immunology",
+               "Oncology & Hematology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-010-Back-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": false
+           }
+          },
+          {
+           "name": "Heart Failure",
+           "key": "heart failure",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(1)>ul>li:nth-of-type(1)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            161,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Forxiga® (Dapagliflozin)",
+                "href": "https://forxiga.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-011-Heart-Failure-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Forxiga® (Dapagliflozin)",
+                "href": "https://forxiga.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-012-Heart-Failure-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Chronic Kidney Disease (CKD)",
+           "key": "chronic kidney disease ckd",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(1)>ul>li:nth-of-type(2)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            196,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Forxiga® (Dapagliflozin)",
+                "href": "https://forxiga.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-013-Chronic-Kidney-Disease-CKD--click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Forxiga® (Dapagliflozin)",
+                "href": "https://forxiga.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-014-Chronic-Kidney-Disease-CKD--key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Type 2 diabetes",
+           "key": "type 2 diabetes",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(1)>ul>li:nth-of-type(3)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            231,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Forxiga® (Dapagliflozin)",
+                "href": "https://forxiga.ch/"
+               },
+               {
+                "text": "Xigduo® (Dapagliflozin/Metformin HCI)",
+                "href": "https://forxiga.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               138
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-015-Type-2-diabetes-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Forxiga® (Dapagliflozin)",
+                "href": "https://forxiga.ch/"
+               },
+               {
+                "text": "Xigduo® (Dapagliflozin/Metformin HCI)",
+                "href": "https://forxiga.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               138
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-016-Type-2-diabetes-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Amyloidosis",
+           "key": "amyloidosis",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(1)>ul>li:nth-of-type(4)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            266,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Wainzua® (Eplontersen)",
+                "href": "http://localhost:8791/de/wainzua.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-017-Amyloidosis-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Wainzua® (Eplontersen)",
+                "href": "http://localhost:8791/de/wainzua.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-018-Amyloidosis-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          }
+         ]
+        },
+        {
+         "name": "Respiratory & Immunology",
+         "key": "respiratory immunology",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(2)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          16,
+          196,
+          358,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back",
+             "COPD",
+             "Eosinophilic granulomatosis with polyangiitis (EGPA)",
+             "Systemic lupus erythematosus (SLE)",
+             "Asthma"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             226
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-019-Respiratory-Immunology-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back",
+             "COPD",
+             "Eosinophilic granulomatosis with polyangiitis (EGPA)",
+             "Systemic lupus erythematosus (SLE)",
+             "Asthma"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             226
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-020-Respiratory-Immunology-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": [
+          {
+           "name": "Back",
+           "key": "back",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(2)>button:nth-of-type(1)",
+           "expanded": null,
+           "rect": [
+            16,
+            93,
+            358,
+            33
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "View all Medicines",
+                "href": "http://localhost:8791/en/startseite/produkte.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Our medicines",
+               "Cardiovascular, Renal & Metabolism",
+               "Oncology & Hematology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-021-Back-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "View all Medicines",
+                "href": "http://localhost:8791/en/startseite/produkte.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Our medicines",
+               "Cardiovascular, Renal & Metabolism",
+               "Oncology & Hematology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-022-Back-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": false
+           }
+          },
+          {
+           "name": "COPD",
+           "key": "copd",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(2)>ul>li:nth-of-type(1)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            161,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Trixeo® (Formoterol/Glycopyrronium/Budesonid)",
+                "href": "http://localhost:8791/de/trixeo/uberblick.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               121
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-023-COPD-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Trixeo® (Formoterol/Glycopyrronium/Budesonid)",
+                "href": "http://localhost:8791/de/trixeo/uberblick.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               121
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-024-COPD-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Eosinophilic granulomatosis with polyangiitis (EGPA)",
+           "key": "eosinophilic granulomatosis with polyangiitis egpa",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(2)>ul>li:nth-of-type(2)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            196,
+            358,
+            53
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Fasenra® (Benralizumab)",
+                "href": "http://localhost:8791/de/fasenra/egpa/zusammenfassung.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               121
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-025-Eosinophilic-granulomatosis-with-polyang.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Fasenra® (Benralizumab)",
+                "href": "http://localhost:8791/de/fasenra/egpa/zusammenfassung.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               121
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-026-Eosinophilic-granulomatosis-with-polyang.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Systemic lupus erythematosus (SLE)",
+           "key": "systemic lupus erythematosus sle",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(2)>ul>li:nth-of-type(3)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            249,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Saphnelo® (Anifrolumab)",
+                "href": "https://saphnelo.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-027-Systemic-lupus-erythematosus-SLE--click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Saphnelo® (Anifrolumab)",
+                "href": "https://saphnelo.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-028-Systemic-lupus-erythematosus-SLE--key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Asthma",
+           "key": "asthma",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(2)>ul>li:nth-of-type(4)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            284,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Fasenra® (Benralizumab)",
+                "href": "http://localhost:8791/de/fasenra/asthma/indikation.html"
+               },
+               {
+                "text": "Symbicort® (Budesonid/Formoterol)",
+                "href": "http://localhost:8791/de/symbicort.html"
+               },
+               {
+                "text": "Tezspire® (Tezepelumab)",
+                "href": "https://tezspire.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               173
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-029-Asthma-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [
+               {
+                "text": "Fasenra® (Benralizumab)",
+                "href": "http://localhost:8791/de/fasenra/asthma/indikation.html"
+               },
+               {
+                "text": "Symbicort® (Budesonid/Formoterol)",
+                "href": "http://localhost:8791/de/symbicort.html"
+               },
+               {
+                "text": "Tezspire® (Tezepelumab)",
+                "href": "https://tezspire.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               173
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-030-Asthma-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          }
+         ]
+        },
+        {
+         "name": "Oncology & Hematology",
+         "key": "oncology hematology",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          16,
+          231,
+          358,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back",
+             "Breast Cancer",
+             "Hematology",
+             "Hepatocellular Carcinoma",
+             "Biliary Tract Cancer",
+             "Lung Cancer",
+             "Ovarian Cancer",
+             "Endometrial Cancer",
+             "Prostate Cancer",
+             "Muscle Invasive Bladder Cancer",
+             "Pancreatic Cancer",
+             "Gastric Cancer & Gastroesophageal adenocarcinoma (GC/GEJC)",
+             "Tumor Agnostic"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             506
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-031-Oncology-Hematology-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back",
+             "Breast Cancer",
+             "Hematology",
+             "Hepatocellular Carcinoma",
+             "Biliary Tract Cancer",
+             "Lung Cancer",
+             "Ovarian Cancer",
+             "Endometrial Cancer",
+             "Prostate Cancer",
+             "Muscle Invasive Bladder Cancer",
+             "Pancreatic Cancer",
+             "Gastric Cancer & Gastroesophageal adenocarcinoma (GC/GEJC)",
+             "Tumor Agnostic"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             506
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-032-Oncology-Hematology-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": [
+          {
+           "name": "Back",
+           "key": "back",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>button:nth-of-type(1)",
+           "expanded": null,
+           "rect": [
+            16,
+            93,
+            358,
+            33
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "View all Medicines",
+                "href": "http://localhost:8791/en/startseite/produkte.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Our medicines",
+               "Cardiovascular, Renal & Metabolism",
+               "Respiratory & Immunology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-033-Back-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "View all Medicines",
+                "href": "http://localhost:8791/en/startseite/produkte.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Our medicines",
+               "Cardiovascular, Renal & Metabolism",
+               "Respiratory & Immunology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-034-Back-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": false
+           }
+          },
+          {
+           "name": "Breast Cancer",
+           "key": "breast cancer",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(1)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            161,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Lynparza® (Olaparib)",
+                "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA.html"
+               },
+               {
+                "text": "Enhertu® (Trastuzumab Deruxtecan)",
+                "href": "http://www.enhertu.ch/"
+               },
+               {
+                "text": "Truqap® (Capivasertib)",
+                "href": "http://localhost:8791/en/startseite/produkte/truqap.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               173
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-035-Breast-Cancer-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Lynparza® (Olaparib)",
+                "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA.html"
+               },
+               {
+                "text": "Enhertu® (Trastuzumab Deruxtecan)",
+                "href": "http://www.enhertu.ch/"
+               },
+               {
+                "text": "Truqap® (Capivasertib)",
+                "href": "http://localhost:8791/en/startseite/produkte/truqap.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               173
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-036-Breast-Cancer-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Hematology",
+           "key": "hematology",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(2)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            196,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Calquence® (Acalabrutinib)",
+                "href": "http://localhost:8791/en/startseite/produkte/calquence/calquence-overview.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-037-Hematology-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Calquence® (Acalabrutinib)",
+                "href": "http://localhost:8791/en/startseite/produkte/calquence/calquence-overview.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-038-Hematology-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Hepatocellular Carcinoma",
+           "key": "hepatocellular carcinoma",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(3)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            231,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Imfinzi® (Durvalumab) + Imjudo® (Tremelimumab)",
+                "href": "http://localhost:8791/en/startseite/produkte/imfinzi/uhcc.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               121
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-039-Hepatocellular-Carcinoma-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Imfinzi® (Durvalumab) + Imjudo® (Tremelimumab)",
+                "href": "http://localhost:8791/en/startseite/produkte/imfinzi/uhcc.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               121
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-040-Hepatocellular-Carcinoma-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Biliary Tract Cancer",
+           "key": "biliary tract cancer",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(4)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            266,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "http://localhost:8791/en/startseite/produkte/imfinzi/biliary-tract-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-041-Biliary-Tract-Cancer-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "http://localhost:8791/en/startseite/produkte/imfinzi/biliary-tract-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-042-Biliary-Tract-Cancer-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Lung Cancer",
+           "key": "lung cancer",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(5)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            301,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Enhertu® (Trastuzumab Deruxtecan)",
+                "href": "http://www.enhertu.ch/"
+               },
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "https://imfinzi.ch/"
+               },
+               {
+                "text": "Tagrisso® (Osimertinib)",
+                "href": "http://localhost:8791/en/startseite/produkte/tagrisso.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               173
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-043-Lung-Cancer-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Enhertu® (Trastuzumab Deruxtecan)",
+                "href": "http://www.enhertu.ch/"
+               },
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "https://imfinzi.ch/"
+               },
+               {
+                "text": "Tagrisso® (Osimertinib)",
+                "href": "http://localhost:8791/en/startseite/produkte/tagrisso.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               173
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-044-Lung-Cancer-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Ovarian Cancer",
+           "key": "ovarian cancer",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(6)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            336,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Lynparza® (Olaparib)",
+                "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/ovarian-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-045-Ovarian-Cancer-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Lynparza® (Olaparib)",
+                "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/ovarian-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-046-Ovarian-Cancer-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Endometrial Cancer",
+           "key": "endometrial cancer",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(7)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            371,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "http://localhost:8791/en/startseite/produkte/imfinzi/endometrial-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-047-Endometrial-Cancer-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "http://localhost:8791/en/startseite/produkte/imfinzi/endometrial-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-048-Endometrial-Cancer-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Prostate Cancer",
+           "key": "prostate cancer",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(8)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            406,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Lynparza® (Olaparib)",
+                "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/prostate-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-049-Prostate-Cancer-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Lynparza® (Olaparib)",
+                "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/prostate-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-050-Prostate-Cancer-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Muscle Invasive Bladder Cancer",
+           "key": "muscle invasive bladder cancer",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(9)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            441,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "http://localhost:8791/en/startseite/produkte/imfinzi/mibc.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-051-Muscle-Invasive-Bladder-Cancer-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "http://localhost:8791/en/startseite/produkte/imfinzi/mibc.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-052-Muscle-Invasive-Bladder-Cancer-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Pancreatic Cancer",
+           "key": "pancreatic cancer",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(10)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            476,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Lynparza® (Olaparib)",
+                "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-053-Pancreatic-Cancer-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Lynparza® (Olaparib)",
+                "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-054-Pancreatic-Cancer-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Gastric Cancer & Gastroesophageal adenocarcinoma (GC/GEJC)",
+           "key": "gastric cancer gastroesophageal adenocarcinoma gcgejc",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(11)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            511,
+            358,
+            53
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Enhertu® (Trastuzumab Deruxtecan)",
+                "href": "https://enhertu.ch/"
+               },
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "https://imfinzi.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               156
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-055-Gastric-Cancer-Gastroesophageal-adenocar.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Enhertu® (Trastuzumab Deruxtecan)",
+                "href": "https://enhertu.ch/"
+               },
+               {
+                "text": "Imfinzi® (Durvalumab)",
+                "href": "https://imfinzi.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               156
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-056-Gastric-Cancer-Gastroesophageal-adenocar.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          },
+          {
+           "name": "Tumor Agnostic",
+           "key": "tumor agnostic",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(12)>button:nth-of-type(2)",
+           "expanded": "false",
+           "rect": [
+            16,
+            564,
+            358,
+            35
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Enhertu® (Trastuzumab Deruxtecan)",
+                "href": "https://enhertu.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-057-Tumor-Agnostic-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 13,
+             "panel": {
+              "links": [
+               {
+                "text": "Enhertu® (Trastuzumab Deruxtecan)",
+                "href": "https://enhertu.ch/"
+               }
+              ],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               93,
+               358,
+               103
+              ]
+             },
+             "expanded": "true",
+             "focus": "trigger",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-058-Tumor-Agnostic-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": true
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Therapeutic Areas",
+       "key": "therapeutic areas",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#megamenu>ul>li:nth-of-type(2)>button:nth-of-type(2)",
+       "expanded": "false",
+       "rect": [
+        16,
+        135,
+        358,
+        35
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Back",
+           "Cardiovascular, Renal & Metabolism",
+           "Respiratory & Immunology",
+           "Oncology"
+          ],
+          "options": 0,
+          "rect": [
+           16,
+           86,
+           358,
+           702
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-059-Therapeutic-Areas-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 2,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Back",
+           "Cardiovascular, Renal & Metabolism",
+           "Respiratory & Immunology",
+           "Oncology"
+          ],
+          "options": 0,
+          "rect": [
+           16,
+           86,
+           358,
+           702
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-060-Therapeutic-Areas-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#megamenu>ul>li:nth-of-type(2)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          16,
+          93,
+          358,
+          33
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Contact us",
+              "href": "http://localhost:8791/en/startseite/contact-us.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Our medicines"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             86,
+             358,
+             126
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-061-Back-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Contact us",
+              "href": "http://localhost:8791/en/startseite/contact-us.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Our medicines"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             86,
+             358,
+             126
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-062-Back-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Cardiovascular, Renal & Metabolism",
+         "key": "cardiovascular renal metabolism",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-1>li:nth-of-type(1)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          16,
+          161,
+          358,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Acute care",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/acutecare.html"
+             },
+             {
+              "text": "Chronic Kidney Disease (CKD)",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+             },
+             {
+              "text": "Diabetes",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/diabetes.html"
+             },
+             {
+              "text": "Heart failure",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             208
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-063-Cardiovascular-Renal-Metabolism-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Acute care",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/acutecare.html"
+             },
+             {
+              "text": "Chronic Kidney Disease (CKD)",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+             },
+             {
+              "text": "Diabetes",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/diabetes.html"
+             },
+             {
+              "text": "Heart failure",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             208
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-064-Cardiovascular-Renal-Metabolism-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": [
+          {
+           "name": "Back",
+           "key": "back",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-1>li:nth-of-type(1)>button:nth-of-type(1)",
+           "expanded": null,
+           "rect": [
+            16,
+            93,
+            358,
+            33
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Therapeutic Areas",
+               "Respiratory & Immunology",
+               "Oncology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-065-Back-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 5,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Therapeutic Areas",
+               "Respiratory & Immunology",
+               "Oncology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-066-Back-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": false
+           }
+          }
+         ]
+        },
+        {
+         "name": "Respiratory & Immunology",
+         "key": "respiratory immunology",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-1>li:nth-of-type(2)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          16,
+          196,
+          358,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Asthma",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/asthma.html"
+             },
+             {
+              "text": "COPD",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/copd.html"
+             },
+             {
+              "text": "Systemic lupus erythematosus (SLE)",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/lupus.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             173
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-067-Respiratory-Immunology-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Asthma",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/asthma.html"
+             },
+             {
+              "text": "COPD",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/copd.html"
+             },
+             {
+              "text": "Systemic lupus erythematosus (SLE)",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/lupus.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             173
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-068-Respiratory-Immunology-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": [
+          {
+           "name": "Back",
+           "key": "back",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-1>li:nth-of-type(2)>button:nth-of-type(1)",
+           "expanded": null,
+           "rect": [
+            16,
+            93,
+            358,
+            33
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 4,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Therapeutic Areas",
+               "Cardiovascular, Renal & Metabolism",
+               "Oncology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-069-Back-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 4,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Therapeutic Areas",
+               "Cardiovascular, Renal & Metabolism",
+               "Oncology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-070-Back-key.png",
+             "tabReachesPanel": true
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": false
+           }
+          }
+         ]
+        },
+        {
+         "name": "Oncology",
+         "key": "oncology",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-1>li:nth-of-type(3)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          16,
+          231,
+          358,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Breast Cancer",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+             },
+             {
+              "text": "Liver and gallbladder cancer",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+             },
+             {
+              "text": "Ovarian cancer",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+             },
+             {
+              "text": "Haematology",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/hematology.html"
+             },
+             {
+              "text": "Lung cancer",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             243
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-071-Oncology-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Breast Cancer",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+             },
+             {
+              "text": "Liver and gallbladder cancer",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+             },
+             {
+              "text": "Ovarian cancer",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+             },
+             {
+              "text": "Haematology",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/hematology.html"
+             },
+             {
+              "text": "Lung cancer",
+              "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             93,
+             358,
+             243
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-072-Oncology-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": [
+          {
+           "name": "Back",
+           "key": "back",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#mm-1>li:nth-of-type(3)>button:nth-of-type(1)",
+           "expanded": null,
+           "rect": [
+            16,
+            93,
+            358,
+            33
+           ],
+           "actions": {
+            "click": {
+             "opened": true,
+             "hidden": 6,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Therapeutic Areas",
+               "Cardiovascular, Renal & Metabolism",
+               "Respiratory & Immunology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-073-Back-click.png"
+            },
+            "key": {
+             "opened": true,
+             "hidden": 6,
+             "panel": {
+              "links": [],
+              "headings": [],
+              "images": 0,
+              "inputs": [],
+              "buttons": [
+               "Back",
+               "Therapeutic Areas",
+               "Cardiovascular, Renal & Metabolism",
+               "Respiratory & Immunology"
+              ],
+              "options": 0,
+              "rect": [
+               16,
+               86,
+               358,
+               702
+              ]
+             },
+             "expanded": null,
+             "focus": "elsewhere",
+             "scrollLock": true,
+             "motion": [],
+             "shot": "390-074-Back-key.png",
+             "tabReachesPanel": false
+            }
+           },
+           "close": {
+            "escape": true,
+            "focusReturn": false,
+            "outside": null,
+            "toggle": false
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Login",
+     "key": "login",
+     "role": "link",
+     "kind": "account",
+     "sel": "#loginHeader",
+     "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite.html",
+     "expanded": null,
+     "rect": [
+      274,
+      41,
+      66,
+      34
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Enter Search Term",
+     "key": "enter search term",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>div>div>header>div>div:nth-of-type(3)>div>form>button",
+     "expanded": "false",
+     "rect": [
+      228,
+      38,
+      40,
+      40
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         69,
+         38,
+         198,
+         40
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-width",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.searchbox"
+        }
+       ],
+       "shot": "390-075-Enter-Search-Term-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         69,
+         38,
+         198,
+         40
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-width",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.searchbox"
+        }
+       ],
+       "shot": "390-076-Enter-Search-Term-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Enter Search Term",
+       "key": "enter search term",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search-text-box",
+       "expanded": null,
+       "rect": [
+        69,
+        38,
+        198,
+        40
+       ],
+       "actions": {},
+       "search": {
+        "probe": "login",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 29,
+     "height": 57,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -971,
+     "height": 57,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -671,
+     "height": 57,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 29,
+     "height": 57,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 76,
+   "truncated": "depth 4 at Mobile Navigation Menu > Our medicines > Cardiovascular, Renal & Metabolism > Back",
+   "loads": 1,
+   "requests": 15,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>div>div>header",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div>div>header>div>div:nth-of-type(1)>a",
+     "href": "http://localhost:8791/en/startseite.html",
+     "expanded": null,
+     "rect": [
+      130,
+      43,
+      120,
+      29
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Our medicines",
+     "key": "our medicines",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#megamenu>ul>li:nth-of-type(1)>button:nth-of-type(2)",
+     "expanded": "false",
+     "rect": [
+      559,
+      49,
+      111,
+      16
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "View all Medicines",
+          "href": "http://localhost:8791/en/startseite/produkte.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Cardiovascular, Renal & Metabolism",
+         "Respiratory & Immunology",
+         "Oncology & Hematology"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         84,
+         1440,
+         675
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-Our-medicines-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "View all Medicines",
+          "href": "http://localhost:8791/en/startseite/produkte.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Cardiovascular, Renal & Metabolism",
+         "Respiratory & Immunology",
+         "Oncology & Hematology"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         84,
+         1440,
+         675
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-Our-medicines-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Cardiovascular, Renal & Metabolism",
+       "key": "cardiovascular renal metabolism",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mm-0>li:nth-of-type(1)>button:nth-of-type(2)",
+       "expanded": "false",
+       "rect": [
+        70,
+        84,
+        220,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Heart Failure",
+           "Chronic Kidney Disease (CKD)",
+           "Type 2 diabetes",
+           "Amyloidosis"
+          ],
+          "options": 0,
+          "rect": [
+           322,
+           84,
+           230,
+           154
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-003-Cardiovascular-Renal-Metabolism-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Heart Failure",
+           "Chronic Kidney Disease (CKD)",
+           "Type 2 diabetes",
+           "Amyloidosis"
+          ],
+          "options": 0,
+          "rect": [
+           322,
+           84,
+           230,
+           154
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-004-Cardiovascular-Renal-Metabolism-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Heart Failure",
+         "key": "heart failure",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(1)>ul>li:nth-of-type(1)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          84,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Forxiga® (Dapagliflozin)",
+              "href": "https://forxiga.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             84,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-005-Heart-Failure-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Forxiga® (Dapagliflozin)",
+              "href": "https://forxiga.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             84,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-006-Heart-Failure-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Chronic Kidney Disease (CKD)",
+         "key": "chronic kidney disease ckd",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(1)>ul>li:nth-of-type(2)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          118,
+          229,
+          52
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Forxiga® (Dapagliflozin)",
+              "href": "https://forxiga.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             84,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-007-Chronic-Kidney-Disease-CKD--click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Forxiga® (Dapagliflozin)",
+              "href": "https://forxiga.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             84,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-008-Chronic-Kidney-Disease-CKD--key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Type 2 diabetes",
+         "key": "type 2 diabetes",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(1)>ul>li:nth-of-type(3)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          170,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Forxiga® (Dapagliflozin)",
+              "href": "https://forxiga.ch/"
+             },
+             {
+              "text": "Xigduo® (Dapagliflozin/Metformin HCI)",
+              "href": "https://forxiga.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             84,
+             312,
+             68
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-009-Type-2-diabetes-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Forxiga® (Dapagliflozin)",
+              "href": "https://forxiga.ch/"
+             },
+             {
+              "text": "Xigduo® (Dapagliflozin/Metformin HCI)",
+              "href": "https://forxiga.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             84,
+             312,
+             68
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-010-Type-2-diabetes-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Amyloidosis",
+         "key": "amyloidosis",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(1)>ul>li:nth-of-type(4)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          204,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Wainzua® (Eplontersen)",
+              "href": "http://localhost:8791/de/wainzua.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             84,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-011-Amyloidosis-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Wainzua® (Eplontersen)",
+              "href": "http://localhost:8791/de/wainzua.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             84,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-012-Amyloidosis-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Respiratory & Immunology",
+       "key": "respiratory immunology",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mm-0>li:nth-of-type(2)>button:nth-of-type(2)",
+       "expanded": "false",
+       "rect": [
+        70,
+        136,
+        220,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "COPD",
+           "Eosinophilic granulomatosis with polyangiitis (EGPA)",
+           "Systemic lupus erythematosus (SLE)",
+           "Asthma"
+          ],
+          "options": 0,
+          "rect": [
+           322,
+           136,
+           230,
+           190
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-013-Respiratory-Immunology-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "COPD",
+           "Eosinophilic granulomatosis with polyangiitis (EGPA)",
+           "Systemic lupus erythematosus (SLE)",
+           "Asthma"
+          ],
+          "options": 0,
+          "rect": [
+           322,
+           136,
+           230,
+           190
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-014-Respiratory-Immunology-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "COPD",
+         "key": "copd",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(2)>ul>li:nth-of-type(1)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          136,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Trixeo® (Formoterol/Glycopyrronium/Budesonid)",
+              "href": "http://localhost:8791/de/trixeo/uberblick.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             136,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-015-COPD-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Trixeo® (Formoterol/Glycopyrronium/Budesonid)",
+              "href": "http://localhost:8791/de/trixeo/uberblick.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             136,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-016-COPD-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Eosinophilic granulomatosis with polyangiitis (EGPA)",
+         "key": "eosinophilic granulomatosis with polyangiitis egpa",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(2)>ul>li:nth-of-type(2)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          170,
+          229,
+          70
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Fasenra® (Benralizumab)",
+              "href": "http://localhost:8791/de/fasenra/egpa/zusammenfassung.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             136,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-017-Eosinophilic-granulomatosis-with-polyang.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Fasenra® (Benralizumab)",
+              "href": "http://localhost:8791/de/fasenra/egpa/zusammenfassung.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             136,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-018-Eosinophilic-granulomatosis-with-polyang.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Systemic lupus erythematosus (SLE)",
+         "key": "systemic lupus erythematosus sle",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(2)>ul>li:nth-of-type(3)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          240,
+          229,
+          52
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Saphnelo® (Anifrolumab)",
+              "href": "https://saphnelo.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             136,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-019-Systemic-lupus-erythematosus-SLE--click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Saphnelo® (Anifrolumab)",
+              "href": "https://saphnelo.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             136,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-020-Systemic-lupus-erythematosus-SLE--key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Asthma",
+         "key": "asthma",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(2)>ul>li:nth-of-type(4)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          292,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Fasenra® (Benralizumab)",
+              "href": "http://localhost:8791/de/fasenra/asthma/indikation.html"
+             },
+             {
+              "text": "Symbicort® (Budesonid/Formoterol)",
+              "href": "http://localhost:8791/de/symbicort.html"
+             },
+             {
+              "text": "Tezspire® (Tezepelumab)",
+              "href": "https://tezspire.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             136,
+             312,
+             102
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-021-Asthma-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Fasenra® (Benralizumab)",
+              "href": "http://localhost:8791/de/fasenra/asthma/indikation.html"
+             },
+             {
+              "text": "Symbicort® (Budesonid/Formoterol)",
+              "href": "http://localhost:8791/de/symbicort.html"
+             },
+             {
+              "text": "Tezspire® (Tezepelumab)",
+              "href": "https://tezspire.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             136,
+             312,
+             102
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-022-Asthma-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Oncology & Hematology",
+       "key": "oncology hematology",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mm-0>li:nth-of-type(3)>button:nth-of-type(2)",
+       "expanded": "false",
+       "rect": [
+        70,
+        188,
+        220,
+        34
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Breast Cancer",
+           "Hematology",
+           "Hepatocellular Carcinoma",
+           "Biliary Tract Cancer",
+           "Lung Cancer",
+           "Ovarian Cancer",
+           "Endometrial Cancer",
+           "Prostate Cancer",
+           "Muscle Invasive Bladder Cancer",
+           "Pancreatic Cancer",
+           "Gastric Cancer & Gastroesophageal adenocarcinoma (GC/GEJC)",
+           "Tumor Agnostic"
+          ],
+          "options": 0,
+          "rect": [
+           322,
+           188,
+           230,
+           412
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-023-Oncology-Hematology-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Breast Cancer",
+           "Hematology",
+           "Hepatocellular Carcinoma",
+           "Biliary Tract Cancer",
+           "Lung Cancer",
+           "Ovarian Cancer",
+           "Endometrial Cancer",
+           "Prostate Cancer",
+           "Muscle Invasive Bladder Cancer",
+           "Pancreatic Cancer",
+           "Gastric Cancer & Gastroesophageal adenocarcinoma (GC/GEJC)",
+           "Tumor Agnostic"
+          ],
+          "options": 0,
+          "rect": [
+           322,
+           188,
+           230,
+           412
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-024-Oncology-Hematology-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Breast Cancer",
+         "key": "breast cancer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(1)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          188,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Enhertu® (Trastuzumab Deruxtecan)",
+              "href": "https://enhertu.ch/"
+             },
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "https://imfinzi.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             323,
+             188,
+             582,
+             88
+            ]
+           },
+           "expanded": "false",
+           "focus": "elsewhere",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-025-Breast-Cancer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Lynparza® (Olaparib)",
+              "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA.html"
+             },
+             {
+              "text": "Enhertu® (Trastuzumab Deruxtecan)",
+              "href": "http://www.enhertu.ch/"
+             },
+             {
+              "text": "Truqap® (Capivasertib)",
+              "href": "http://localhost:8791/en/startseite/produkte/truqap.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             102
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-026-Breast-Cancer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Hematology",
+         "key": "hematology",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(2)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          276,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Enhertu® (Trastuzumab Deruxtecan)",
+              "href": "https://enhertu.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             323,
+             188,
+             582,
+             122
+            ]
+           },
+           "expanded": "false",
+           "focus": "elsewhere",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-027-Hematology-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Calquence® (Acalabrutinib)",
+              "href": "http://localhost:8791/en/startseite/produkte/calquence/calquence-overview.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-028-Hematology-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Hepatocellular Carcinoma",
+         "key": "hepatocellular carcinoma",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(3)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          310,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Imfinzi® (Durvalumab) + Imjudo® (Tremelimumab)",
+              "href": "http://localhost:8791/en/startseite/produkte/imfinzi/uhcc.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-029-Hepatocellular-Carcinoma-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Imfinzi® (Durvalumab) + Imjudo® (Tremelimumab)",
+              "href": "http://localhost:8791/en/startseite/produkte/imfinzi/uhcc.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-030-Hepatocellular-Carcinoma-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Biliary Tract Cancer",
+         "key": "biliary tract cancer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(4)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          344,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "http://localhost:8791/en/startseite/produkte/imfinzi/biliary-tract-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-031-Biliary-Tract-Cancer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "http://localhost:8791/en/startseite/produkte/imfinzi/biliary-tract-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-032-Biliary-Tract-Cancer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Lung Cancer",
+         "key": "lung cancer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(5)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          378,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Enhertu® (Trastuzumab Deruxtecan)",
+              "href": "http://www.enhertu.ch/"
+             },
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "https://imfinzi.ch/"
+             },
+             {
+              "text": "Tagrisso® (Osimertinib)",
+              "href": "http://localhost:8791/en/startseite/produkte/tagrisso.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             102
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-033-Lung-Cancer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Enhertu® (Trastuzumab Deruxtecan)",
+              "href": "http://www.enhertu.ch/"
+             },
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "https://imfinzi.ch/"
+             },
+             {
+              "text": "Tagrisso® (Osimertinib)",
+              "href": "http://localhost:8791/en/startseite/produkte/tagrisso.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             102
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-034-Lung-Cancer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Ovarian Cancer",
+         "key": "ovarian cancer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(6)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          412,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Lynparza® (Olaparib)",
+              "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/ovarian-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-035-Ovarian-Cancer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Lynparza® (Olaparib)",
+              "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/ovarian-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-036-Ovarian-Cancer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Endometrial Cancer",
+         "key": "endometrial cancer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(7)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          446,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "http://localhost:8791/en/startseite/produkte/imfinzi/endometrial-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-037-Endometrial-Cancer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "http://localhost:8791/en/startseite/produkte/imfinzi/endometrial-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-038-Endometrial-Cancer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Prostate Cancer",
+         "key": "prostate cancer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(8)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          480,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Lynparza® (Olaparib)",
+              "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/prostate-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-039-Prostate-Cancer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Lynparza® (Olaparib)",
+              "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/prostate-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-040-Prostate-Cancer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Muscle Invasive Bladder Cancer",
+         "key": "muscle invasive bladder cancer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(9)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          514,
+          229,
+          52
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "http://localhost:8791/en/startseite/produkte/imfinzi/mibc.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-041-Muscle-Invasive-Bladder-Cancer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "http://localhost:8791/en/startseite/produkte/imfinzi/mibc.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-042-Muscle-Invasive-Bladder-Cancer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Pancreatic Cancer",
+         "key": "pancreatic cancer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(10)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          566,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Lynparza® (Olaparib)",
+              "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-043-Pancreatic-Cancer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Lynparza® (Olaparib)",
+              "href": "http://localhost:8791/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-044-Pancreatic-Cancer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Gastric Cancer & Gastroesophageal adenocarcinoma (GC/GEJC)",
+         "key": "gastric cancer gastroesophageal adenocarcinoma gcgejc",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(11)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          188,
+          229,
+          88
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Enhertu® (Trastuzumab Deruxtecan)",
+              "href": "https://enhertu.ch/"
+             },
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "https://imfinzi.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             68
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-045-Gastric-Cancer-Gastroesophageal-adenocar.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Enhertu® (Trastuzumab Deruxtecan)",
+              "href": "https://enhertu.ch/"
+             },
+             {
+              "text": "Imfinzi® (Durvalumab)",
+              "href": "https://imfinzi.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             68
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-046-Gastric-Cancer-Gastroesophageal-adenocar.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Tumor Agnostic",
+         "key": "tumor agnostic",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mm-0>li:nth-of-type(3)>ul>li:nth-of-type(12)>button:nth-of-type(2)",
+         "expanded": "false",
+         "rect": [
+          323,
+          276,
+          229,
+          34
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Enhertu® (Trastuzumab Deruxtecan)",
+              "href": "https://enhertu.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-047-Tumor-Agnostic-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Enhertu® (Trastuzumab Deruxtecan)",
+              "href": "https://enhertu.ch/"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             593,
+             188,
+             312,
+             34
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-048-Tumor-Agnostic-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Therapeutic Areas",
+     "key": "therapeutic areas",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#megamenu>ul>li:nth-of-type(2)>button:nth-of-type(2)",
+     "expanded": "false",
+     "rect": [
+      701,
+      49,
+      134,
+      16
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Cardiovascular, Renal & Metabolism",
+         "Respiratory & Immunology",
+         "Oncology"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         84,
+         1440,
+         675
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-049-Therapeutic-Areas-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Cardiovascular, Renal & Metabolism",
+         "Respiratory & Immunology",
+         "Oncology"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         84,
+         1440,
+         675
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-050-Therapeutic-Areas-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Cardiovascular, Renal & Metabolism",
+       "key": "cardiovascular renal metabolism",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mm-1>li:nth-of-type(1)>button:nth-of-type(2)",
+       "expanded": "false",
+       "rect": [
+        70,
+        84,
+        220,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Acute care",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/acutecare.html"
+           },
+           {
+            "text": "Chronic Kidney Disease (CKD)",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+           },
+           {
+            "text": "Diabetes",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/diabetes.html"
+           },
+           {
+            "text": "Heart failure",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           322,
+           84,
+           230,
+           154
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-051-Cardiovascular-Renal-Metabolism-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Acute care",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/acutecare.html"
+           },
+           {
+            "text": "Chronic Kidney Disease (CKD)",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+           },
+           {
+            "text": "Diabetes",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/diabetes.html"
+           },
+           {
+            "text": "Heart failure",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           322,
+           84,
+           230,
+           154
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-052-Cardiovascular-Renal-Metabolism-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Respiratory & Immunology",
+       "key": "respiratory immunology",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mm-1>li:nth-of-type(2)>button:nth-of-type(2)",
+       "expanded": "false",
+       "rect": [
+        70,
+        136,
+        220,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Asthma",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/asthma.html"
+           },
+           {
+            "text": "COPD",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/copd.html"
+           },
+           {
+            "text": "Systemic lupus erythematosus (SLE)",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/lupus.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           322,
+           136,
+           230,
+           120
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-053-Respiratory-Immunology-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Asthma",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/asthma.html"
+           },
+           {
+            "text": "COPD",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/copd.html"
+           },
+           {
+            "text": "Systemic lupus erythematosus (SLE)",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/ri/lupus.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           322,
+           136,
+           230,
+           120
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-054-Respiratory-Immunology-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Oncology",
+       "key": "oncology",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mm-1>li:nth-of-type(3)>button:nth-of-type(2)",
+       "expanded": "false",
+       "rect": [
+        70,
+        188,
+        220,
+        34
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Breast Cancer",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+           },
+           {
+            "text": "Liver and gallbladder cancer",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+           },
+           {
+            "text": "Ovarian cancer",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+           },
+           {
+            "text": "Haematology",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/hematology.html"
+           },
+           {
+            "text": "Lung cancer",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           322,
+           188,
+           230,
+           188
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-055-Oncology-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Breast Cancer",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+           },
+           {
+            "text": "Liver and gallbladder cancer",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+           },
+           {
+            "text": "Ovarian cancer",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+           },
+           {
+            "text": "Haematology",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/hematology.html"
+           },
+           {
+            "text": "Lung cancer",
+            "href": "http://localhost:8791/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           322,
+           188,
+           230,
+           188
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-056-Oncology-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "Contact us",
+     "key": "contact us",
+     "role": "link",
+     "kind": "link",
+     "sel": "#megamenu>ul>li:nth-of-type(3)>a",
+     "href": "http://localhost:8791/en/startseite/contact-us.html",
+     "expanded": null,
+     "rect": [
+      868,
+      48,
+      68,
+      17
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Login",
+     "key": "login",
+     "role": "link",
+     "kind": "account",
+     "sel": "#loginHeader",
+     "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite.html",
+     "expanded": null,
+     "rect": [
+      1244,
+      41,
+      66,
+      34
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Enter Search Term",
+     "key": "enter search term",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>div>div>header>div>div:nth-of-type(3)>div>form>button",
+     "expanded": "false",
+     "rect": [
+      1198,
+      38,
+      40,
+      40
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         351,
+         38,
+         886,
+         40
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-width",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.searchbox"
+        }
+       ],
+       "shot": "1440-057-Enter-Search-Term-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         351,
+         38,
+         886,
+         40
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "max-width",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.searchbox"
+        }
+       ],
+       "shot": "1440-058-Enter-Search-Term-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Enter Search Term",
+       "key": "enter search term",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search-text-box",
+       "expanded": null,
+       "rect": [
+        351,
+        38,
+        886,
+        40
+       ],
+       "actions": {},
+       "search": {
+        "probe": "login",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 29,
+     "height": 57,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -971,
+     "height": 57,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -671,
+     "height": 57,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 29,
+     "height": 57,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 58,
+   "truncated": null,
+   "loads": 1,
+   "requests": 15,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "login"
+}

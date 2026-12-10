@@ -1,0 +1,26 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "breadcrumb",
+  "title": "Breadcrumb",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": "nav",
+      "description": "the moved authored list"
+    }
+  ],
+  "properties": [
+    {
+      "name": "trail",
+      "type": "richtext",
+      "required": true,
+      "part": "list",
+      "description": "ancestors as links, current page as text"
+    }
+  ]
+}

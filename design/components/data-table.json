@@ -1,0 +1,37 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "data-table",
+  "title": "Data table",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "header"
+    },
+    {
+      "name": "indent"
+    },
+    {
+      "name": "equal"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "scroll",
+      "selector": ".data-table-scroll"
+    },
+    {
+      "part": "cell",
+      "selector": "td, th"
+    }
+  ],
+  "properties": [
+    {
+      "name": "cells",
+      "type": "richtext",
+      "required": true,
+      "part": "cell"
+    }
+  ]
+}

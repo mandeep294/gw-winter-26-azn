@@ -1,0 +1,659 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-10T08:02:57.631Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T12:08:17.127Z",
+  "pages": [
+    {
+      "slug": "en-startseite-contact-us-html",
+      "path": "/en/startseite/contact-us",
+      "title": "Contact us",
+      "templateId": "en-startseite-contact-us-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/startseite/contact-us.html",
+        "metaJson": "stardust/migrated/en/startseite/contact-us._meta.json",
+        "sourceHash": "sha256:216992e8b52aaad6c0bfe1ceca4345f96ec62a9ac4c4b0fa79e56f9853b73afc",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/contact-us.html"
+      },
+      "blocks": [
+        "contact-form",
+        "approval-code"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/contact-us",
+        "deployedAt": "2026-12-10T08:56:23.855Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-html",
+      "path": "/en/startseite",
+      "title": "Home | MyAstraZeneca",
+      "templateId": "en-startseite-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/startseite.html",
+        "metaJson": "stardust/migrated/en/startseite._meta.json",
+        "sourceHash": "sha256:b22f7d725d6496e454b90a143dc9961df2dcac8451144f115007a12041454b68",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite.html"
+      },
+      "blocks": [
+        "page-hero",
+        "feature-card-trio",
+        "product-info-cta-band",
+        "approval-code"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite",
+        "deployedAt": "2026-12-10T08:34:06.857Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 19,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-produkte-html",
+      "path": "/en/startseite/produkte",
+      "title": "Overview of Medical Products – Therapeutic Areas",
+      "templateId": "en-startseite-produkte-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/startseite/produkte.html",
+        "metaJson": "stardust/migrated/en/startseite/produkte._meta.json",
+        "sourceHash": "sha256:a2d17a1dd6f51331ee3158edb41c20dabe00b1766f3020b2b290e85199af030b",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/produkte.html"
+      },
+      "blocks": [
+        "page-hero",
+        "product-tabs",
+        "product-cards",
+        "product-info-cta-band",
+        "approval-code"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/produkte",
+        "deployedAt": "2026-12-10T08:51:04.754Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.55,
+          "heightDelta": 0,
+          "clipped": 2,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/acutecare",
+      "title": "Acute Care",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:452b2e8192a78acf0f255a8e55adb628429fbea978469709e99a9cdb6df00312",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-cvrm-acutecare-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/acutecare.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/acutecare",
+        "deployedAt": "2026-12-10T11:02:33.663Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.42,
+          "heightDelta": 43,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 18,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+      "title": "Chronic Kidney Disease (CKD) - Symptoms, Diagnosis & Treatment",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ed253cb64d82ad639db224acfb95d9622e7f6bbdb93fbdf56e31a7cc5940ca48",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+        "deployedAt": "2026-12-10T11:02:33.607Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.09,
+          "heightDelta": 36,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/diabetes",
+      "title": "Diabetes",
+      "templateId": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "metaJson": "stardust/migrated/en/startseite/therapiegebiete/cvrm/diabetes._meta.json",
+        "sourceHash": "sha256:ced06da21eb656a59d9a77bc91dbe5892df7b0827ea4eb61228ad671943d64de",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html"
+      },
+      "blocks": [
+        "page-hero",
+        "social-actions",
+        "feature-card-trio",
+        "media-text-row",
+        "references",
+        "product-info-cta-band",
+        "approval-code"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/diabetes",
+        "deployedAt": "2026-12-10T08:46:21.203Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.48,
+          "heightDelta": 16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+      "title": "Heart Failure Overview: Symptoms & Treatment",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:91d4f06195f0cd10ca428e993eeb79a5e058b6271ddf96cb0fa9c95cdab1e13e",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+        "deployedAt": "2026-12-10T11:02:33.717Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.02,
+          "heightDelta": 16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+      "title": "Breast Cancer Overview: Causes, Symptoms & Therapy",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:815306e61b2dc2df95a29bcabfd97b85b272ef3ff78ac622d5dbd587b444f483",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-onkologie-brustkrebs-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/brustkrebs",
+        "deployedAt": "2026-12-10T11:02:33.990Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.35,
+          "heightDelta": 118,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 19,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+      "title": "Ovarian Cancer Overview: Symptoms & Treatment",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1845a72c169461ce82b1d235ce66736b6091eda5989f23f54db330718ca61a61",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-onkologie-eierstockkrebs-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+        "deployedAt": "2026-12-10T11:02:34.048Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.1,
+          "heightDelta": 26,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/haematologie",
+      "title": "Error 404",
+      "templateId": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/startseite/therapiegebiete/onkologie/haematologie.html",
+        "metaJson": "stardust/migrated/en/startseite/therapiegebiete/onkologie/haematologie._meta.json",
+        "sourceHash": "sha256:8c69bc1098b82b1b3a8aee6b769d478898c0c14c873cf7ae404bf322ad894e03",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      },
+      "blocks": [
+        "page-hero",
+        "approval-code"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/haematologie",
+        "deployedAt": "2026-12-10T09:09:53.912Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.06,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+      "title": "Information on Liver & Gallbladder Cancer | MyAstraZeneca",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8c1c2c00e7841e7904698e0eb62fc7704c7386ecc79bc8eb5b2a2f5d39b148e8",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-onkologie-leberkrebs-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/leberkrebs",
+        "deployedAt": "2026-12-10T11:02:33.936Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.19,
+          "heightDelta": 10,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 19,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+      "title": "Lung Cancer: Symptoms, Stages & Treatment",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e3d226f73653826dfda340d10cd64b1ce873b9e35f5ae86313d1b4f6beb7c675",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-onkologie-lungenkrebs-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+        "deployedAt": "2026-12-10T11:02:34.108Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.05,
+          "heightDelta": 17,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+      "path": "/en/startseite/therapiegebiete/ri/asthma",
+      "title": "Asthma – Advances in Diagnosis and Care",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:003d3a59efeed5afb09cbd1c460daa8caa504883c32c778c45cb461c394ecabf",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-ri-asthma-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/asthma.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/asthma",
+        "deployedAt": "2026-12-10T11:02:33.882Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.7,
+          "heightDelta": 36,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 18,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-copd-html",
+      "path": "/en/startseite/therapiegebiete/ri/copd",
+      "title": "COPD - Symptoms, diagnosis and treatment",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ad6b81b3ad62bd1c0b0d9ba3f0f07105bc21eadb82251e0f1249194e8aab629e",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-ri-copd-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/copd",
+        "deployedAt": "2026-12-10T11:02:33.827Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.26,
+          "heightDelta": 145,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 59,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+      "path": "/en/startseite/therapiegebiete/ri/lupus",
+      "title": "Lupus Insights and Treatment Guidance – For HCPs",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:682be5815230fc2f6a403b96755c703574fd74487e8518a06b25c0ab9d4e836f",
+        "currentStatePath": "stardust/current/pages/en-startseite-therapiegebiete-ri-lupus-html.json",
+        "sourceUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/ri/lupus",
+        "deployedAt": "2026-12-10T11:02:33.768Z",
+        "verifiedAt": "2026-12-10T12:08:17.127Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.78,
+          "heightDelta": 16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-10T12:04:01.791Z"
+        }
+      }
+    }
+  ]
+}

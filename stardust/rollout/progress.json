@@ -1,0 +1,234 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T08:04:07Z",
+      "endedAt": "2026-12-10T08:34:19Z",
+      "blocks": 6,
+      "gates": {
+        "360": {
+          "archetype": 0.05
+        },
+        "1440": {
+          "archetype": 0.09
+        },
+        "crop": "header 0.00% / footer 0.33% @1440",
+        "chrome": "1440 0 deltas (1 accepted), 360 0"
+      },
+      "verdict": "foundation: home /en/startseite live, blocks 6, lint 0 errors, nav+footer live, martech.js yes, requests 0; header parity fix d3b03d5; frozen 19 files"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T08:04:07Z",
+      "endedAt": "2026-12-10T08:34:19Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "archetype": 0.05,
+          "deltaH": 0
+        },
+        "1440": {
+          "archetype": 0.09,
+          "deltaH": 0
+        },
+        "crop": "header 0.00% / footer 0.33%",
+        "chrome": "0 deltas"
+      },
+      "verdict": "archetype-landing: pages 1/1 live, blocks 4, gate 1440 0.09% / 360 0.05%, requests 0"
+    },
+    "archetype-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "article"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T08:34:28Z",
+      "endedAt": "2026-12-10T08:46:56Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "archetype": 0.46,
+          "unaligned": 1.48,
+          "deltaH": 16
+        },
+        "1440": {
+          "archetype": 0.07,
+          "deltaH": 0
+        }
+      },
+      "verdict": "archetype-article: pages 1/1 live, blocks 3, gate 1440 0.07% / 360 0.46%, requests 2"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T08:34:28Z",
+      "endedAt": "2026-12-10T09:10:31Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "archetype": 0.55,
+          "deltaH": 0
+        },
+        "1440": {
+          "archetype": 0.26,
+          "deltaH": 0
+        }
+      },
+      "verdict": "archetype-listing: pages 1/1 live, blocks 2, gate 1440 0.26% / 360 0.55%, requests 2"
+    },
+    "archetype-form": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "form"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T08:34:28Z",
+      "endedAt": "2026-12-10T09:10:31Z",
+      "blocks": 1,
+      "gates": {
+        "360": {
+          "archetype": 0.04,
+          "deltaH": 0
+        },
+        "1440": {
+          "archetype": 0.07,
+          "deltaH": 0
+        }
+      },
+      "verdict": "archetype-form: pages 1/1 live, blocks 1, gate 1440 0.07% / 360 0.04%, requests 0"
+    },
+    "archetype-unique": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "unique"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-10T08:34:28Z",
+      "endedAt": "2026-12-10T09:10:31Z",
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "archetype": 0.07,
+          "deltaH": 0
+        },
+        "1440": {
+          "archetype": 0.12,
+          "deltaH": 0
+        }
+      },
+      "verdict": "archetype-unique: pages 1/1 live, blocks 0, gate 1440 0.12% / 360 0.07%, requests 2"
+    },
+    "cluster-article": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "article"
+      ],
+      "pages": 10,
+      "startedAt": "2026-12-10T08:47:06Z",
+      "endedAt": "2026-12-10T11:03:23Z",
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "worst": 6,
+          "worstPage": "brustkrebs",
+          "archetype": 0.46
+        },
+        "1440": {
+          "worst": 7.3,
+          "worstPage": "brustkrebs",
+          "archetype": 0.07
+        }
+      },
+      "verdict": "cluster-article: pages 10/10 live, blocks 5, gate 1440 7.3% / 360 6.0%, requests 1"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 15,
+      "startedAt": "2026-12-10T11:03:40Z",
+      "endedAt": "2026-12-10T11:19:43Z",
+      "gates": {
+        "1440": {
+          "pass": 15,
+          "of": 15,
+          "worst": 7.73,
+          "worstPage": "brustkrebs"
+        }
+      },
+      "verdict": "gate-all-1440: 15/15 PASS on the published origin (worst brustkrebs 7.73% aligned, hero overlay = design debt); fixed feature-card-trio units on acutecare (wide-title variant) and brustkrebs (link-list gap only with links)"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 15,
+      "startedAt": "2026-12-10T11:20:00Z",
+      "endedAt": "2026-12-10T11:30:49Z",
+      "gates": {
+        "360": {
+          "pass": 15,
+          "of": 15,
+          "worst": 5.26,
+          "worstPage": "brustkrebs"
+        }
+      },
+      "verdict": "gate-all-360: 15/15 PASS on the published origin (worst en-startseite-therapiegebiete-onkologie-brustkrebs-html 5.26%); home units miss on the first run was a font-timing capture (re-gated, 0 off)"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 15,
+      "startedAt": "2026-12-10T11:32:00Z",
+      "endedAt": "2026-12-10T12:02:09Z",
+      "gates": {
+        "2560": {
+          "pass": 14,
+          "of": 15,
+          "worst": 10.61,
+          "worstPage": "onkologie-brustkrebs",
+          "report": true
+        }
+      },
+      "verdict": "gate-all-wide 2560 (report): 14/15 within 10%; brustkrebs 10.61% aligned = hero overlay design debt (frozen page-hero). First run had the CookieReports scrim in the frozen origin; re-frozen with --consent/--dismiss"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 15,
+      "startedAt": "2026-12-10T12:02:30Z",
+      "endedAt": "2026-12-10T12:04:13Z",
+      "gates": {
+        "360": {
+          "pass": 15,
+          "of": 15
+        },
+        "1440": {
+          "pass": 15,
+          "of": 15
+        }
+      },
+      "verdict": "final: freeze check clean; foundation request lang applied (haematologie lang=de, re-gated 0.12%/0.06%), 6 style requests kept as scoped overrides; re-frozen 19 files; coverage --gate 1440/360 15/15 matched"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+/* resource-cards — source teaser--image-top-text-bottom.teaser--text-left.teaser--title-color-core */
+.resource-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+}
+
+.resource-cards .resource-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.resource-cards .resource-card-image :is(picture, img) {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.resource-cards .resource-card-image p {
+  margin: 0;
+}
+
+.resource-cards .resource-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px 16px;
+  text-align: left;
+}
+
+.resource-cards .resource-card-content :is(h2, h3, h4, h5) {
+  color: var(--text-color-title-1);
+}
+
+.resource-cards .resource-card-content p {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  .resource-cards {
+    flex-flow: row wrap;
+  }
+
+  .resource-cards .resource-card {
+    flex: 1 1 calc(33.33% - 6.67px);
+    max-width: calc(33.33% - 6.67px);
+  }
+
+  .resource-cards .resource-card-content {
+    padding: 24px;
+  }
+}

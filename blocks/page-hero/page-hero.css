@@ -1,0 +1,161 @@
+/* page-hero — canon .teaser--home-hero */
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+
+.page-hero .page-hero-image {
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+.page-hero .page-hero-image picture {
+  display: block;
+}
+
+.page-hero .page-hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 60vh;
+  object-fit: cover;
+  opacity: 0.75;
+}
+
+.page-hero .media-desktop {
+  display: none;
+}
+
+.page-hero .page-hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 100%;
+  padding: 20px 16px;
+  transform: translate(-50%, -50%);
+  color: var(--text-color-body-2);
+  text-align: left;
+}
+
+.page-hero .page-hero-title :is(h1, h2, h3) {
+  color: inherit;
+}
+
+.page-hero .page-hero-description {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.page-hero .page-hero-description p {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  .page-hero .media-desktop {
+    display: block;
+  }
+
+  .page-hero .media-mobile {
+    display: none;
+  }
+
+  .page-hero .page-hero-content {
+    padding: 40px 20px;
+  }
+
+  .page-hero .page-hero-description {
+    max-width: 577px;
+  }
+}
+
+@media (width >= 1280px) {
+  .page-hero .page-hero-content {
+    max-width: 1220px;
+  }
+}
+
+/* variant `band` — source .band.container--tb-space > .teaser--home-hero.teaser--text-center:
+   the dimmed image inside the fixed container on a supporting-1 band, title + CTA centred on it */
+.page-hero.band {
+  overflow: visible;
+  padding: 20px 0;
+  background-color: var(--bg-color-supporting-1);
+}
+
+.page-hero.band .page-hero-inner {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 100%;
+  margin: auto;
+}
+
+.page-hero.band .page-hero-content {
+  align-items: center;
+}
+
+.page-hero.band .page-hero-content > * {
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+.page-hero.band .page-hero-title a:any-link {
+  color: var(--text-color-body-2);
+  text-decoration: none;
+}
+
+/* the source title carries a second, blank line (<span class="line">&nbsp;</span>) */
+.page-hero.band .page-hero-title :is(h1, h2, h3)::after {
+  content: "\a0";
+  display: block;
+}
+
+@media (width >= 768px) {
+  .page-hero.band {
+    padding: 20px;
+  }
+}
+
+@media (width >= 1280px) {
+  .page-hero.band {
+    padding: 20px 0;
+  }
+
+  .page-hero.band .page-hero-inner {
+    max-width: var(--content-max);
+  }
+}
+
+/* section style `not-found-links` — the 404 page's link list under its hero (source
+   .container--tb-space-lg > .title--mobile-center + .text--mobile-center.text--link-color-title-2).
+   Shipped with the page-hero (the only block on that page); foundation request filed to move it
+   into styles/ as a section style. */
+main .section.not-found-links .default-content-wrapper {
+  padding-top: 40px;
+  padding-bottom: calc(40px + var(--text-gap));
+  text-align: center;
+}
+
+main .section.not-found-links .default-content-wrapper :is(h2, h3, h4) + p {
+  margin-top: var(--text-gap);
+}
+
+main .section.not-found-links .default-content-wrapper a:any-link {
+  color: var(--text-color-title-2);
+  text-decoration: underline;
+}
+
+@media (width >= 768px) {
+  main .section.not-found-links .default-content-wrapper {
+    padding-top: 80px;
+    padding-bottom: calc(80px + var(--text-gap));
+    text-align: left;
+  }
+}

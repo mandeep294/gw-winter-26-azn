@@ -1,0 +1,1158 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T12:03:51.882Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+  "at": "2026-12-10T12:03:51.813Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 1113,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 317,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/error-404.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-b40d20a0cd > a.cmp-image__link",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-b40d20a0cd > a.cmp-image__link > img.cmp-image__image.cmp-image--mobile",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.megaMenu.aem-GridColumn--default--none > div.megamenu-header > button.megamenu-hamburger-box",
+    "x": 324,
+    "y": 45,
+    "w": 20,
+    "h": 28,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 218,
+    "y": 41,
+    "w": 92,
+    "h": 34,
+    "text": "anmelden",
+    "href": "/de/benutzer/anmelden.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > img.cmp-image__image",
+    "x": 0,
+    "y": 86,
+    "w": 360,
+    "h": 350,
+    "text": "",
+    "file": "error-banner-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-6ef207e76a > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 16,
+    "y": 191,
+    "w": 328,
+    "h": 40,
+    "level": 1,
+    "text": "404 error"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 16,
+    "y": 191,
+    "w": 328,
+    "h": 40,
+    "text": "404 Error"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 16,
+    "y": 247,
+    "w": 328,
+    "h": 84,
+    "text": "Entschuldigung! Die von Ihnen angeforderte Seite konnte nicht gefunden werden."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--mobile-center > div#title-736220d914 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 16,
+    "y": 476,
+    "w": 328,
+    "h": 34,
+    "level": 3,
+    "text": "bitte besuchen sie einen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-736220d914 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 35,
+    "y": 477,
+    "w": 291,
+    "h": 32,
+    "text": "Bitte besuchen Sie einen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--mobile-center > div#title-38f50a3bcd > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 16,
+    "y": 510,
+    "w": 328,
+    "h": 34,
+    "level": 3,
+    "text": "der folgenden links:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-38f50a3bcd > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 60,
+    "y": 511,
+    "w": 241,
+    "h": 32,
+    "text": "der folgenden Links:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--mobile-center > div#text-846da48c52 > p",
+    "x": 16,
+    "y": 554,
+    "w": 328,
+    "h": 24,
+    "text": "Besuchen Sie unsere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-846da48c52 > p > a",
+    "x": 224,
+    "y": 556,
+    "w": 74,
+    "h": 20,
+    "text": "startseite",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--mobile-center > div#text-846da48c52 > p",
+    "x": 16,
+    "y": 578,
+    "w": 328,
+    "h": 24,
+    "text": "Erfahren Sie mehr über"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-846da48c52 > p > a",
+    "x": 207,
+    "y": 580,
+    "w": 124,
+    "h": 20,
+    "text": "unsere produkte",
+    "href": "/de/produkte.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-2b4d47f57f > a.cmp-image__link",
+    "x": 97,
+    "y": 697,
+    "w": 165,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-2b4d47f57f > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 97,
+    "y": 673,
+    "w": 165,
+    "h": 40,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-dc05713e99 > p",
+    "x": 41,
+    "y": 723,
+    "w": 278,
+    "h": 72,
+    "text": "Diese Inhalte sind ausschliesslich für medizinisches Fachpersonal in der Schweiz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-24a2a4c3a6 > p > a.CookieReportsLink",
+    "x": 116,
+    "y": 817,
+    "w": 128,
+    "h": 20,
+    "text": "cookie regelung",
+    "href": "/b50c8635-de-ch.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-24a2a4c3a6 > p > a",
+    "x": 151,
+    "y": 857,
+    "w": 58,
+    "h": 20,
+    "text": "kontakt",
+    "href": "/de/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-24a2a4c3a6 > p > a",
+    "x": 86,
+    "y": 897,
+    "w": 189,
+    "h": 20,
+    "text": "datenschutzbestimmung",
+    "href": "/europe/switzerland/ch-de/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-24a2a4c3a6 > p > a",
+    "x": 103,
+    "y": 937,
+    "w": 153,
+    "h": 20,
+    "text": "nutzungsbedingung",
+    "href": "/de/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-edf2b3dc62 > p > a",
+    "x": 88,
+    "y": 981,
+    "w": 184,
+    "h": 20,
+    "text": "nebenwirkungsmeldung",
+    "href": "/content/astrazeneca-champion/ch/de/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-edf2b3dc62 > p > a",
+    "x": 89,
+    "y": 1021,
+    "w": 182,
+    "h": 20,
+    "text": "qualitätsmangel melden",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-edf2b3dc62 > p > a",
+    "x": 94,
+    "y": 1061,
+    "w": 173,
+    "h": 20,
+    "text": "medizinische anfragen",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 18,
+    "controls": 14,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/haematologie",
+  "at": "2026-12-10T12:03:50.217Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 1113,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 317,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/error-404.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.mega-menu > div.megamenu-header > button.megamenu-hamburger-box",
+    "x": 324,
+    "y": 45,
+    "w": 20,
+    "h": 28,
+    "text": "mobile navigation menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.mega-menu > div.megamenu-header > button.megamenu-hamburger-box",
+    "x": 324,
+    "y": 45,
+    "w": 20,
+    "h": 28,
+    "label": "mobile navigation menu",
+    "value": "mobile navigation menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 218,
+    "y": 41,
+    "w": 92,
+    "h": 34,
+    "text": "anmelden",
+    "href": "/de/benutzer/anmelden.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 172,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "suchbegriff eingeben"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 172,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "suchbegriff eingeben",
+    "value": "suchbegriff eingeben",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-mobile > picture > img",
+    "x": 0,
+    "y": 86,
+    "w": 360,
+    "h": 350,
+    "text": "",
+    "file": "media_149ad2b1992811c05921c5630daadbd251"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#error",
+    "x": 16,
+    "y": 191,
+    "w": 328,
+    "h": 40,
+    "level": 1,
+    "text": "404 error"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-description > p",
+    "x": 16,
+    "y": 247,
+    "w": 328,
+    "h": 84,
+    "text": "Entschuldigung! Die von Ihnen angeforderte Seite konnte nicht gefunden werden."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.not-found-links.section > div.default-content-wrapper > h3#bitte-besuchen-sie-einen",
+    "x": 16,
+    "y": 476,
+    "w": 328,
+    "h": 34,
+    "level": 3,
+    "text": "bitte besuchen sie einen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.not-found-links.section > div.default-content-wrapper > h3#der-folgenden-links",
+    "x": 16,
+    "y": 510,
+    "w": 328,
+    "h": 34,
+    "level": 3,
+    "text": "der folgenden links:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.not-found-links.section > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 554,
+    "w": 328,
+    "h": 24,
+    "text": "Besuchen Sie unsere"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 224,
+    "y": 556,
+    "w": 74,
+    "h": 20,
+    "text": "startseite",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.not-found-links.section > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 578,
+    "w": 328,
+    "h": 24,
+    "text": "Erfahren Sie mehr über"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 207,
+    "y": 580,
+    "w": 124,
+    "h": 20,
+    "text": "unsere produkte",
+    "href": "/de/produkte.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 97,
+    "y": 673,
+    "w": 165,
+    "h": 40,
+    "text": "astrazeneca logo",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 97,
+    "y": 673,
+    "w": 165,
+    "h": 40,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 41,
+    "y": 723,
+    "w": 278,
+    "h": 72,
+    "text": "Diese Inhalte sind ausschliesslich für medizinisches Fachpersonal in der Schweiz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 116,
+    "y": 817,
+    "w": 128,
+    "h": 20,
+    "text": "cookie regelung",
+    "href": "/b50c8635-de-ch.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 151,
+    "y": 857,
+    "w": 58,
+    "h": 20,
+    "text": "kontakt",
+    "href": "/de/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 86,
+    "y": 897,
+    "w": 189,
+    "h": 20,
+    "text": "datenschutzbestimmung",
+    "href": "/europe/switzerland/ch-de/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 103,
+    "y": 937,
+    "w": 153,
+    "h": 20,
+    "text": "nutzungsbedingung",
+    "href": "/de/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 88,
+    "y": 981,
+    "w": 184,
+    "h": 20,
+    "text": "nebenwirkungsmeldung",
+    "href": "/content/astrazeneca-champion/ch/de/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 89,
+    "y": 1021,
+    "w": 182,
+    "h": 20,
+    "text": "qualitätsmangel melden",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 94,
+    "y": 1061,
+    "w": 173,
+    "h": 20,
+    "text": "medizinische anfragen",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 19,
+    "controls": 15,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"404 error\" (y 191) has no origin heading",
+   "text": "404 error"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"bitte besuchen sie einen\" (y 476) has no origin heading",
+   "text": "bitte besuchen sie einen"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"der folgenden links:\" (y 510) has no origin heading",
+   "text": "der folgenden links:"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"startseite\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "startseite"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"unsere produkte\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "unsere produkte"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 2,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 323,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 235,
+    "y": 50,
+    "w": 58,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 189,
+    "w": 151,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 250,
+    "w": 257,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 278,
+    "w": 270,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 306,
+    "w": 155,
+    "h": 21
+   },
+   {
+    "x": 35,
+    "y": 477,
+    "w": 291,
+    "h": 32
+   },
+   {
+    "x": 60,
+    "y": 511,
+    "w": 241,
+    "h": 32
+   },
+   {
+    "x": 62,
+    "y": 556,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 224,
+    "y": 556,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 28,
+    "y": 580,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 207,
+    "y": 580,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 42,
+    "y": 725,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 749,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 109,
+    "y": 773,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 116,
+    "y": 817,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 151,
+    "y": 857,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 86,
+    "y": 897,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 937,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 981,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 1021,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 1061,
+    "w": 173,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 323,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 235,
+    "y": 50,
+    "w": 58,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 189,
+    "w": 151,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 250,
+    "w": 257,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 278,
+    "w": 270,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 306,
+    "w": 155,
+    "h": 21
+   },
+   {
+    "x": 35,
+    "y": 477,
+    "w": 291,
+    "h": 32
+   },
+   {
+    "x": 60,
+    "y": 511,
+    "w": 241,
+    "h": 32
+   },
+   {
+    "x": 62,
+    "y": 556,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 224,
+    "y": 556,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 28,
+    "y": 580,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 207,
+    "y": 580,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 42,
+    "y": 725,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 50,
+    "y": 749,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 109,
+    "y": 773,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 116,
+    "y": 817,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 151,
+    "y": 857,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 86,
+    "y": 897,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 103,
+    "y": 937,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 981,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 89,
+    "y": 1021,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 1061,
+    "w": 173,
+    "h": 20
+   }
+  ]
+ }
+}

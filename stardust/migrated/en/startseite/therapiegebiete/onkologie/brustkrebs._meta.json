@@ -1,0 +1,159 @@
+{
+  "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+  "modules": [
+    "feature-card-trio",
+    "media-text-row",
+    "page-hero",
+    "references"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "teaser",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed"
+  ],
+  "canonShas": {
+    "header": "37429a4926b5",
+    "footer": "02bdb48985ea",
+    "css": "1345e1aec92e"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Breast Cancer Overview: Causes, Symptoms &amp; Therapy",
+    "description": "Clinical summary for HCPs reviews breast cancer symptoms and causes, core imaging steps, tumor markers, and personalized therapy decision-making.",
+    "canonical": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Breast Cancer Overview: Causes, Symptoms &amp; Therapy",
+    "description": "Clinical summary for HCPs reviews breast cancer symptoms and causes, core imaging steps, tumor markers, and personalized therapy decision-making.",
+    "mainEntityOfPage": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+  },
+  "migratedAt": "2026-12-10T09:57:28Z",
+  "designSha": "ee31345ff10c",
+  "migrationJsonSha": "1aa54e8efa80",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "e0c92dec9606",
+  "sourceProposedSha": "9c30629f1c55",
+  "fidelityTier": "sibling",
+  "archetypeSource": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+  "archetypeSha": "c5e8c4015f5b",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture (scripts stripped, stardust/.work/rollout/cluster-article/cap) vs preview @1440, stardust/.work/rollout/cluster-article/cdiff-en-startseite-therapiegebiete-onkologie-brustkrebs-html.txt: every heading, body run, CTA+href, list and image carried; remaining reds are capture-side artefacts (h>p titles read as body without the source CSS = role upgrade, mobile crops inside links read as 16px icons); hidden social-actions popups (errorMessage, requestToSignInContent, close/Share/Save labels) not authored per archetype decision; img title attributes not carried (advisory); gate rows presence MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /en/startseite/therapiegebiete/onkologie/brustkrebs)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 22,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.myastrazeneca.ch/fr/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/it/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wainzua.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/egpa/zusammenfassung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/asthma/indikation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/symbicort.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence/calquence-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/mibc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+  "outputPathDefault": null,
+  "sidecar": "en/startseite/therapiegebiete/onkologie/brustkrebs._meta.json",
+  "driverVersion": "1"
+}

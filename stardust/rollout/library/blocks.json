@@ -1,0 +1,72 @@
+{
+  "total": 16,
+  "limit": 16,
+  "offset": 0,
+  "data": [
+    {
+      "name": "accordion",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/accordion"
+    },
+    {
+      "name": "approval-code",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/approval-code"
+    },
+    {
+      "name": "back-to-top",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/back-to-top"
+    },
+    {
+      "name": "breadcrumb",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/breadcrumb"
+    },
+    {
+      "name": "contact-form",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/contact-form"
+    },
+    {
+      "name": "data-table",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/data-table"
+    },
+    {
+      "name": "feature-card-trio",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/feature-card-trio"
+    },
+    {
+      "name": "in-page-nav",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/in-page-nav"
+    },
+    {
+      "name": "media-text-row",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/media-text-row"
+    },
+    {
+      "name": "page-hero",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/page-hero"
+    },
+    {
+      "name": "product-cards",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/product-cards"
+    },
+    {
+      "name": "product-info-cta-band",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/product-info-cta-band"
+    },
+    {
+      "name": "product-tabs",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/product-tabs"
+    },
+    {
+      "name": "references",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/references"
+    },
+    {
+      "name": "resource-cards",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/resource-cards"
+    },
+    {
+      "name": "social-actions",
+      "path": "https://content.da.live/aemcoder/63d55235/library/blocks/social-actions"
+    }
+  ],
+  ":type": "sheet"
+}

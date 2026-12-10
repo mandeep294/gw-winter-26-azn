@@ -1,0 +1,30 @@
+{
+  "round": "iter2",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/en-startseite-produkte-html-1440/diff-iter2.png",
+    "json": "stardust/replica/gates/en-startseite-produkte-html-1440/pixel-iter2.json",
+    "pct": 43.86,
+    "alignedPct": 43.86,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": "pixel 43.86% > 10%"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-10T07:35:05.218Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {},
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-10T07:35:53.200Z"
+}

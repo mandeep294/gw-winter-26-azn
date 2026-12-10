@@ -1,0 +1,265 @@
+/* media-text-row — article layer .media-text (image left; variant image-right) */
+.media-text-row .media-text-row-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.media-text-row .media-text-row-image {
+  width: 100%;
+}
+
+.media-text-row .media-text-row-image picture {
+  display: block;
+}
+
+.media-text-row .media-text-row-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.media-text-row .media-text-row-image .media-desktop {
+  display: none;
+}
+
+.media-text-row .media-text-row-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 16px;
+  color: var(--text-color-body-1);
+  text-align: left;
+}
+
+/* teaser--text-left: content parts shrink to their text and sit left (source: margin-right auto) */
+.media-text-row .media-text-row-title,
+.media-text-row .media-text-row-body {
+  margin-right: auto;
+  margin-left: 0;
+  text-align: left;
+}
+
+.media-text-row .media-text-row-title :is(h2, h3, h4, h5, h6) {
+  color: inherit;
+}
+
+.media-text-row .media-text-row-body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.media-text-row :is(.media-text-row-body, .media-text-row-text) p {
+  margin: 0;
+}
+
+.media-text-row .media-text-row-body :is(ul, ol) {
+  margin: 0;
+  padding: 4px 0 10px 20px;
+}
+
+/* run-on text under the last row (source .text--t-space-0.text--b-space-0) */
+.media-text-row .media-text-row-text {
+  margin: 0;
+  padding: 0 16px;
+  overflow-wrap: anywhere;
+}
+
+.media-text-row .media-text-row-text :is(ul, ol) {
+  margin: 0;
+  padding: 4px 0 10px 20px;
+}
+
+.media-text-row :is(sup, sub) {
+  font-size: 10px;
+  line-height: 0;
+}
+
+/* variant `p-gap`: the source separates the body paragraphs with a blank line */
+.media-text-row.p-gap .media-text-row-body > :is(p, ul, ol) + p {
+  margin-top: 24px;
+}
+
+/* spacing variants: the source's container classes */
+.media-text-row.space {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.media-text-row.space-md {
+  padding-top: var(--space-md);
+  padding-bottom: var(--space-md);
+}
+
+@media (width >= 768px) {
+  .media-text-row.desktop-space {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .media-text-row.desktop-space-md {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .media-text-row .media-text-row-item {
+    flex-direction: row;
+  }
+
+  .media-text-row .media-text-row-image {
+    order: 0;
+    width: 50%;
+    padding: 0 15px 0 0;
+  }
+
+  .media-text-row .media-text-row-image .media-desktop {
+    display: block;
+  }
+
+  .media-text-row .media-text-row-image .media-mobile {
+    display: none;
+  }
+
+  .media-text-row .media-text-row-content {
+    order: 2;
+    width: 50%;
+    padding: 0 0 0 15px;
+  }
+
+  .media-text-row.image-right .media-text-row-content {
+    order: 1;
+    padding: 0 15px 0 0;
+  }
+
+  .media-text-row.image-right .media-text-row-image {
+    order: 2;
+    padding: 0 0 0 15px;
+  }
+
+  .media-text-row :is(.media-text-row-body, .media-text-row-text) :is(ul, ol) {
+    padding-bottom: 12px;
+  }
+
+  .media-text-row .media-text-row-text {
+    padding: 0;
+  }
+}
+
+/* ---- article section styles (cluster-article) ----
+   The therapy-area siblings author one section per source container; section-metadata `Style`
+   carries `article` plus the container's spacing tokens. These rules live here because every
+   article page carries a media-text-row and styles/ is frozen (stardust/rollout/foundation-requests.md:
+   move to styles.css). Diabetes uses none of these classes. */
+main > .section.article :is(sup, sub) {
+  font-size: 10px;
+  line-height: 0;
+}
+
+main > .section.tb-space {
+  padding: 20px 0;
+}
+
+main > .section.tb-space-md {
+  padding: var(--space-md) 0;
+}
+
+main > .section.space {
+  padding: 20px 0;
+}
+
+main .section.article:not(.social-actions-container) .default-content-wrapper > :is(h2, h3, h4):first-child {
+  margin: 0;
+}
+
+main .section.title-t-space:not(.social-actions-container) .default-content-wrapper:first-child > :is(h2, h3, h4):first-child {
+  padding-top: 20px;
+}
+
+main .section.title-t-space-md:not(.social-actions-container) .default-content-wrapper:first-child > :is(h2, h3, h4):first-child {
+  padding-top: var(--space-md);
+}
+
+main .section.title-tb-space-md .default-content-wrapper:first-child > :is(h2, h3, h4):first-child {
+  padding: var(--space-md) 0;
+}
+
+main .section.title-b-space .default-content-wrapper:first-child > :is(h2, h3, h4):first-child {
+  padding-bottom: 20px;
+}
+
+main .section.title-b-space-md .default-content-wrapper:first-child > :is(h2, h3, h4):first-child {
+  padding-bottom: var(--space-md);
+}
+
+/* intro titles without top spacing / texts without top gap (the social-actions intro assumes both) */
+main .section.social-actions-container.title-t-0 .default-content-wrapper:has(+ .social-actions-wrapper) {
+  padding-top: 0;
+}
+
+main .section.social-actions-container.article:not(.text-t) .social-actions-wrapper + .default-content-wrapper {
+  margin-top: 0;
+}
+
+/* a 3-column card row in a container without vertical spacing */
+main .section.cards-flush .feature-card-trio {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* text components keep the source's text gap (margins collapse as in the source flow) */
+main .section.article .default-content-wrapper > :is(h2, h3, h4) + :is(p, ul, ol) {
+  margin-top: var(--text-gap);
+}
+
+main .section.article .default-content-wrapper > :is(p, ul, ol) + :is(h2, h3, h4) {
+  margin-top: var(--text-gap);
+}
+
+/* `p-gap`: the source separates these paragraphs with a blank line (spacer paragraphs) */
+main .section.p-gap .default-content-wrapper > :is(p, ul, ol) + p {
+  margin-top: 24px;
+}
+
+main .section.l-gap .default-content-wrapper > p + :is(ul, ol) {
+  margin-top: 24px;
+}
+
+main .section.text-t:not(.social-actions-container) .default-content-wrapper:first-child > :is(p, ul, ol):first-child {
+  margin-top: var(--text-gap);
+}
+
+main .section.text-b .default-content-wrapper:last-child > :is(p, ul, ol):last-child {
+  margin-bottom: var(--text-gap);
+}
+
+main .section.article .default-content-wrapper :is(ul, ol) {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 4px 0 10px 20px;
+}
+
+main .section.article .default-content-wrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (width >= 768px) {
+  main > .section.desktop-tb-space {
+    padding: 20px 0;
+  }
+
+  main > .section.desktop-tb-space-md {
+    padding: 40px 0;
+  }
+
+  main .section.article .default-content-wrapper :is(ul, ol) {
+    padding-bottom: 12px;
+  }
+
+  main > .section.space > div {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}

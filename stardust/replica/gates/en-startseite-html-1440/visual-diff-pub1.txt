@@ -1,0 +1,361 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/en-startseite-html-1440/vdiff-pub1/
+
+build red flags (advisory): 
+  • BLANK RENDER: the build page is hidden/empty (main height 0px, text 0 chars). NOT a pass. The build render is hidden/empty — a load failure or an unsatisfied visibility gate. Fix before trusting any other result.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1608,
+  "textLen": 1985,
+  "images": [
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "120x29",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-home-page-desktop.jpeg",
+    "natural": "1080x183",
+    "rendered": "1440x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "banner-home-page-mobile.jpg",
+    "natural": "475x462",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cvrm-desktop.jpeg",
+    "natural": "1440x489",
+    "rendered": "387x131",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cvrm-mobile.jpg",
+    "natural": "1676x571",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "randi-diseases-desktop.jpeg",
+    "natural": "1440x490",
+    "rendered": "387x132",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "randi-diseases-mobile.jpg",
+    "natural": "1107x377",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "onco-desktop.jpeg",
+    "natural": "1440x492",
+    "rendered": "387x132",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "onco-mobile.jpg",
+    "natural": "1845x632",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "nutzliche-produktinformationen.jpeg",
+    "natural": "431x210",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nutzliche-produktinformationen-mob.jpg",
+    "natural": "360x225",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "astrazeneca-logo.svg",
+    "natural": "82x20",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Welcome to myAstraZeneca!",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your Speciality",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "46px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your Interests",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "46px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our therapy areas",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Useful product information",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-text",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-container",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "cmp-teaser",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "text",
+    "width": 1180,
+    "left": 130
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": true,
+  "mainHeight": 0,
+  "textLen": 0,
+  "images": [
+   {
+    "src": "media_14df11cf47f351dc533eefcfc50bf73e61736853b.svg?width=2000&format=webply&optimize=medium",
+    "natural": "82x20",
+    "rendered": "120x29",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_174a998eed7ccef09fdb6dc6c3ae394667af0fa8b.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1440x245",
+    "rendered": "1440x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_10803a04ba07524258a959c5d93684afde0aa4a7e.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_176aee610cfef69a69a4b59cf4cdf23ca4e030fd3.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1920x653",
+    "rendered": "387x131",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1f5988ffe9ada4d677fd1d714b3d59194c384e3cb.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_16c989ecc1ff386246b64c1006c50b0a858feffa4.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1920x654",
+    "rendered": "387x132",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1399e8247290d60f2183cd46068bfa998f0dc093b.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1fbca5ba44f7f2bcbe0116b5fd4bf3a3fdf9c73e7.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1920x657",
+    "rendered": "387x132",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1e80701b517caf17ec4b7d42008383312e3a7a7e9.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_13845e5e7232d623a794c15bf68b73284be908ae1.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "575x280",
+    "rendered": "575x280",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_19e3b5019c0f7322a8b2152b693901db7b2e6fbf2.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_14df11cf47f351dc533eefcfc50bf73e61736853b.svg?width=2000&format=webply&optimize=medium",
+    "natural": "82x20",
+    "rendered": "165x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Welcome to myAstraZeneca!",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our therapy areas",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Useful product information",
+    "color": "rgb(131, 0, 81)",
+    "fontSize": "36px",
+    "family": "Lexia",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "page-hero-title",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "feature-card-trio",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "product-info-cta-band",
+    "width": 1180,
+    "left": 130
+   },
+   {
+    "sel": "approval-code",
+    "width": 1180,
+    "left": 130
+   }
+  ]
+ }
+}

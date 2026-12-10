@@ -1,0 +1,343 @@
+{
+  "containerMaxWidth": "1180px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1220,
+      "via": "max-width",
+      "selector": "div.cmp-container > div.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1180,
+      "via": "max-width",
+      "selector": "div.root.container > div.cmp-container > div.experiencefragment > div.cmp-experiencefragment.cmp-experiencefragment--Header",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+        "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1154,
+      "via": "fixed",
+      "selector": "div.text.text--b-space-0 > div.cmp-text > p > b",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1128,
+      "via": "fixed",
+      "selector": "div.text.text--b-space-0 > div.cmp-text > p > b",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1096,
+      "via": "fixed",
+      "selector": "div.title.title--color-title-1 > div.cmp-title > h2.cmp-title__text.cmp-title__text--h2 > span",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 994,
+      "via": "fixed",
+      "selector": "div.cmp-experiencefragment.cmp-experiencefragment--Header > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.megaMenu.aem-GridColumn--default--none",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+        "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 968,
+      "via": "fixed",
+      "selector": "#container-adc03f74c6 > div.aem-Grid.aem-Grid--12 > div.megaMenu.aem-GridColumn--default--none",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 880,
+      "via": "fixed",
+      "selector": "div.cmp-experiencefragment.cmp-experiencefragment--footer > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+        "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 836,
+      "via": "fixed",
+      "selector": "#teaser-dfe7a4cf9e > div.cmp-teaser__content > h2.cmp-teaser__title",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 651,
+      "via": "fixed",
+      "selector": "div.tabs.panelcontainer > div.cmp-tabs > div.cmp-tabs__tablist-wrapper > ol.cmp-tabs__tablist",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 577,
+      "via": "max-width",
+      "selector": "div.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__description",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 509,
+      "via": "fixed",
+      "selector": "div.teaser.teaser--text-image > div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__description",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 439,
+      "via": "fixed",
+      "selector": "div.title.title--mobile-center > div.cmp-title > h3.cmp-title__text.cmp-title__text--h3 > span",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+        "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 387,
+      "via": "fixed",
+      "selector": "#container-40bacb47d5 > div.teaser.teaser--image-top-text-bottom",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 315,
+      "via": "fixed",
+      "selector": "div.teaser.teaser--image-top-text-bottom > div.cmp-teaser > div.cmp-teaser__content > h4.cmp-teaser__title",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 292,
+      "via": "fixed",
+      "selector": "#title-be7af99f75 > h3.cmp-title__text.cmp-title__text--h3 > span",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+        "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 250,
+      "via": "fixed",
+      "selector": "#vivo-id-wrap",
+      "pages": [
+        "https://www.myastrazeneca.ch/en/startseite.html",
+        "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+        "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite.html",
+      "section": 0,
+      "selector": "#restyle > div.root.container > div.cmp-container > div.languagenavigation",
+      "px": null
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite.html",
+      "section": 1,
+      "selector": "#restyle > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite.html",
+      "section": 2,
+      "selector": "#restyle > div.root.container > div.cmp-container > div.container.responsivegrid",
+      "px": 1220
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite.html",
+      "section": 3,
+      "selector": "#restyle > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+      "section": 0,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.languagenavigation",
+      "px": null
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+      "section": 1,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+      "section": 2,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.breadcrumb",
+      "px": null
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+      "section": 3,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.container.responsivegrid",
+      "px": 1220
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+      "section": 4,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "section": 0,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.languagenavigation",
+      "px": null
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "section": 1,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "section": 2,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.breadcrumb",
+      "px": null
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "section": 3,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.container.responsivegrid",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "section": 4,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "section": 0,
+      "selector": "#restyle > div.root.container > div.cmp-container > div.languagenavigation",
+      "px": null
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "section": 1,
+      "selector": "#restyle > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "section": 2,
+      "selector": "#restyle > div.root.container > div.cmp-container > div.breadcrumb",
+      "px": null
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "section": 3,
+      "selector": "#restyle > div.root.container > div.cmp-container > div.container.responsivegrid",
+      "px": 1220
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "section": 4,
+      "selector": "#restyle > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+      "section": 0,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.languagenavigation",
+      "px": null
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+      "section": 1,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+      "section": 2,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.container.responsivegrid",
+      "px": 1220
+    },
+    {
+      "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+      "section": 3,
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.experiencefragment",
+      "px": 1180
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-10T06:23:13.217Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.myastrazeneca.ch/en/startseite.html",
+      "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+      "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html"
+    ]
+  }
+}

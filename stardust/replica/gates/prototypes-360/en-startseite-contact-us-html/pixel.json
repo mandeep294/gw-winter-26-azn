@@ -1,0 +1,140 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/en-startseite-contact-us-html/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/en-startseite-contact-us-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1605,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 188,
+  "pct": 0.03,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/en-startseite-contact-us-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 1605,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.03,
+    "differingPixels": 188,
+    "compared": {
+      "width": 360,
+      "height": 1605,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 1605,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.03,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/en-startseite-contact-us-html-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/en-startseite-contact-us-html-proposed.html",
+      "source": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "03523508614f6b2c",
+      "reference": "626c4f5cac0510e3",
+      "archetype": "c1345eb1c3c114de",
+      "captures": "30153a0e8706b90e",
+      "instruments": "0c9445ef5d3256e6",
+      "prototype": "01e6e8095f50eecc",
+      "page content": "59680c01f6b71271"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 28,
+          "controls": 20,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-10T08:00:17.303Z"
+  }
+}

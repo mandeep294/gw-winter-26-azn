@@ -1,0 +1,32 @@
+/* back-to-top — source .container--tb-space > .text.text--right (link colour title-2) */
+.back-to-top {
+  padding: var(--space-sm, 10px) 16px;
+}
+
+.back-to-top .back-to-top-link {
+  margin: var(--text-gap) 0;
+  text-align: right;
+}
+
+.back-to-top p {
+  margin: 0;
+}
+
+.back-to-top a:any-link {
+  color: #d0006f;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+
+.back-to-top a strong {
+  font-family: var(--font-bold);
+  font-weight: 700;
+}
+
+@media (width >= 768px) {
+  .back-to-top {
+    padding: 20px 0;
+  }
+}

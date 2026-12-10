@@ -1,0 +1,51 @@
+/* approval-code — canon .vivo: absolutely placed below the footer */
+.approval-code {
+  position: relative;
+  max-width: var(--content-max);
+  height: 0;
+  margin: 0 auto;
+}
+
+.approval-code .approval-code-text {
+  position: absolute;
+  top: 465px;
+  right: 4px;
+  left: 0;
+  padding: 0 0 40px;
+  text-align: center;
+}
+
+.approval-code .approval-code-text p {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  .approval-code .approval-code-text {
+    top: 300px;
+    right: 0;
+    left: auto;
+    width: max-content;
+    text-align: left;
+  }
+}
+
+/* variant `inline` — the revision id in the content flow, right aligned (listing pages:
+   source .container--fixed.container--tb-space-md > .text.text--right) */
+.approval-code.inline {
+  height: auto;
+  padding: var(--space-md) 16px;
+}
+
+.approval-code.inline .approval-code-text {
+  position: static;
+  width: auto;
+  padding: 0;
+  text-align: right;
+}
+
+@media (width >= 1280px) {
+  .approval-code.inline {
+    padding-right: 0;
+    padding-left: 0;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+  "width": 360,
+  "at": "2026-12-10T07:48:09.719Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-10T07:48:09.719Z",
+    "height": 1605
+  }
+}

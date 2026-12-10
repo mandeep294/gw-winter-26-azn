@@ -1,0 +1,31 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "inter-medium",
+        "createdAt": "2026-12-10T06:50:58.564Z",
+        "reason": "replica: captured source face self-hosted per register R-01 (stardust/current/assets/fonts)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "inter-bold",
+        "createdAt": "2026-12-10T06:50:58.569Z",
+        "reason": "replica: captured source face self-hosted per register R-01 (stardust/current/assets/fonts)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "icomoon",
+        "createdAt": "2026-12-10T06:50:58.574Z",
+        "reason": "replica: captured source face self-hosted per register R-01 (stardust/current/assets/fonts)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-10T07:21:21.070Z"
+      }
+    ]
+  }
+}

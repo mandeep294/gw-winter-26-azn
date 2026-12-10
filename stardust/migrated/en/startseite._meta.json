@@ -1,0 +1,231 @@
+{
+  "slug": "en-startseite-html",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "page-hero",
+    "feature-card-trio",
+    "product-info-cta-band",
+    "approval-code"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "teaser",
+    "container--fixed",
+    "vivo"
+  ],
+  "canonShas": {
+    "header": "d386895a2eaa",
+    "footer": "210a6294ab1f",
+    "css": "1345e1aec92e"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Home | MyAstraZeneca",
+    "description": "The information plattform for healthcare professionals. Discover comprehensive information about our therapy areas and products.",
+    "canonical": "https://www.myastrazeneca.ch/en/startseite.html",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Home | MyAstraZeneca",
+    "description": "The information plattform for healthcare professionals. Discover comprehensive information about our therapy areas and products.",
+    "url": "https://www.myastrazeneca.ch/en/startseite.html"
+  },
+  "migratedAt": "2026-12-10T08:02:38Z",
+  "designSha": "19c6beeb1ca9",
+  "migrationJsonSha": "1aa54e8efa80",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "e54cef208450",
+  "sourceProposedSha": "6fa0747f0533",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 20,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.myastrazeneca.ch/de/startseite.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/fr/startseite.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/it/startseite.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wainzua.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/egpa/zusammenfassung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/asthma/indikation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/symbicort.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence/calquence-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/mibc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/acutecare.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/asthma.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/copd.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/lupus.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/see-the-pattrns/home.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/asthma.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/copd.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/lupus.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "en/startseite.html",
+  "outputPathDefault": null,
+  "sidecar": "en/startseite._meta.json",
+  "driverVersion": "1"
+}

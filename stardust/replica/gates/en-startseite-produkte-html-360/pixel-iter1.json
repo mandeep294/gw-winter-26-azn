@@ -1,0 +1,108 @@
+{
+  "a": "stardust/replica/gates/en-startseite-produkte-html-360/live.png",
+  "b": "stardust/replica/gates/en-startseite-produkte-html-360/build.png",
+  "compared": {
+    "width": 360,
+    "height": 2231,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 459171,
+  "pct": 57.17,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/en-startseite-produkte-html-360/diff-iter1.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 88.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 46.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 92.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 26.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2231,
+      "pct": 1.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 57.17,
+    "differingPixels": 459171,
+    "compared": {
+      "width": 360,
+      "height": 2231,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 88.4,
+        "unaligned": 88.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 46.9,
+        "unaligned": 46.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 92.3,
+        "unaligned": 92.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 26.7,
+        "unaligned": 26.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2231,
+        "pct": 1.7,
+        "unaligned": 1.7
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 57.17,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 57.17% > 10%"
+}

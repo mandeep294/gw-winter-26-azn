@@ -1,0 +1,54 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "brand",
+      "selector": ".footer-brand"
+    },
+    {
+      "part": "links",
+      "selector": ".footer-links"
+    },
+    {
+      "part": "column",
+      "selector": ".footer-links .footer-text",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "logo",
+      "type": "image",
+      "required": true,
+      "description": "/footer section 1",
+      "part": "brand"
+    },
+    {
+      "name": "audience-note",
+      "type": "richtext",
+      "required": true,
+      "part": "brand"
+    },
+    {
+      "name": "columns",
+      "type": "list",
+      "required": true,
+      "description": "/footer sections 2..n, one paragraph per link",
+      "part": "links",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "part": "column"
+        }
+      ]
+    }
+  ]
+}

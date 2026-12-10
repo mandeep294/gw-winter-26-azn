@@ -1,0 +1,749 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract --prep",
+    "writtenAt": "2026-12-10T06:29:34.837Z",
+    "readArtifacts": [
+      "stardust/current/pages/*.json",
+      "stardust/current/pages/*.html",
+      "stardust/current/_computed-styles.json"
+    ]
+  },
+  "modules": [
+    {
+      "id": "candidate-bd26c69",
+      "name": "page-hero",
+      "fingerprint": "teaser--home-hero|h1|img",
+      "kind": "hero-with-image",
+      "confidence": "high",
+      "signals": [
+        "headings: one h1 per page rendered white Lexia 56px over the banner (census)",
+        "class teaser--home-hero on every instance",
+        "sizing.json caps[0] .cmp-teaser__content 1220px"
+      ],
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "subtitle",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "image-desktop",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "image-mobile",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-startseite-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Welcome to myAstraZeneca!"
+        },
+        {
+          "slug": "en-startseite-produkte-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "#container-85cf26a1d3 > div > div > div:nth-of-type(2) > h1",
+          "title": "Our products"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Acute Care"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "#container-58cd07fa2e > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Chronic kidney disease"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "#container-6d2c82e4ca > div > div > div:nth-of-type(2) > h1",
+          "title": "Diabetes"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Heart failure"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Breast cancer"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Ovarian cancer"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "404 Error"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "#container-aa0cbd9faa > div > div > div:nth-of-type(2) > h1",
+          "title": "Liver and gallbladder cancer"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "#container-b73f6c2b6e > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Lung cancer"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Asthma"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-copd-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "#container-1b62b1a24f > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Chronic obstructive pulmonary disease"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+          "selector": "div.teaser.teaser--home-hero",
+          "headingSelector": "div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > h1",
+          "title": "Systemic lupus erythematosus"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-72e792b",
+      "name": "feature-card-trio",
+      "fingerprint": "teaser--image-top-text-bottom.teaser--bgColor-supporting-1|img|h4|p",
+      "kind": "feature-3up",
+      "confidence": "high",
+      "signals": [
+        "headings: h4 Mortality on 10 pages, Incidence/Switzerland/Prevalence on 3+ (cross-page repeats)",
+        "class teaser--image-top-text-bottom teaser--bgColor-supporting-1 ×3 per page",
+        "census radius 8px + #ebefee surface on the card body"
+      ],
+      "slots": [
+        {
+          "name": "cards",
+          "type": "list",
+          "required": true
+        },
+        {
+          "name": "card-image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "card-title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "card-text",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "card-links",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-startseite-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-copd-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 4
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+          "selector": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1",
+          "cards": 3
+        }
+      ],
+      "note": "home uses the same teaser variant for the three therapy-area cards (longer copy + link list); ri/copd uses a title-color-core variant of it",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-92890fd",
+      "name": "media-text-row",
+      "fingerprint": "teaser--text-image|h4 Symptoms|Diagnosis|Treatment",
+      "kind": "media-text-alternating",
+      "confidence": "high",
+      "signals": [
+        "headings: h4 Symptoms (9 pages), Diagnosis (10), Treatment (9)",
+        "class teaser--text-image / teaser--text-image teaser--text-left"
+      ],
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "image-side",
+          "type": "select",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "selector": "div > div > div:nth-of-type(9) > div > div > div > div:nth-of-type(2) > h4",
+          "title": "Symptoms"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "selector": "#teaser-9a2d46df5f > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "selector": "div > div > div:nth-of-type(11) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Treatment"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "selector": "#teaser-d38aa06f6d > div:nth-of-type(2) > h4",
+          "title": "Symptoms"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "selector": "#teaser-74fb1f04e7 > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "selector": "#container-58cd07fa2e > div > div:nth-of-type(6) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Treatment"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "selector": "#container-f13da80e34 > div > div > div:nth-of-type(2) > h4",
+          "title": "Symptoms"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "selector": "div > div > div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "selector": "#container-04afbe96af > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Treatment"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "selector": "div > div > div:nth-of-type(4) > div > div > div > div:nth-of-type(2) > h4",
+          "title": "Symptoms of heart failure"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "selector": "#teaser-8b0dbb8f5f > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "selector": "div > div > div:nth-of-type(6) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Treatment"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "selector": "#teaser-06ea12ee1b > div:nth-of-type(2) > h4",
+          "title": "Symptoms"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "selector": "#container-acfc3bdeb0 > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "selector": "div > div > div:nth-of-type(6) > div > div > div > div:nth-of-type(2) > h4",
+          "title": "Treatment"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "selector": "#teaser-b21f9e53e2 > div:nth-of-type(2) > h4",
+          "title": "Symptoms"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "selector": "div > div > div:nth-of-type(5) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "selector": "div > div > div:nth-of-type(6) > div > div > div > div:nth-of-type(2) > h4",
+          "title": "Treatment"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "div > div > div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > h4",
+          "title": "Symptoms"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "div > div > div:nth-of-type(6) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "#teaser-e7bffce93b > div:nth-of-type(2) > h4",
+          "title": "Treatment of liver cancer"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "div:nth-of-type(4) > div > div > div:nth-of-type(8) > div > div:nth-of-type(1) > div > h4",
+          "title": "Treatment of gallbladder cancer"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "selector": "#container-b73f6c2b6e > div > div:nth-of-type(4) > div > div > div > div:nth-of-type(2) > h4",
+          "title": "Symptoms"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "selector": "#teaser-a0af8bc1be > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "selector": "#teaser-f69b76ec94 > div:nth-of-type(2) > h4",
+          "title": "Treatment"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+          "selector": "div > div > div:nth-of-type(4) > div > div > div > div:nth-of-type(2) > h4",
+          "title": "Symptoms"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+          "selector": "div > div > div:nth-of-type(5) > div > div > div > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+          "selector": "#teaser-0cdf2d8b92 > div:nth-of-type(2) > h4",
+          "title": "Treatment"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+          "selector": "div > div > div:nth-of-type(4) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Symptoms"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+          "selector": "div > div > div:nth-of-type(5) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Diagnosis"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+          "selector": "div > div > div:nth-of-type(6) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > h4",
+          "title": "Treatment"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-1738247",
+      "name": "product-info-cta-band",
+      "fingerprint": "h3 Useful product information|cta Discover now",
+      "kind": "cta-band",
+      "confidence": "high",
+      "signals": [
+        "headings: \"Useful product information\" on 11 pages",
+        "ctas: \"Discover now\" on 11 pages"
+      ],
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": true
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-startseite-html",
+          "selector": "#container-79e28dc6ab > div:nth-of-type(4) > div > div > div > h3",
+          "headingLevel": "h3"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "selector": "div:nth-of-type(4) > div > div > div:nth-of-type(14) > div > div > div > h3",
+          "headingLevel": "h3"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "selector": "#title-9b5e72ffab > h3",
+          "headingLevel": "h3"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "selector": "div:nth-of-type(4) > div > div > div:nth-of-type(8) > div > div > div > h3",
+          "headingLevel": "h3"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "selector": "div:nth-of-type(4) > div > div > div:nth-of-type(8) > div > div > div > h3",
+          "headingLevel": "h3"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "selector": "#title-0b1f4efd44 > h3",
+          "headingLevel": "h3"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "#container-20c8da8ee8 > div > div > h3",
+          "headingLevel": "h3"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "selector": "#container-b73f6c2b6e > div > div:nth-of-type(8) > div > div > div > h3",
+          "headingLevel": "h3"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+          "selector": "div:nth-of-type(4) > div > div > div:nth-of-type(8) > div > div > div > h3",
+          "headingLevel": "h3"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-copd-html",
+          "selector": "#container-30bf57bbfa > div:nth-of-type(1) > div > h2",
+          "headingLevel": "h2"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+          "selector": "#title-51d4d04c27 > h3",
+          "headingLevel": "h3"
+        }
+      ],
+      "note": "home variant carries an image (teaser--text-image); article variant is text-only (teaser--text-left); ri/copd uses h2",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-5de5354",
+      "name": "references",
+      "fingerprint": "text--small|References:",
+      "kind": "footnote-list",
+      "confidence": "medium",
+      "signals": [
+        "substring \"References\" in rendered DOM (signal 6)",
+        "class text text--small"
+      ],
+      "slots": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-copd-html",
+          "selector": "div.text.text--small"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+          "selector": "div.text.text--small"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-4bab0d9",
+      "name": "social-actions",
+      "fingerprint": "socialFeatures|heart|star|share",
+      "kind": "toolbar",
+      "confidence": "medium",
+      "signals": [
+        "media: social-sharing/mail.svg on 12 pages",
+        "icon glyphs fa-heart / fa-star-full / fa-share2 (census iconFont, 24 each)"
+      ],
+      "slots": [
+        {
+          "name": "share-url",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-startseite-contact-us-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-produkte-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-copd-html",
+          "selector": "div.socialFeatures"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+          "selector": "div.socialFeatures"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-c2c9430",
+      "name": "approval-code",
+      "fingerprint": "cmp-text|CH-nnnnn|Revision date",
+      "kind": "compliance-line",
+      "confidence": "medium",
+      "signals": [
+        "body text matches /CH-\\d{4,5}/ on 13 pages (signal 6: text corroboration)"
+      ],
+      "slots": [
+        {
+          "name": "code",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "revision-date",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-startseite-html",
+          "selector": "div.cmp-text",
+          "text": "Revision date 05/2026 CH-12812"
+        },
+        {
+          "slug": "en-startseite-produkte-html",
+          "selector": "div.cmp-text",
+          "text": "Revision date 05/2026 CH-12812"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+          "selector": "div.cmp-text",
+          "text": "CH-9812-Revision date 05/2024"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+          "selector": "div.cmp-text",
+          "text": "CH-12901 Revision date 05/2026"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+          "selector": "div.cmp-text",
+          "text": "CH-12953-Revision date 06/2026"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+          "selector": "div.cmp-text",
+          "text": "CH-12946-Revision date 06/2026"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+          "selector": "div.cmp-text",
+          "text": "CH-12902 05/2026"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+          "selector": "div.cmp-text",
+          "text": "CH-12868 Revision date 06/2026"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+          "selector": "div.cmp-text",
+          "text": "CH-13077 -Revision date 07/2026"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+          "selector": "div.cmp-text",
+          "text": "CH-12843-Revision date 06/2026"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+          "selector": "div.cmp-text",
+          "text": "CH-12797 Revision date 05/2026"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-copd-html",
+          "selector": "div.cmp-text",
+          "text": "CH-12804 05/2026"
+        },
+        {
+          "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+          "selector": "div.cmp-text",
+          "text": "CH-12949-Revision date 06/2026"
+        }
+      ],
+      "status": "candidate"
+    }
+  ]
+}

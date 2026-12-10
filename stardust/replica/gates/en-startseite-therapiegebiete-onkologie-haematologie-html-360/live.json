@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+  "width": 360,
+  "at": "2026-12-10T07:39:59.643Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-10T07:39:59.643Z",
+    "height": 1113
+  }
+}

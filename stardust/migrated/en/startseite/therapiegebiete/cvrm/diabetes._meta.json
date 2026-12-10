@@ -1,0 +1,197 @@
+{
+  "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+  "type": "article",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "page-hero",
+    "social-actions",
+    "feature-card-trio",
+    "media-text-row",
+    "references",
+    "product-info-cta-band",
+    "approval-code"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "teaser",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "container--fixed",
+    "vivo"
+  ],
+  "canonShas": {
+    "header": "c4c9806fe55a",
+    "footer": "02bdb48985ea",
+    "css": "1345e1aec92e"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Diabetes",
+    "description": "Here you will find information about our therapy area diabetes.",
+    "canonical": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Diabetes",
+    "description": "Here you will find information about our therapy area diabetes.",
+    "mainEntityOfPage": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html"
+  },
+  "migratedAt": "2026-12-10T08:02:38Z",
+  "designSha": "19c6beeb1ca9",
+  "migrationJsonSha": "1aa54e8efa80",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "4c9b12be5d39",
+  "sourceProposedSha": "c5e8c4015f5b",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 24,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.myastrazeneca.ch/fr/startseite/therapiegebiete/cvrm/diabetes.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/it/startseite/therapiegebiete/cvrm/diabetes.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wainzua.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/egpa/zusammenfassung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/asthma/indikation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/symbicort.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence/calquence-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/mibc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/acutecare.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/asthma.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/copd.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/lupus.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/startseite/therapiegebiete/cvrm/diabetes.html",
+  "outputPathDefault": null,
+  "sidecar": "en/startseite/therapiegebiete/cvrm/diabetes._meta.json",
+  "driverVersion": "1"
+}

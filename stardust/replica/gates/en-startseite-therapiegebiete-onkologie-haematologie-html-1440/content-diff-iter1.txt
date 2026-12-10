@@ -1,0 +1,200 @@
+
+Content diff @ 1440px (profile "generic", roots: .root > .cmp-container > .container.responsivegrid, header, footer)
+root ".root > .cmp-container > .container.responsivegrid"
+  source: 8 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 6 body; 2 img
+  build: 8 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 6 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 6 / build 6
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 105 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 59 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 4; icons: source 0 / build 59
+root "footer"
+  source: 1 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 1 body; 0 img
+  build: 8 text nodes — 0 headings, 0 eyebrows, 7 CTAs, 1 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 8
+  attributes (placeholder/aria-label/title): source 1 / build 0; icons: source 2 / build 0
+
+Findings: 180 (1 structural 🔴)
+Tiers: looks-same 🔴 1 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 179
+  🔴 MISSING PLACEHOLDER [footer]: source <input> placeholder="Suchbegriff eingeben" has no build <input> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟠 EXTRA [header]: build cta "Forxiga® (Dapagliflozin)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Forxiga® (Dapagliflozin)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Forxiga® (Dapagliflozin)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Xigduo® (Dapagliflozin/Metformin HCI)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wainzua® (Eplontersen)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lokelma® (Sodium zirconium cyclosilicate)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Trixeo® (Formoterol/Glycopyrronium/Budesonid)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fasenra® (Benralizumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Saphnelo® (Anifrolumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fasenra® (Benralizumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Symbicort® (Budesonid/Formoterol)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tezspire® (Tezepelumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lynparza® (Olaparib)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Enhertu® (Trastuzumab Deruxtecan)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Truqap® (Capivasertib)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Calquence® (Acalabrutinib)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Imfinzi® (Durvalumab) + Imjudo® (Tremelimumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tagrisso® (Osimertinib)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Enhertu® (Trastuzumab Deruxtecan)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Imfinzi® (Durvalumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Enhertu® (Trastuzumab Deruxtecan)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Imfinzi® (Durvalumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tagrisso® (Osimertinib)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lynparza® (Olaparib)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Imfinzi® (Durvalumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lynparza® (Olaparib)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Imfinzi® (Durvalumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lynparza® (Olaparib)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Imfinzi® (Durvalumab)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Enhertu® (Trastuzumab Deruxtecan)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Enhertu® (Trastuzumab Deruxtecan)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Alle Arzneimittel anzeigen" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Akutversorgung" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nierenkrankheit (CKD)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Diabetes" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Herzinsuffizienz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Asthma" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Chronisch obstruktive Lungenerkrankung" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Systemischer Lupus erythematodes (SLE)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Leber- und Gallenblasenkrebs" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ovarialkarzinom" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hämatologie" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lungenkrebs" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Brustkrebs" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kontaktieren Sie uns" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Anmelden" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Cookie Regelung" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Kontakt" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Datenschutzbestimmung" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Nutzungsbedingung" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Nebenwirkungsmeldung" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Qualitätsmangel melden" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Medizinische Anfragen" has no source source — Unexpected node with no source.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Unsere Arzneimittel" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Herz, Niere & Stoffwechsel" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Herzinsuffizienz" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Nierenkrankheit (CKD)" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Typ‑2‑Diabetes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Amyloidose" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Hyperkaliämie" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Atemwege & Immunologie" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Chronisch obstruktive Lungenerkrankung" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Eosinophile Granulomatose mit Polyangiitis (EGPA" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Systemischer Lupus erythematodes (SLE)" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Asthma" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Onkologie & Hämatologie" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Mammakarzinom" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Hämatologie" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Leberkarzinom" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Biliäres Karzinom" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Lungenkarzinom" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Ovarialkarzinom" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Endometriumkarzinom" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Prostatakarzinom" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Muskelinvasives Harnblasenkarzinom" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Pankreaskarzinom" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Adenokarzinom des Magens oder des gastroösophage" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Tumoragnostisch" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Therapiegebiete" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Herz, Niere & Stoffwechsel" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Atemwege & Immunologie" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Onkologie" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Suchbegriff eingeben" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="primary" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Mobile Navigation Menu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Suchbegriff eingeben" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="Suchbegriff eingeben" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F078 (icomoon, 14×14) at "unsere arzneimittel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "herz, niere & stoffwechsel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "herzinsuffizienz" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "nierenkrankheit (ckd)" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "typ‑2‑diabetes" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "amyloidose" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "hyperkaliämie" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "atemwege & immunologie" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "chronisch obstruktive lungenerkrankung" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "eosinophile granulomatose mit polyangiit" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "systemischer lupus erythematodes (sle)" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "asthma" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "onkologie & hämatologie" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "mammakarzinom" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "hämatologie" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "leberkarzinom" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "biliäres karzinom" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "lungenkarzinom" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "ovarialkarzinom" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "endometriumkarzinom" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "prostatakarzinom" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "muskelinvasives harnblasenkarzinom" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "pankreaskarzinom" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "adenokarzinom des magens oder des gastro" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "tumoragnostisch" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F078 (icomoon, 14×14) at "therapiegebiete" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "herz, niere & stoffwechsel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "atemwege & immunologie" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F053 (icomoon, 0×0) at "back" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F054 (icomoon, 0×0) at "onkologie" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F002 (icomoon, 41×18) at "suchbegriff eingeben" has no source source. Build-only icon — confirm it is intended.
+  🟡 MISSING BODY [footer]: source body "Suchbegriff eingeben"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [footer]: build body "Diese Inhalte sind ausschliesslich für medizinis" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 MISSING ICON [footer]: source icon-font glyph U+F002 (icomoon, 41×18) at "suchbegriff eingeben" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [footer]: source icon-font glyph U+F00D (icomoon, 0×0) at "suchbegriff eingeben" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.

@@ -1,0 +1,327 @@
+{
+  "slug": "en-startseite-produkte-html",
+  "type": "listing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "breadcrumb",
+    "page-hero",
+    "social-actions",
+    "product-tabs",
+    "product-cards",
+    "approval-code"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "teaser",
+    "listing-body",
+    "container--fixed"
+  ],
+  "canonShas": {
+    "header": "afb6f5389724",
+    "footer": "1a87182c4d42",
+    "css": "1345e1aec92e"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Overview of Medical Products – Therapeutic Areas",
+    "description": "Find comprehensive details about medical products, innovative therapies, and supporting resources for healthcare professionals.",
+    "canonical": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Overview of Medical Products – Therapeutic Areas",
+    "description": "Find comprehensive details about medical products, innovative therapies, and supporting resources for healthcare professionals.",
+    "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html"
+  },
+  "migratedAt": "2026-12-10T08:02:38Z",
+  "designSha": "19c6beeb1ca9",
+  "migrationJsonSha": "1aa54e8efa80",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "6bc18428e655",
+  "sourceProposedSha": "c3dbd7abeb04",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "verbatim strings from the prototype/capture; gate content probe MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "pixel-gate-1440": "0.06%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-1440/summary.md) [prototype regime]",
+    "pixel-gate-360": "0.02%, height delta 0px, clipped 2, content n/a (stardust/replica/gates/prototypes-360/summary.md) [prototype regime]",
+    "content-count": "content-diff: 172 (0 structural 🔴) — looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 1 (owner 1, auto 0) · advisory 172 (lst-1440-iter5.log)",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /en/startseite/produkte)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "module-mapping",
+      "source": "band teaser (teaser--home-hero teaser--text-center)",
+      "target": "page-hero (band) variant",
+      "reason": "same composition as the hero (dimmed image, overlaid centred title + CTA); plan listed product-info-cta-band, whose text-beside-image layout does not match"
+    }
+  ],
+  "assetsBundled": 40,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.myastrazeneca.ch/fr/startseite/produkte.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/it/startseite/produkte.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/wainzua.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/egpa/zusammenfassung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra/asthma/indikation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/symbicort.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence/calquence-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/mibc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/acutecare.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/asthma.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/copd.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/ri/lupus.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/hematology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/produkte.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fasenra.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/de/startseite/produkte/fasenra.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/de/startseite/produkte/trixeo/uberblick.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/calquence.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/produkte/calquence/calquence-overview.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/IMFINZI.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/IMFINZI.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/IMFINZI.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/produkte/IMFINZI",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/imfinzi/uhcc.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/produkte/imfinzi/uhcc",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/LYNPARZA.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/produkte/LYNPARZA",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/tagrisso.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/produkte/tagrisso",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/startseite/produkte/truqap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/produkte/truqap",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/startseite/produkte.html",
+  "outputPathDefault": null,
+  "sidecar": "en/startseite/produkte._meta.json",
+  "driverVersion": "1"
+}

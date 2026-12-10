@@ -1,0 +1,5952 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T11:17:44.843Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+  "at": "2026-12-10T11:17:44.785Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4433,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1283,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-05c981a58a > a.cmp-image__link",
+    "x": 130,
+    "y": 59,
+    "w": 120,
+    "h": 17,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-05c981a58a > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.cmp-megamenu__item.cmp-megamenu__item--level-0 > div.cmp-megamenu__content > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 130,
+    "y": 91,
+    "w": 41,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 201,
+    "y": 91,
+    "w": 94,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 325,
+    "y": 91,
+    "w": 65,
+    "h": 17,
+    "text": "oncology",
+    "href": "/en/startseite/therapiegebiete/onkologie.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item.cmp-breadcrumb__item--active > span.cmp-breadcrumb--current-pagelink",
+    "x": 419,
+    "y": 91,
+    "w": 172,
+    "h": 17,
+    "text": "Liver & Gallbladder Cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-e118857623 > img.cmp-image__image.cmp-image--desktop",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 284,
+    "text": "liver-cancer-banner",
+    "file": "liver-cancer-banner"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-e118857623 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 130,
+    "y": 226,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "liver and gallbladder cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 130,
+    "y": 226,
+    "w": 1180,
+    "h": 60,
+    "text": "Liver and gallbladder cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-12e81e70fd > h2.cmp-title__text.cmp-title__text--h2",
+    "x": 130,
+    "y": 510,
+    "w": 1180,
+    "h": 50,
+    "level": 2,
+    "text": "information on hepatocellular and biliary carcinoma"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-12e81e70fd > h2.cmp-title__text.cmp-title__text--h2 > span",
+    "x": 130,
+    "y": 507,
+    "w": 1080,
+    "h": 56,
+    "text": "Information on hepatocellular and biliary carcinoma"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-7e464bb540 > p",
+    "x": 130,
+    "y": 576,
+    "w": 1180,
+    "h": 72,
+    "text": "Primary liver cancer is a hepatocellular carcinoma in 75-85% of cases. In 2022, "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-7e464bb540 > p",
+    "x": 130,
+    "y": 648,
+    "w": 1180,
+    "h": 96,
+    "text": "In Switzerland, around 1000 people are diagnosed with liver cancer every year an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ul > li > b",
+    "x": 150,
+    "y": 766,
+    "w": 579,
+    "h": 20,
+    "text": "Liver cancer is the 6th most common cause of cancer deaths Switzerland"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ul > li > b",
+    "x": 150,
+    "y": 790,
+    "w": 554,
+    "h": 20,
+    "text": "Only 26% of patients in Switzerland survive for 5 years after diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ul > li > b",
+    "x": 150,
+    "y": 814,
+    "w": 998,
+    "h": 20,
+    "text": "Excessive alcohol consumption is the most common cause of HCC and is responsible"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-488eeadf4e > p",
+    "x": 130,
+    "y": 848,
+    "w": 1180,
+    "h": 72,
+    "text": "Biliary carcinomas include cancers of the bile ducts as well as gallbladder canc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-488eeadf4e > p",
+    "x": 130,
+    "y": 920,
+    "w": 1180,
+    "h": 96,
+    "text": "Little is known about the risk factors for cancer of the gallbladder and bile du"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-d3b76b6575 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 1056,
+    "w": 387,
+    "h": 156,
+    "text": "mortality-gallbladder-cancer",
+    "file": "mortality-gallbladder-cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-d3b76b6575 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 270,
+    "y": 1237,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 270,
+    "y": 1237,
+    "w": 107,
+    "h": 34,
+    "text": "Mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 154,
+    "y": 1287,
+    "w": 339,
+    "h": 48,
+    "text": "In 2022, 89,000 people worldwide died from gallbladder cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-539c7dec51 > img.cmp-image__image.cmp-image--desktop",
+    "x": 527,
+    "y": 1056,
+    "w": 387,
+    "h": 156,
+    "text": "survival-odds-gallbladder-cancer",
+    "file": "survival-odds-gallbladder-cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-539c7dec51 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 639,
+    "y": 1237,
+    "w": 161,
+    "h": 34,
+    "level": 4,
+    "text": "survival odds"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 639,
+    "y": 1237,
+    "w": 161,
+    "h": 34,
+    "text": "Survival odds"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 551,
+    "y": 1287,
+    "w": 339,
+    "h": 48,
+    "text": "Only 1 in 4 patients survive for 5 years after diagnosis"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-99c62eaa75 > img.cmp-image__image.cmp-image--desktop",
+    "x": 923,
+    "y": 1056,
+    "w": 387,
+    "h": 156,
+    "text": "cause-gallbladder-cancer",
+    "file": "cause-gallbladder-cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-99c62eaa75 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 1080,
+    "y": 1237,
+    "w": 74,
+    "h": 34,
+    "level": 4,
+    "text": "cause"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 1080,
+    "y": 1237,
+    "w": 74,
+    "h": 34,
+    "text": "Cause"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 947,
+    "y": 1287,
+    "w": 339,
+    "h": 48,
+    "text": "70-90% of patients with gallbladder cancer have a history of gallstones"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-316434a325 > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 1439,
+    "w": 575,
+    "h": 280,
+    "text": "symptoms-of-liver-cancer",
+    "file": "symptoms-of-liver-cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-316434a325 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 1439,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 1439,
+    "w": 126,
+    "h": 34,
+    "text": "Symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1489,
+    "w": 575,
+    "h": 96,
+    "text": "Due to the late onset of symptoms and their non-specific nature, liver cancer is"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1585,
+    "w": 575,
+    "h": 24,
+    "text": "Symptoms that may indicate liver cancer include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1613,
+    "w": 555,
+    "h": 24,
+    "text": "Pain on palpation in the right or middle upper abdomen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1637,
+    "w": 555,
+    "h": 24,
+    "text": "Nausea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1661,
+    "w": 555,
+    "h": 24,
+    "text": "Loss of appetite"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1685,
+    "w": 555,
+    "h": 24,
+    "text": "Feeling of weakness, reduced physical performance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1709,
+    "w": 555,
+    "h": 24,
+    "text": "Elevated temperature without a recognisable cause"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1733,
+    "w": 555,
+    "h": 24,
+    "text": "Unexplained weight loss"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1757,
+    "w": 555,
+    "h": 24,
+    "text": "Palpable swelling under the right costal arch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1781,
+    "w": 555,
+    "h": 24,
+    "text": "Jaundice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1817,
+    "w": 575,
+    "h": 72,
+    "text": "As bile duct cancer and gallbladder cancer do not cause any or only non-specific"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1889,
+    "w": 575,
+    "h": 24,
+    "text": "Constitutional symptoms can include the following:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1917,
+    "w": 555,
+    "h": 24,
+    "text": "Fatigue"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1941,
+    "w": 555,
+    "h": 24,
+    "text": "Anorexia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1965,
+    "w": 555,
+    "h": 24,
+    "text": "Vomiting, nausea, inappetence"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1989,
+    "w": 555,
+    "h": 24,
+    "text": "Weight loss"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2013,
+    "w": 555,
+    "h": 24,
+    "text": "Pain in the upper abdomen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2037,
+    "w": 555,
+    "h": 24,
+    "text": "Night sweats"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2073,
+    "w": 575,
+    "h": 24,
+    "text": "Obstruction of the bile ducts can also cause the following symptoms:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2101,
+    "w": 555,
+    "h": 24,
+    "text": "Yellowing of the skin and conjunctiva (jaundice, icterus)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2125,
+    "w": 555,
+    "h": 24,
+    "text": "Dark urine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2149,
+    "w": 555,
+    "h": 24,
+    "text": "Light-coloured stools"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2173,
+    "w": 555,
+    "h": 24,
+    "text": "Itching"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2197,
+    "w": 555,
+    "h": 24,
+    "text": "Upper abdominal pain on right side"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-d453019307 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 2293,
+    "w": 575,
+    "h": 280,
+    "text": "diagnosis-of-liver-cancer",
+    "file": "diagnosis-of-liver-cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-d453019307 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 735,
+    "y": 2293,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 735,
+    "y": 2293,
+    "w": 119,
+    "h": 34,
+    "text": "Diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 2343,
+    "w": 575,
+    "h": 120,
+    "text": "Various imaging procedures can be used to investigate suspected liver cancer, wh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 2463,
+    "w": 575,
+    "h": 120,
+    "text": "If liver cancer is suspected, the tumour can be diagnosed using contrast-enhance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-e33b5b7229 > p",
+    "x": 130,
+    "y": 2583,
+    "w": 1180,
+    "h": 48,
+    "text": "Ultrasound is often used for the initial assessment of suspected biliary carcino"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-e7bffce93b > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 2671,
+    "w": 575,
+    "h": 280,
+    "text": "treatment-of-liver-cancer",
+    "file": "treatment-of-liver-cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-e7bffce93b > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 2671,
+    "w": 294,
+    "h": 34,
+    "level": 4,
+    "text": "treatment of liver cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 2671,
+    "w": 294,
+    "h": 34,
+    "text": "Treatment of liver cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2721,
+    "w": 575,
+    "h": 96,
+    "text": "The treatment of liver cancer depends on the location, size and spread of the tu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2817,
+    "w": 575,
+    "h": 72,
+    "text": "At the advanced stage, various local and systemic treatment options are availabl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2889,
+    "w": 575,
+    "h": 48,
+    "text": "In addition, high-precision radiotherapy can be considered if other local treatm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--t-space-0 > div#text-3f291d8cb4 > p",
+    "x": 130,
+    "y": 2951,
+    "w": 1180,
+    "h": 48,
+    "text": "For patients with metastasised or locally advanced, not resectable hepatocellula"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--t-space-0 > div#text-3f291d8cb4 > p",
+    "x": 130,
+    "y": 2999,
+    "w": 1180,
+    "h": 48,
+    "text": "Due to the complex treatment options and the rarity of the diseases, recommendat"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--b-space > div#title-74632aee09 > h4.cmp-title__text.cmp-title__text--h4",
+    "x": 130,
+    "y": 3083,
+    "w": 1180,
+    "h": 34,
+    "level": 4,
+    "text": "treatment of gallbladder cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-74632aee09 > h4.cmp-title__text.cmp-title__text--h4 > span",
+    "x": 130,
+    "y": 3084,
+    "w": 375,
+    "h": 32,
+    "text": "Treatment of gallbladder cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--t-space-0 > div#text-9f691da48d > p",
+    "x": 130,
+    "y": 3137,
+    "w": 1180,
+    "h": 72,
+    "text": "Surgery is often no longer possible at the advanced stage, but various local and"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-cc16379aa1 > p",
+    "x": 130,
+    "y": 3225,
+    "w": 1180,
+    "h": 20,
+    "text": "computed tomography; hepatocellular carcinoma; magnetic resonance imaging."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-4e44a03ed8 > p > b",
+    "x": 130,
+    "y": 3263,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3301,
+    "w": 1160,
+    "h": 20,
+    "text": "Bray F, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3321,
+    "w": 1160,
+    "h": 40,
+    "text": "Cancer in Switzerland: key figures; Swiss Cancer League, last revised in Decembe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 3323,
+    "w": 936,
+    "h": 35,
+    "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee",
+    "href": "/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3361,
+    "w": 1160,
+    "h": 40,
+    "text": "2021 Swiss Cancer Report, Federal Office of Public Health, published on 14/10/20"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 915,
+    "y": 3363,
+    "w": 266,
+    "h": 15,
+    "text": "https://www.bfs.admin.ch/asset/de/19305696",
+    "href": "/asset/de/19305696"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3401,
+    "w": 1160,
+    "h": 20,
+    "text": "Testino G, et al. Alcohol and hepatocellular carcinoma: a review and a point of "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3421,
+    "w": 1160,
+    "h": 20,
+    "text": "Valle JW, et al. Biliary tract cancer. Lancet. 2021 Jan 30;397(10272):428-444."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3441,
+    "w": 1160,
+    "h": 20,
+    "text": "University Hospital Zurich, diseases and therapies. Liver cancer. Available onli"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 630,
+    "y": 3443,
+    "w": 240,
+    "h": 15,
+    "text": "https://www.usz.ch/krankheit/leberkrebs/",
+    "href": "/krankheit/leberkrebs/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3461,
+    "w": 1160,
+    "h": 20,
+    "text": "Pathomjaruwat T, et al. Symptoms and symptom clusters in patients with hepatocel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3481,
+    "w": 1160,
+    "h": 40,
+    "text": "Krebsliga Switzerland. Gallbladder cancer and bile duct cancer (biliary cancer)."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 715,
+    "y": 3483,
+    "w": 496,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkreb",
+    "href": "/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkrebs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3521,
+    "w": 1160,
+    "h": 20,
+    "text": "Krebsliga Switzerland. Liver Cancer. Available online at: . Last accessed on: 07"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 469,
+    "y": 3523,
+    "w": 352,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs",
+    "href": "/ueber-krebs/krebsarten/leberkrebs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3541,
+    "w": 1160,
+    "h": 20,
+    "text": "Wie werde ich behandelt, wenn der Tumor nicht entfernt werden kann?. Available o"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 673,
+    "y": 3543,
+    "w": 406,
+    "h": 15,
+    "text": "wie werde ich behandelt, wenn der tumor nicht entfernt werden kann?",
+    "href": "/ueber-krebs/krebsarten/leberkrebs/wie-werde-ich-behandelt-wenn-der-tumor-nicht-entfernt-werden-kann/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3561,
+    "w": 1160,
+    "h": 20,
+    "text": "Living Guideline: Hepatocellular Carcinoma, v1.0 April 2025."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 3563,
+    "w": 35,
+    "h": 15,
+    "text": "esmo",
+    "href": "/guidelines/living-guidelines/esmo-living-guideline-hepatocellular-carcinoma"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-e189c50d94 > ol > li",
+    "x": 150,
+    "y": 3581,
+    "w": 1160,
+    "h": 20,
+    "text": "Vogel A, Ducreux M. ESMO Clinical Practice Guideline interim update on the manag"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--mobile-center > div#title-b87306c530 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 3669,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-b87306c530 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 3667,
+    "w": 439,
+    "h": 43,
+    "text": "Useful product information"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-c556418664 > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 3749,
+    "w": 575,
+    "h": 280,
+    "text": "nützliche produktinformationen",
+    "file": "nutzliche-produktinformationen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 3749,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 130,
+    "y": 3987,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#vivo-id-wrap > p",
+    "x": 1052,
+    "y": 4369,
+    "w": 258,
+    "h": 24,
+    "text": "CH-13077 -Revision date 07/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-af2899e61c > a.cmp-image__link",
+    "x": 130,
+    "y": 4134,
+    "w": 165,
+    "h": 20,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-af2899e61c > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 4110,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-64c18f9b11 > p",
+    "x": 130,
+    "y": 4166,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a.CookieReportsLink",
+    "x": 571,
+    "y": 4112,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 4160,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 4208,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 4256,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 4112,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 4160,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 4208,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 172,
+    "controls": 26,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/leberkrebs",
+  "at": "2026-12-10T11:17:42.029Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4417,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "text": "our medicines"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "label": "trigger",
+    "value": "our medicines",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "text": "therapeutic areas"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "label": "trigger",
+    "value": "therapeutic areas",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "enter search term"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "enter search term",
+    "value": "enter search term",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 315,
+    "y": 91,
+    "w": 61,
+    "h": 17,
+    "text": "oncology",
+    "href": "/en/startseite/therapiegebiete/onkologie.html"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 405,
+    "y": 86,
+    "w": 172,
+    "h": 28,
+    "label": "current",
+    "value": "liver & gallbladder cancer",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 405,
+    "y": 86,
+    "w": 172,
+    "h": 28,
+    "text": "Liver & Gallbladder Cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 284,
+    "text": "liver-cancer-banner",
+    "file": "media_123db755a1d1a280da46103b49e9346e11"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#liver-and-gallbladder-cancer",
+    "x": 130,
+    "y": 226,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "liver and gallbladder cancer"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-like > div.social-actions-button",
+    "x": 1162,
+    "y": 418,
+    "w": 36,
+    "h": 32,
+    "text": "like"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-share > div.social-actions-button",
+    "x": 1254,
+    "y": 418,
+    "w": 36,
+    "h": 32,
+    "text": "share"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-save > div.social-actions-button",
+    "x": 1208,
+    "y": 418,
+    "w": 36,
+    "h": 32,
+    "text": "save"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > h2#information-on-hepatocellular-and-biliary-carcinoma",
+    "x": 130,
+    "y": 470,
+    "w": 1180,
+    "h": 90,
+    "level": 2,
+    "text": "information on hepatocellular and biliary carcinoma"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 576,
+    "w": 1180,
+    "h": 72,
+    "text": "Primary liver cancer is a hepatocellular carcinoma in 75-85% of cases. In 2022, "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 648,
+    "w": 1180,
+    "h": 96,
+    "text": "In Switzerland, around 1000 people are diagnosed with liver cancer every year an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > strong",
+    "x": 150,
+    "y": 750,
+    "w": 579,
+    "h": 20,
+    "text": "Liver cancer is the 6th most common cause of cancer deaths Switzerland"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > strong",
+    "x": 150,
+    "y": 774,
+    "w": 554,
+    "h": 20,
+    "text": "Only 26% of patients in Switzerland survive for 5 years after diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > strong",
+    "x": 150,
+    "y": 798,
+    "w": 998,
+    "h": 20,
+    "text": "Excessive alcohol consumption is the most common cause of HCC and is responsible"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 832,
+    "w": 1180,
+    "h": 72,
+    "text": "Biliary carcinomas include cancers of the bile ducts as well as gallbladder canc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 904,
+    "w": 1180,
+    "h": 96,
+    "text": "Little is known about the risk factors for cancer of the gallbladder and bile du"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 1040,
+    "w": 387,
+    "h": 156,
+    "text": "mortality-gallbladder-cancer",
+    "file": "media_1d109f2841beee6ea176945abbcba20625"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#mortality",
+    "x": 270,
+    "y": 1221,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 154,
+    "y": 1271,
+    "w": 339,
+    "h": 48,
+    "text": "In 2022, 89,000 people worldwide died from gallbladder cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 527,
+    "y": 1040,
+    "w": 387,
+    "h": 156,
+    "text": "survival-odds-gallbladder-cancer",
+    "file": "media_1e24875a074e48816db7f6650e9dad61f0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#survival-odds",
+    "x": 639,
+    "y": 1221,
+    "w": 161,
+    "h": 34,
+    "level": 4,
+    "text": "survival odds"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 551,
+    "y": 1271,
+    "w": 339,
+    "h": 48,
+    "text": "Only 1 in 4 patients survive for 5 years after diagnosis"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 923,
+    "y": 1040,
+    "w": 387,
+    "h": 156,
+    "text": "cause-gallbladder-cancer",
+    "file": "media_16e033afd0c70bbcd5787bdd9382285c45"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#cause",
+    "x": 1080,
+    "y": 1221,
+    "w": 74,
+    "h": 34,
+    "level": 4,
+    "text": "cause"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 947,
+    "y": 1271,
+    "w": 339,
+    "h": 48,
+    "text": "70-90% of patients with gallbladder cancer have a history of gallstones"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 1423,
+    "w": 575,
+    "h": 280,
+    "text": "symptoms-of-liver-cancer",
+    "file": "media_1f27552583708032fc538c19a7f64f6c73"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#symptoms",
+    "x": 130,
+    "y": 1423,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1473,
+    "w": 575,
+    "h": 96,
+    "text": "Due to the late onset of symptoms and their non-specific nature, liver cancer is"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1569,
+    "w": 575,
+    "h": 24,
+    "text": "Symptoms that may indicate liver cancer include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1597,
+    "w": 555,
+    "h": 24,
+    "text": "Pain on palpation in the right or middle upper abdomen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1621,
+    "w": 555,
+    "h": 24,
+    "text": "Nausea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1645,
+    "w": 555,
+    "h": 24,
+    "text": "Loss of appetite"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1669,
+    "w": 555,
+    "h": 24,
+    "text": "Feeling of weakness, reduced physical performance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1693,
+    "w": 555,
+    "h": 24,
+    "text": "Elevated temperature without a recognisable cause"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1717,
+    "w": 555,
+    "h": 24,
+    "text": "Unexplained weight loss"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1741,
+    "w": 555,
+    "h": 24,
+    "text": "Palpable swelling under the right costal arch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1765,
+    "w": 555,
+    "h": 24,
+    "text": "Jaundice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1801,
+    "w": 575,
+    "h": 72,
+    "text": "As bile duct cancer and gallbladder cancer do not cause any or only non-specific"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1873,
+    "w": 575,
+    "h": 24,
+    "text": "Constitutional symptoms can include the following:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1901,
+    "w": 555,
+    "h": 24,
+    "text": "Fatigue"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1925,
+    "w": 555,
+    "h": 24,
+    "text": "Anorexia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1949,
+    "w": 555,
+    "h": 24,
+    "text": "Vomiting, nausea, inappetence"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1973,
+    "w": 555,
+    "h": 24,
+    "text": "Weight loss"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1997,
+    "w": 555,
+    "h": 24,
+    "text": "Pain in the upper abdomen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2021,
+    "w": 555,
+    "h": 24,
+    "text": "Night sweats"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2057,
+    "w": 575,
+    "h": 24,
+    "text": "Obstruction of the bile ducts can also cause the following symptoms:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2085,
+    "w": 555,
+    "h": 24,
+    "text": "Yellowing of the skin and conjunctiva (jaundice, icterus)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2109,
+    "w": 555,
+    "h": 24,
+    "text": "Dark urine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2133,
+    "w": 555,
+    "h": 24,
+    "text": "Light-coloured stools"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2157,
+    "w": 555,
+    "h": 24,
+    "text": "Itching"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2181,
+    "w": 555,
+    "h": 24,
+    "text": "Upper abdominal pain on right side"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 2277,
+    "w": 575,
+    "h": 280,
+    "text": "diagnosis-of-liver-cancer",
+    "file": "media_1da0c262a612b7e55092247073e43b7144"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#diagnosis",
+    "x": 735,
+    "y": 2277,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 2327,
+    "w": 575,
+    "h": 120,
+    "text": "Various imaging procedures can be used to investigate suspected liver cancer, wh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 2447,
+    "w": 575,
+    "h": 120,
+    "text": "If liver cancer is suspected, the tumour can be diagnosed using contrast-enhance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.desktop-space > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2567,
+    "w": 1180,
+    "h": 48,
+    "text": "Ultrasound is often used for the initial assessment of suspected biliary carcino"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 2655,
+    "w": 575,
+    "h": 280,
+    "text": "treatment-of-liver-cancer",
+    "file": "media_1ad6cdcdeb4811286113e3e697bdf515f7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#treatment-of-liver-cancer",
+    "x": 130,
+    "y": 2655,
+    "w": 294,
+    "h": 34,
+    "level": 4,
+    "text": "treatment of liver cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2705,
+    "w": 575,
+    "h": 96,
+    "text": "The treatment of liver cancer depends on the location, size and spread of the tu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2801,
+    "w": 575,
+    "h": 72,
+    "text": "At the advanced stage, various local and systemic treatment options are availabl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2873,
+    "w": 575,
+    "h": 48,
+    "text": "In addition, high-precision radiotherapy can be considered if other local treatm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2935,
+    "w": 1180,
+    "h": 48,
+    "text": "For patients with metastasised or locally advanced, not resectable hepatocellula"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2983,
+    "w": 1180,
+    "h": 48,
+    "text": "Due to the complex treatment options and the rarity of the diseases, recommendat"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-b-space > div.default-content-wrapper > h4#treatment-of-gallbladder-cancer",
+    "x": 130,
+    "y": 3051,
+    "w": 1180,
+    "h": 54,
+    "level": 4,
+    "text": "treatment of gallbladder cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-b-space > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 3121,
+    "w": 1180,
+    "h": 72,
+    "text": "Surgery is often no longer possible at the advanced stage, but various local and"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item.references-item-first > p",
+    "x": 130,
+    "y": 3209,
+    "w": 1180,
+    "h": 20,
+    "text": "computed tomography; hepatocellular carcinoma; magnetic resonance imaging."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item > p > strong",
+    "x": 130,
+    "y": 3247,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3285,
+    "w": 1160,
+    "h": 20,
+    "text": "Bray F, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3305,
+    "w": 1160,
+    "h": 40,
+    "text": "Cancer in Switzerland: key figures; Swiss Cancer League, last revised in Decembe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 3307,
+    "w": 936,
+    "h": 35,
+    "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee",
+    "href": "/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3345,
+    "w": 1160,
+    "h": 40,
+    "text": "2021 Swiss Cancer Report, Federal Office of Public Health, published on 14/10/20"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 915,
+    "y": 3347,
+    "w": 266,
+    "h": 15,
+    "text": "https://www.bfs.admin.ch/asset/de/19305696",
+    "href": "/asset/de/19305696"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3385,
+    "w": 1160,
+    "h": 20,
+    "text": "Testino G, et al. Alcohol and hepatocellular carcinoma: a review and a point of "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3405,
+    "w": 1160,
+    "h": 20,
+    "text": "Valle JW, et al. Biliary tract cancer. Lancet. 2021 Jan 30;397(10272):428-444."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3425,
+    "w": 1160,
+    "h": 20,
+    "text": "University Hospital Zurich, diseases and therapies. Liver cancer. Available onli"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 630,
+    "y": 3427,
+    "w": 240,
+    "h": 15,
+    "text": "https://www.usz.ch/krankheit/leberkrebs/",
+    "href": "/krankheit/leberkrebs/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3445,
+    "w": 1160,
+    "h": 20,
+    "text": "Pathomjaruwat T, et al. Symptoms and symptom clusters in patients with hepatocel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3465,
+    "w": 1160,
+    "h": 40,
+    "text": "Krebsliga Switzerland. Gallbladder cancer and bile duct cancer (biliary cancer)."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 715,
+    "y": 3467,
+    "w": 496,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkreb",
+    "href": "/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkrebs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3505,
+    "w": 1160,
+    "h": 20,
+    "text": "Krebsliga Switzerland. Liver Cancer. Available online at: . Last accessed on: 07"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 469,
+    "y": 3507,
+    "w": 352,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs",
+    "href": "/ueber-krebs/krebsarten/leberkrebs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3525,
+    "w": 1160,
+    "h": 20,
+    "text": "Wie werde ich behandelt, wenn der Tumor nicht entfernt werden kann?. Available o"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 673,
+    "y": 3527,
+    "w": 406,
+    "h": 15,
+    "text": "wie werde ich behandelt, wenn der tumor nicht entfernt werden kann?",
+    "href": "/ueber-krebs/krebsarten/leberkrebs/wie-werde-ich-behandelt-wenn-der-tumor-nicht-entfernt-werden-kann/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3545,
+    "w": 1160,
+    "h": 20,
+    "text": "Living Guideline: Hepatocellular Carcinoma, v1.0 April 2025."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 3547,
+    "w": 35,
+    "h": 15,
+    "text": "esmo",
+    "href": "/guidelines/living-guidelines/esmo-living-guideline-hepatocellular-carcinoma"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3565,
+    "w": 1160,
+    "h": 20,
+    "text": "Vogel A, Ducreux M. ESMO Clinical Practice Guideline interim update on the manag"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title-center.section > div.default-content-wrapper > h3#useful-product-information",
+    "x": 130,
+    "y": 3653,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 3733,
+    "w": 575,
+    "h": 280,
+    "text": "nützliche produktinformationen",
+    "file": "media_13845e5e7232d623a794c15bf68b73284b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-content > div.cta-band-description > p",
+    "x": 130,
+    "y": 3733,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-action > p.button-wrapper > a.button.primary",
+    "x": 130,
+    "y": 3971,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.approval-code.block > div.approval-code-text > p",
+    "x": 1052,
+    "y": 4353,
+    "w": 258,
+    "h": 24,
+    "text": "CH-13077 -Revision date 07/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 130,
+    "y": 4094,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 4094,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 130,
+    "y": 4151,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 4096,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 4144,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 4192,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 4240,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 4096,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 4144,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 4192,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 176,
+    "controls": 32,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 11,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 59,
+    "textHidden": 0,
+    "image": 8,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"liver and gallbladder cancer\" (y 226) has no origin heading",
+   "text": "liver and gallbladder cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"information on hepatocellular and biliary carcinoma\" (y 470) has no origin heading",
+   "text": "information on hepatocellular and biliary carcinoma"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"useful product information\" (y 3653) has no origin heading",
+   "text": "useful product information"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"home\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "home"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"therapy areas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "therapy areas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"oncology\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "oncology"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"like\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "like"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"share\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "share"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"save\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "save"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.bfs.admin.ch/asset/de/19305696\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.bfs.admin.ch/asset/de/19305696"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.usz.ch/krankheit/leberkrebs/\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.usz.ch/krankheit/leberkrebs/"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.krebsliga.ch/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkreb\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.krebsliga.ch/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkreb"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"wie werde ich behandelt, wenn der tumor nicht entfernt werden kann?\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "wie werde ich behandelt, wenn der tumor nicht entfernt werden kann?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"esmo\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "esmo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"discover now\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "discover now"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 59 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 59,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 8 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 8,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 14,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 19,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1289,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 201,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 325,
+    "y": 91,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 419,
+    "y": 91,
+    "w": 172,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 222,
+    "w": 720,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 507,
+    "w": 1080,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 578,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 658,
+    "y": 578,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 662,
+    "y": 578,
+    "w": 629,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 602,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 354,
+    "y": 602,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 358,
+    "y": 602,
+    "w": 932,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 626,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 245,
+    "y": 626,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 650,
+    "w": 886,
+    "h": 20
+   },
+   {
+    "x": 1016,
+    "y": 650,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1022,
+    "y": 650,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 1302,
+    "y": 650,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 674,
+    "w": 1076,
+    "h": 20
+   },
+   {
+    "x": 1206,
+    "y": 674,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1212,
+    "y": 674,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 698,
+    "w": 735,
+    "h": 20
+   },
+   {
+    "x": 865,
+    "y": 698,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 872,
+    "y": 698,
+    "w": 396,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 722,
+    "w": 806,
+    "h": 20
+   },
+   {
+    "x": 936,
+    "y": 722,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 766,
+    "w": 573,
+    "h": 20
+   },
+   {
+    "x": 723,
+    "y": 766,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 790,
+    "w": 547,
+    "h": 20
+   },
+   {
+    "x": 697,
+    "y": 790,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 814,
+    "w": 991,
+    "h": 20
+   },
+   {
+    "x": 1141,
+    "y": 814,
+    "w": 7,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 850,
+    "w": 614,
+    "h": 20
+   },
+   {
+    "x": 744,
+    "y": 850,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 750,
+    "y": 850,
+    "w": 534,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 874,
+    "w": 432,
+    "h": 20
+   },
+   {
+    "x": 562,
+    "y": 874,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 568,
+    "y": 874,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 847,
+    "y": 874,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 853,
+    "y": 874,
+    "w": 454,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 898,
+    "w": 356,
+    "h": 20
+   },
+   {
+    "x": 486,
+    "y": 898,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 922,
+    "w": 1165,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 946,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 427,
+    "y": 946,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 434,
+    "y": 946,
+    "w": 825,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 970,
+    "w": 1171,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 994,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 247,
+    "y": 994,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 253,
+    "y": 994,
+    "w": 600,
+    "h": 20
+   },
+   {
+    "x": 853,
+    "y": 994,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 270,
+    "y": 1238,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 156,
+    "y": 1289,
+    "w": 335,
+    "h": 20
+   },
+   {
+    "x": 251,
+    "y": 1313,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 391,
+    "y": 1312,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 639,
+    "y": 1238,
+    "w": 161,
+    "h": 32
+   },
+   {
+    "x": 555,
+    "y": 1289,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 681,
+    "y": 1313,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 753,
+    "y": 1312,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1080,
+    "y": 1238,
+    "w": 74,
+    "h": 32
+   },
+   {
+    "x": 953,
+    "y": 1289,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 1010,
+    "y": 1313,
+    "w": 207,
+    "h": 20
+   },
+   {
+    "x": 1217,
+    "y": 1312,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1440,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1491,
+    "w": 525,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1515,
+    "w": 542,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1539,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 276,
+    "y": 1538,
+    "w": 14,
+    "h": 12
+   },
+   {
+    "x": 290,
+    "y": 1539,
+    "w": 404,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1563,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 348,
+    "y": 1562,
+    "w": 14,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1587,
+    "w": 371,
+    "h": 20
+   },
+   {
+    "x": 501,
+    "y": 1586,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1615,
+    "w": 416,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1639,
+    "w": 57,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1663,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1687,
+    "w": 393,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1711,
+    "w": 388,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1735,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1759,
+    "w": 335,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1783,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1819,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1843,
+    "w": 549,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1867,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 255,
+    "y": 1866,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1891,
+    "w": 385,
+    "h": 20
+   },
+   {
+    "x": 515,
+    "y": 1890,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1919,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1943,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1967,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1991,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2015,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2039,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2075,
+    "w": 521,
+    "h": 20
+   },
+   {
+    "x": 651,
+    "y": 2074,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2103,
+    "w": 419,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2127,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2151,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2175,
+    "w": 51,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2199,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2294,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 2345,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2369,
+    "w": 542,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2393,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 830,
+    "y": 2392,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 836,
+    "y": 2393,
+    "w": 446,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2417,
+    "w": 517,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2441,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 782,
+    "y": 2440,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 2465,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2489,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 1062,
+    "y": 2488,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 1071,
+    "y": 2489,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2513,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 1009,
+    "y": 2512,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1015,
+    "y": 2513,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2537,
+    "w": 548,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2561,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 811,
+    "y": 2560,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2585,
+    "w": 619,
+    "h": 20
+   },
+   {
+    "x": 749,
+    "y": 2584,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 755,
+    "y": 2585,
+    "w": 534,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2609,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 313,
+    "y": 2608,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 319,
+    "y": 2609,
+    "w": 823,
+    "h": 20
+   },
+   {
+    "x": 1143,
+    "y": 2608,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2672,
+    "w": 294,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2723,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2747,
+    "w": 540,
+    "h": 20
+   },
+   {
+    "x": 670,
+    "y": 2746,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2771,
+    "w": 565,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2795,
+    "w": 413,
+    "h": 20
+   },
+   {
+    "x": 543,
+    "y": 2794,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2819,
+    "w": 546,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2843,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 200,
+    "y": 2842,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 207,
+    "y": 2843,
+    "w": 479,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2867,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 378,
+    "y": 2866,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2891,
+    "w": 540,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2915,
+    "w": 516,
+    "h": 20
+   },
+   {
+    "x": 646,
+    "y": 2914,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2953,
+    "w": 1124,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2977,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 415,
+    "y": 2977,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 421,
+    "y": 2977,
+    "w": 658,
+    "h": 20
+   },
+   {
+    "x": 1080,
+    "y": 2977,
+    "w": 20,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 3001,
+    "w": 1135,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3025,
+    "w": 44,
+    "h": 20
+   },
+   {
+    "x": 174,
+    "y": 3025,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 3084,
+    "w": 375,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 3139,
+    "w": 854,
+    "h": 20
+   },
+   {
+    "x": 984,
+    "y": 3139,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 990,
+    "y": 3139,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3163,
+    "w": 551,
+    "h": 20
+   },
+   {
+    "x": 681,
+    "y": 3163,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 687,
+    "y": 3163,
+    "w": 617,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3187,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 276,
+    "y": 3187,
+    "w": 19,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 3227,
+    "w": 23,
+    "h": 15
+   },
+   {
+    "x": 153,
+    "y": 3227,
+    "w": 137,
+    "h": 15
+   },
+   {
+    "x": 290,
+    "y": 3227,
+    "w": 31,
+    "h": 15
+   },
+   {
+    "x": 321,
+    "y": 3227,
+    "w": 154,
+    "h": 15
+   },
+   {
+    "x": 475,
+    "y": 3227,
+    "w": 29,
+    "h": 15
+   },
+   {
+    "x": 504,
+    "y": 3227,
+    "w": 169,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3263,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3303,
+    "w": 1058,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3323,
+    "w": 623,
+    "h": 15
+   },
+   {
+    "x": 773,
+    "y": 3323,
+    "w": 313,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3343,
+    "w": 377,
+    "h": 15
+   },
+   {
+    "x": 527,
+    "y": 3343,
+    "w": 168,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3363,
+    "w": 765,
+    "h": 15
+   },
+   {
+    "x": 915,
+    "y": 3363,
+    "w": 266,
+    "h": 15
+   },
+   {
+    "x": 1182,
+    "y": 3363,
+    "w": 110,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3383,
+    "w": 55,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3403,
+    "w": 791,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3423,
+    "w": 446,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3443,
+    "w": 480,
+    "h": 15
+   },
+   {
+    "x": 630,
+    "y": 3443,
+    "w": 240,
+    "h": 15
+   },
+   {
+    "x": 870,
+    "y": 3443,
+    "w": 168,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3463,
+    "w": 1114,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3483,
+    "w": 565,
+    "h": 15
+   },
+   {
+    "x": 715,
+    "y": 3483,
+    "w": 496,
+    "h": 15
+   },
+   {
+    "x": 1211,
+    "y": 3483,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3503,
+    "w": 76,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3523,
+    "w": 319,
+    "h": 15
+   },
+   {
+    "x": 469,
+    "y": 3523,
+    "w": 352,
+    "h": 15
+   },
+   {
+    "x": 821,
+    "y": 3523,
+    "w": 165,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3543,
+    "w": 523,
+    "h": 15
+   },
+   {
+    "x": 673,
+    "y": 3543,
+    "w": 406,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3563,
+    "w": 35,
+    "h": 15
+   },
+   {
+    "x": 185,
+    "y": 3563,
+    "w": 344,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3583,
+    "w": 750,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3667,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 3751,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3775,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3799,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 3998,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1052,
+    "y": 4371,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4168,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4192,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4112,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4160,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4208,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4256,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4112,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4160,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4208,
+    "w": 132,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 1213,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 315,
+    "y": 91,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 405,
+    "y": 91,
+    "w": 172,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 222,
+    "w": 720,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 507,
+    "w": 1080,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 578,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 658,
+    "y": 578,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 662,
+    "y": 578,
+    "w": 629,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 602,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 354,
+    "y": 602,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 358,
+    "y": 602,
+    "w": 932,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 626,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 245,
+    "y": 626,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 650,
+    "w": 886,
+    "h": 20
+   },
+   {
+    "x": 1016,
+    "y": 650,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1022,
+    "y": 650,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 1302,
+    "y": 650,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 674,
+    "w": 1076,
+    "h": 20
+   },
+   {
+    "x": 1206,
+    "y": 674,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1212,
+    "y": 674,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 698,
+    "w": 735,
+    "h": 20
+   },
+   {
+    "x": 865,
+    "y": 698,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 872,
+    "y": 698,
+    "w": 396,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 722,
+    "w": 806,
+    "h": 20
+   },
+   {
+    "x": 936,
+    "y": 722,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 750,
+    "w": 573,
+    "h": 20
+   },
+   {
+    "x": 723,
+    "y": 750,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 774,
+    "w": 547,
+    "h": 20
+   },
+   {
+    "x": 697,
+    "y": 774,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 798,
+    "w": 991,
+    "h": 20
+   },
+   {
+    "x": 1141,
+    "y": 798,
+    "w": 7,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 834,
+    "w": 614,
+    "h": 20
+   },
+   {
+    "x": 744,
+    "y": 834,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 750,
+    "y": 834,
+    "w": 534,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 858,
+    "w": 432,
+    "h": 20
+   },
+   {
+    "x": 562,
+    "y": 858,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 568,
+    "y": 858,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 847,
+    "y": 858,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 853,
+    "y": 858,
+    "w": 454,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 882,
+    "w": 356,
+    "h": 20
+   },
+   {
+    "x": 486,
+    "y": 882,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 906,
+    "w": 1165,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 930,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 427,
+    "y": 930,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 434,
+    "y": 930,
+    "w": 825,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 954,
+    "w": 1171,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 978,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 247,
+    "y": 978,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 253,
+    "y": 978,
+    "w": 600,
+    "h": 20
+   },
+   {
+    "x": 853,
+    "y": 978,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 270,
+    "y": 1222,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 156,
+    "y": 1273,
+    "w": 335,
+    "h": 20
+   },
+   {
+    "x": 251,
+    "y": 1297,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 391,
+    "y": 1296,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 639,
+    "y": 1222,
+    "w": 161,
+    "h": 32
+   },
+   {
+    "x": 555,
+    "y": 1273,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 681,
+    "y": 1297,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 753,
+    "y": 1296,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1080,
+    "y": 1222,
+    "w": 74,
+    "h": 32
+   },
+   {
+    "x": 953,
+    "y": 1273,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 1010,
+    "y": 1297,
+    "w": 207,
+    "h": 20
+   },
+   {
+    "x": 1217,
+    "y": 1296,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1424,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1475,
+    "w": 525,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1499,
+    "w": 542,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1523,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 276,
+    "y": 1522,
+    "w": 14,
+    "h": 12
+   },
+   {
+    "x": 290,
+    "y": 1523,
+    "w": 404,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1547,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 348,
+    "y": 1546,
+    "w": 14,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1571,
+    "w": 371,
+    "h": 20
+   },
+   {
+    "x": 501,
+    "y": 1570,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1599,
+    "w": 416,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1623,
+    "w": 57,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1647,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1671,
+    "w": 393,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1695,
+    "w": 388,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1719,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1743,
+    "w": 335,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1767,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1803,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1827,
+    "w": 549,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1851,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 255,
+    "y": 1850,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1875,
+    "w": 385,
+    "h": 20
+   },
+   {
+    "x": 515,
+    "y": 1874,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1903,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1927,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1951,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1975,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1999,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2023,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2059,
+    "w": 521,
+    "h": 20
+   },
+   {
+    "x": 651,
+    "y": 2058,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2087,
+    "w": 419,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2111,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2135,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2159,
+    "w": 51,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2183,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2278,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 2329,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2353,
+    "w": 542,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2377,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 830,
+    "y": 2376,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 836,
+    "y": 2377,
+    "w": 446,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2401,
+    "w": 517,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2425,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 782,
+    "y": 2424,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 2449,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2473,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 1062,
+    "y": 2472,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1068,
+    "y": 2473,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2497,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 1009,
+    "y": 2496,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1015,
+    "y": 2497,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2521,
+    "w": 548,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2545,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 811,
+    "y": 2544,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2569,
+    "w": 619,
+    "h": 20
+   },
+   {
+    "x": 749,
+    "y": 2568,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 755,
+    "y": 2569,
+    "w": 534,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2593,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 313,
+    "y": 2592,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 319,
+    "y": 2593,
+    "w": 823,
+    "h": 20
+   },
+   {
+    "x": 1143,
+    "y": 2592,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2656,
+    "w": 294,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2707,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2731,
+    "w": 540,
+    "h": 20
+   },
+   {
+    "x": 670,
+    "y": 2730,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2755,
+    "w": 565,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2779,
+    "w": 413,
+    "h": 20
+   },
+   {
+    "x": 543,
+    "y": 2778,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2803,
+    "w": 546,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2827,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 200,
+    "y": 2826,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 207,
+    "y": 2827,
+    "w": 479,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2851,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 378,
+    "y": 2850,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2875,
+    "w": 540,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2899,
+    "w": 516,
+    "h": 20
+   },
+   {
+    "x": 646,
+    "y": 2898,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2937,
+    "w": 1124,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2961,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 415,
+    "y": 2961,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 421,
+    "y": 2961,
+    "w": 658,
+    "h": 20
+   },
+   {
+    "x": 1080,
+    "y": 2961,
+    "w": 20,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2985,
+    "w": 1135,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3009,
+    "w": 44,
+    "h": 20
+   },
+   {
+    "x": 174,
+    "y": 3009,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 3052,
+    "w": 375,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 3123,
+    "w": 854,
+    "h": 20
+   },
+   {
+    "x": 984,
+    "y": 3123,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 990,
+    "y": 3123,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3147,
+    "w": 551,
+    "h": 20
+   },
+   {
+    "x": 681,
+    "y": 3147,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 687,
+    "y": 3147,
+    "w": 617,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3171,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 276,
+    "y": 3171,
+    "w": 19,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 3211,
+    "w": 20,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3211,
+    "w": 141,
+    "h": 15
+   },
+   {
+    "x": 291,
+    "y": 3211,
+    "w": 31,
+    "h": 15
+   },
+   {
+    "x": 321,
+    "y": 3211,
+    "w": 154,
+    "h": 15
+   },
+   {
+    "x": 475,
+    "y": 3211,
+    "w": 26,
+    "h": 15
+   },
+   {
+    "x": 501,
+    "y": 3211,
+    "w": 172,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3247,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3287,
+    "w": 1055,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3307,
+    "w": 623,
+    "h": 15
+   },
+   {
+    "x": 773,
+    "y": 3307,
+    "w": 313,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3327,
+    "w": 377,
+    "h": 15
+   },
+   {
+    "x": 527,
+    "y": 3327,
+    "w": 165,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3347,
+    "w": 765,
+    "h": 15
+   },
+   {
+    "x": 915,
+    "y": 3347,
+    "w": 266,
+    "h": 15
+   },
+   {
+    "x": 1182,
+    "y": 3347,
+    "w": 110,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3367,
+    "w": 52,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3387,
+    "w": 788,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3407,
+    "w": 443,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3427,
+    "w": 480,
+    "h": 15
+   },
+   {
+    "x": 630,
+    "y": 3427,
+    "w": 240,
+    "h": 15
+   },
+   {
+    "x": 870,
+    "y": 3427,
+    "w": 165,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3447,
+    "w": 1111,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3467,
+    "w": 565,
+    "h": 15
+   },
+   {
+    "x": 715,
+    "y": 3467,
+    "w": 496,
+    "h": 15
+   },
+   {
+    "x": 1211,
+    "y": 3467,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3487,
+    "w": 73,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3507,
+    "w": 319,
+    "h": 15
+   },
+   {
+    "x": 469,
+    "y": 3507,
+    "w": 352,
+    "h": 15
+   },
+   {
+    "x": 821,
+    "y": 3507,
+    "w": 165,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3527,
+    "w": 523,
+    "h": 15
+   },
+   {
+    "x": 673,
+    "y": 3527,
+    "w": 406,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3547,
+    "w": 35,
+    "h": 15
+   },
+   {
+    "x": 185,
+    "y": 3547,
+    "w": 344,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3567,
+    "w": 750,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3651,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 3735,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3759,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3783,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 3982,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1052,
+    "y": 4355,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4153,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4177,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4096,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4144,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4192,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4240,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4096,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4144,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4192,
+    "w": 132,
+    "h": 20
+   }
+  ]
+ }
+}

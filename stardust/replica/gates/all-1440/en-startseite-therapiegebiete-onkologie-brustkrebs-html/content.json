@@ -1,0 +1,5326 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T11:17:01.939Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+  "at": "2026-12-10T11:17:01.873Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4643,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite/therapiegebiete/onkologie/brustkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite/therapiegebiete/onkologie/brustkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-05c981a58a > a.cmp-image__link",
+    "x": 130,
+    "y": 59,
+    "w": 120,
+    "h": 17,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-05c981a58a > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.cmp-megamenu__item.cmp-megamenu__item--level-0 > div.cmp-megamenu__content > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 130,
+    "y": 91,
+    "w": 41,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 201,
+    "y": 91,
+    "w": 94,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 325,
+    "y": 91,
+    "w": 65,
+    "h": 17,
+    "text": "oncology",
+    "href": "/en/startseite/therapiegebiete/onkologie.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item.cmp-breadcrumb__item--active > span.cmp-breadcrumb--current-pagelink",
+    "x": 419,
+    "y": 91,
+    "w": 86,
+    "h": 17,
+    "text": "Breast cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-463105d43e > img.cmp-image__image.cmp-image--desktop",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 250,
+    "text": "",
+    "file": "dekstop-banner"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-463105d43e > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "breast cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "text": "Breast cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-87384fb1e3 > h2.cmp-title__text.cmp-title__text--h2",
+    "x": 130,
+    "y": 404,
+    "w": 1180,
+    "h": 100,
+    "level": 2,
+    "text": "breast cancer (mammary carcinoma): facts, early detection and treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-87384fb1e3 > h2.cmp-title__text.cmp-title__text--h2 > span",
+    "x": 130,
+    "y": 401,
+    "w": 1054,
+    "h": 106,
+    "text": "Breast Cancer (Mammary Carcinoma): Facts, Early Detection and Treatment"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-b17396c11f > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 544,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "the disease at a glance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-b17396c11f > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 542,
+    "w": 395,
+    "h": 43,
+    "text": "The Disease at a Glance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-a6d151daa9 > p",
+    "x": 130,
+    "y": 600,
+    "w": 1180,
+    "h": 72,
+    "text": "Breast cancer is the most commonly diagnosed cancer and the leading cause of can"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-a6d151daa9 > p",
+    "x": 130,
+    "y": 696,
+    "w": 1180,
+    "h": 144,
+    "text": "Breast cancer represents a group of molecularly distinct cancers and is classifi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-23f9265775 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 880,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "key figures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-23f9265775 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 878,
+    "w": 193,
+    "h": 43,
+    "text": "Key Figures"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-56182c7b51 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 960,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "mortality"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-56182c7b51 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 270,
+    "y": 1140,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 270,
+    "y": 1140,
+    "w": 107,
+    "h": 34,
+    "text": "Mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 154,
+    "y": 1190,
+    "w": 339,
+    "h": 72,
+    "text": "Women died from breast cancer worldwide in 2022¹"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-6def103f9c > img.cmp-image__image.cmp-image--desktop",
+    "x": 527,
+    "y": 960,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "distribution"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-6def103f9c > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 649,
+    "y": 1140,
+    "w": 141,
+    "h": 34,
+    "level": 4,
+    "text": "distribution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 649,
+    "y": 1140,
+    "w": 141,
+    "h": 34,
+    "text": "Distribution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 551,
+    "y": 1190,
+    "w": 339,
+    "h": 72,
+    "text": "of all cancer cases in women in Switzerland are breast cancer²"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-9d63e25496 > img.cmp-image__image.cmp-image--desktop",
+    "x": 923,
+    "y": 960,
+    "w": 387,
+    "h": 156,
+    "text": "poor-prognosis.png",
+    "file": "poor-prognosis"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-9d63e25496 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 1028,
+    "y": 1140,
+    "w": 177,
+    "h": 34,
+    "level": 4,
+    "text": "poor prognosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 1028,
+    "y": 1140,
+    "w": 177,
+    "h": 34,
+    "text": "Poor prognosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 947,
+    "y": 1190,
+    "w": 339,
+    "h": 72,
+    "text": "5-year survival rate — early detection is crucial"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-1bc7ac9318 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 1366,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "risk factors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-1bc7ac9318 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 1364,
+    "w": 201,
+    "h": 43,
+    "text": "Risk Factors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-63656bfd5e > p",
+    "x": 130,
+    "y": 1422,
+    "w": 1180,
+    "h": 48,
+    "text": "The most important risk factors for developing breast cancer are female sex and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-63656bfd5e > p",
+    "x": 130,
+    "y": 1470,
+    "w": 1180,
+    "h": 48,
+    "text": "Additional risk factors can be divided into three categories:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > p > b",
+    "x": 130,
+    "y": 1544,
+    "w": 182,
+    "h": 20,
+    "text": "Non-modifiable factors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1570,
+    "w": 1160,
+    "h": 24,
+    "text": "Family history/heredity — including BRCA1/2 mutations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1594,
+    "w": 1160,
+    "h": 24,
+    "text": "High mammographic density"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1618,
+    "w": 1160,
+    "h": 24,
+    "text": "Situational hormonal imbalance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1642,
+    "w": 1160,
+    "h": 24,
+    "text": "History of chest radiation (as part of radiotherapy)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > p > b",
+    "x": 130,
+    "y": 1704,
+    "w": 209,
+    "h": 20,
+    "text": "Modifiable lifestyle factors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1730,
+    "w": 1160,
+    "h": 24,
+    "text": "Smoking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1754,
+    "w": 1160,
+    "h": 24,
+    "text": "Alcohol consumption"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1778,
+    "w": 1160,
+    "h": 24,
+    "text": "Unhealthy diet (e.g. high-fat diet)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1802,
+    "w": 1160,
+    "h": 24,
+    "text": "Overweight and type 2 diabetes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1826,
+    "w": 1160,
+    "h": 24,
+    "text": "Low physical activity"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > p > b",
+    "x": 130,
+    "y": 1888,
+    "w": 121,
+    "h": 20,
+    "text": "Medical factors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-63656bfd5e > ul > li",
+    "x": 150,
+    "y": 1914,
+    "w": 1160,
+    "h": 24,
+    "text": "Hormone replacement therapy during menopause"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-5f999dff54 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 1966,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "genetic component"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-5f999dff54 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 1964,
+    "w": 324,
+    "h": 43,
+    "text": "Genetic Component"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-ae566de2ce > p",
+    "x": 130,
+    "y": 2022,
+    "w": 1180,
+    "h": 72,
+    "text": "Overall, approximately 5–10% of breast cancers are attributable to gene mutation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-06ea12ee1b > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 2134,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "symptoms"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-06ea12ee1b > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 2134,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 2134,
+    "w": 126,
+    "h": 34,
+    "text": "Symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2184,
+    "w": 575,
+    "h": 72,
+    "text": "Most patients experience no symptoms when the cancer is still at an early stage "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2260,
+    "w": 555,
+    "h": 48,
+    "text": "— hard, spherical lumps or indurations in the breast or under the arm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2308,
+    "w": 555,
+    "h": 48,
+    "text": "— changes in size, shape or colour of the breast; skin changes such as dimpling,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2356,
+    "w": 555,
+    "h": 48,
+    "text": "— abnormal or bloody fluid from the nipple — unintentional weight loss"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--t-space-0 > div#text-b550a7fa55 > p",
+    "x": 130,
+    "y": 2416,
+    "w": 1180,
+    "h": 48,
+    "text": "Over time, cancer cells can spread to other organs such as the lungs, liver, bra"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-ac7cc04520 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 2500,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "early detection and screening"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-ac7cc04520 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 2498,
+    "w": 494,
+    "h": 43,
+    "text": "Early Detection and Screening"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-c33382af98 > p",
+    "x": 130,
+    "y": 2556,
+    "w": 1180,
+    "h": 24,
+    "text": "Because breast cancer usually causes no symptoms at an early stage, systematic e"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-c33382af98 > p",
+    "x": 130,
+    "y": 2580,
+    "w": 1180,
+    "h": 72,
+    "text": "Systematic early detection through breast cancer screening programmes can help d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-c33382af98 > p",
+    "x": 130,
+    "y": 2652,
+    "w": 1180,
+    "h": 24,
+    "text": "For women at average risk aged 50–69, regular mammography screening every 2 year"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-c33382af98 > p",
+    "x": 130,
+    "y": 2700,
+    "w": 1180,
+    "h": 96,
+    "text": "For those with an increased familial risk, international guidelines recommend ge"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-63be97150b > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 2872,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "diagnosis"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-63be97150b > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 735,
+    "y": 2872,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 735,
+    "y": 2872,
+    "w": 119,
+    "h": 34,
+    "text": "Diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 2922,
+    "w": 575,
+    "h": 144,
+    "text": "Diagnosis is based on clinical examination combined with imaging, which should i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-ab0edd5f25 > p",
+    "x": 130,
+    "y": 3152,
+    "w": 1180,
+    "h": 72,
+    "text": "Diagnosis is confirmed by biopsy and pathological examination.¹⁰ The examination"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-ab0edd5f25 > p",
+    "x": 130,
+    "y": 3224,
+    "w": 1180,
+    "h": 48,
+    "text": "Investigation for distant metastases (bone, liver and lungs) is recommended only"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-064448d37c > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 3332,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "treatment"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-064448d37c > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 3332,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 3332,
+    "w": 121,
+    "h": 34,
+    "text": "Treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 3382,
+    "w": 575,
+    "h": 96,
+    "text": "Treatment options for breast cancer include surgery, radiotherapy and systemic d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 3478,
+    "w": 575,
+    "h": 240,
+    "text": "Breast-conserving surgery (usually with postoperative radiotherapy) is an approp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > p > b",
+    "x": 130,
+    "y": 3776,
+    "w": 83,
+    "h": 15,
+    "text": "Abbreviations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-9a1c4119f4 > p",
+    "x": 130,
+    "y": 3794,
+    "w": 1180,
+    "h": 20,
+    "text": "BRCA1/2: Breast cancer 1/2 · HER2: human epidermal growth factor receptor 2 · MR"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > p > b",
+    "x": 130,
+    "y": 3836,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 3878,
+    "w": 1160,
+    "h": 20,
+    "text": "Bray F, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 3898,
+    "w": 1160,
+    "h": 20,
+    "text": "Krebs in der Schweiz: wichtige Zahlen; Krebsliga Schweiz, as of November 2025, a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 725,
+    "y": 3900,
+    "w": 303,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten",
+    "href": "/ueber-krebs/zahlen-fakten"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 3918,
+    "w": 1160,
+    "h": 20,
+    "text": "Feng Y, et al. Breast cancer development and progression: Risk factors, cancer s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 3938,
+    "w": 1160,
+    "h": 40,
+    "text": "Bundesamt für Statistik. Krebs: Anzahl und Rate der Neuerkrankungen und Todesfäl"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 168,
+    "y": 3960,
+    "w": 749,
+    "h": 15,
+    "text": "https://www.bfs.admin.ch/bfs/de/home/statistiken/gesundheit/gesundheitszustand/k",
+    "href": "/bfs/de/home/statistiken/gesundheit/gesundheitszustand/krankheiten/krebs.assetdetail.36138872.html."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 3978,
+    "w": 1160,
+    "h": 40,
+    "text": "Deutsche Krebsgesellschaft. Brustkrebs – Ursachen und Risikofaktoren. As of: 31."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 3980,
+    "w": 1068,
+    "h": 35,
+    "text": "https://www.krebsgesellschaft.de/onko-internetportal/basis-informationen-krebs/k",
+    "href": "/onko-internetportal/basis-informationen-krebs/krebsarten/brustkrebs/ursachen-und-risikofaktoren.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 4018,
+    "w": 1160,
+    "h": 20,
+    "text": "Fragomeni SM, et al. Molecular Subtypes and Local-Regional Control of Breast Can"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 4038,
+    "w": 1160,
+    "h": 20,
+    "text": "Rinnerthaler G, et al. HER2 Directed Antibody-Drug-Conjugates beyond T-DM1 in Br"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 4058,
+    "w": 1160,
+    "h": 20,
+    "text": "Breast cancer, Factsheet, WHO. As of 16 April 2026. Available online at: . Last "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 560,
+    "y": 4060,
+    "w": 378,
+    "h": 15,
+    "text": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+    "href": "/news-room/fact-sheets/detail/breast-cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 4078,
+    "w": 1160,
+    "h": 20,
+    "text": "Krebsliga Schweiz. Brustkrebs (Mammakarzinom). As of Dec 2024. Available online "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 646,
+    "y": 4080,
+    "w": 353,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/krebsarten/brustkrebs",
+    "href": "/ueber-krebs/krebsarten/brustkrebs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 4098,
+    "w": 1160,
+    "h": 20,
+    "text": "Loibl S, et al. Early breast cancer: ESMO Clinical Practice Guideline for diagno"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 4118,
+    "w": 1160,
+    "h": 40,
+    "text": "ESMO Guidelines Committee, Metastatic breast cancer: ESMO Clinical Practice Guid"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 174,
+    "y": 4140,
+    "w": 136,
+    "h": 15,
+    "text": "https://doi.org/10.1016/j",
+    "href": "/10.1016/j.annonc.2026.05.707."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 4158,
+    "w": 1160,
+    "h": 20,
+    "text": "Sessa C, et al. Risk reduction and screening of cancer in hereditary breast-ovar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 4178,
+    "w": 1160,
+    "h": 40,
+    "text": "Karch André et al. Evaluation der Brustkrebsmortalität im Deutschen Mammographie"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-9a1c4119f4 > ol > li",
+    "x": 150,
+    "y": 4218,
+    "w": 1160,
+    "h": 20,
+    "text": "Krebsliga Schweiz. Früherkennung von Brustkrebs. As of Oct. 2025. Available onli"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 648,
+    "y": 4220,
+    "w": 385,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/frueherkennung/brustkrebs",
+    "href": "/ueber-krebs/frueherkennung/brustkrebs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--small > div#text-9a1c4119f4 > p",
+    "x": 130,
+    "y": 4270,
+    "w": 1180,
+    "h": 20,
+    "text": "Healthcare professionals can request the cited references from AstraZeneca AG."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div#text-b3d4b900d6 > p",
+    "x": 130,
+    "y": 4330,
+    "w": 1180,
+    "h": 24,
+    "text": "CH-12902 05/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-af2899e61c > a.cmp-image__link",
+    "x": 130,
+    "y": 4460,
+    "w": 165,
+    "h": 20,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-af2899e61c > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 4435,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-64c18f9b11 > p",
+    "x": 130,
+    "y": 4492,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a.CookieReportsLink",
+    "x": 571,
+    "y": 4437,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 4485,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 4533,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 4581,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 4437,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 4485,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 4533,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 124,
+    "controls": 27,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/brustkrebs",
+  "at": "2026-12-10T11:16:58.792Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4523,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "text": "our medicines"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "label": "trigger",
+    "value": "our medicines",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "text": "therapeutic areas"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "label": "trigger",
+    "value": "therapeutic areas",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "enter search term"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "enter search term",
+    "value": "enter search term",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 315,
+    "y": 91,
+    "w": 61,
+    "h": 17,
+    "text": "oncology",
+    "href": "/en/startseite/therapiegebiete/onkologie.html"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 405,
+    "y": 86,
+    "w": 86,
+    "h": 28,
+    "label": "current",
+    "value": "breast cancer",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 405,
+    "y": 86,
+    "w": 86,
+    "h": 28,
+    "text": "Breast cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 250,
+    "text": "",
+    "file": "media_1aaeb15c9ea962a9f98488c0652582c5bb"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#breast-cancer",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "breast cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-tb-space-md > div.default-content-wrapper > h2#breast-cancer-mammary-carcinoma-facts-early-detection-and-treatment",
+    "x": 130,
+    "y": 364,
+    "w": 1180,
+    "h": 180,
+    "level": 2,
+    "text": "breast cancer (mammary carcinoma): facts, early detection and treatment"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-tb-space-md > div.default-content-wrapper > h3#the-disease-at-a-glance",
+    "x": 130,
+    "y": 544,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "the disease at a glance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-tb-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 600,
+    "w": 1180,
+    "h": 72,
+    "text": "Breast cancer is the most commonly diagnosed cancer and the leading cause of can"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-tb-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 696,
+    "w": 1180,
+    "h": 144,
+    "text": "Breast cancer represents a group of molecularly distinct cancers and is classifi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-tb-space-md > div.default-content-wrapper > h3#key-figures",
+    "x": 130,
+    "y": 856,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "key figures"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 936,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_1bba8b8e22660608b392bd933d7817889c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#mortality",
+    "x": 270,
+    "y": 1116,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 154,
+    "y": 1166,
+    "w": 339,
+    "h": 72,
+    "text": "Women died from breast cancer worldwide in 2022¹"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 527,
+    "y": 936,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_16044f269c0adca01e2ddf3cf6cbd0677f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#distribution",
+    "x": 649,
+    "y": 1116,
+    "w": 141,
+    "h": 34,
+    "level": 4,
+    "text": "distribution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 551,
+    "y": 1166,
+    "w": 339,
+    "h": 72,
+    "text": "of all cancer cases in women in Switzerland are breast cancer²"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 923,
+    "y": 936,
+    "w": 387,
+    "h": 156,
+    "text": "poor-prognosis.png",
+    "file": "media_138be5fdd5ec6036ad36b1cfcc06840974"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#poor-prognosis",
+    "x": 1028,
+    "y": 1116,
+    "w": 177,
+    "h": 34,
+    "level": 4,
+    "text": "poor prognosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 947,
+    "y": 1166,
+    "w": 339,
+    "h": 72,
+    "text": "5-year survival rate — early detection is crucial"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > h3#risk-factors",
+    "x": 130,
+    "y": 1302,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "risk factors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 1358,
+    "w": 1180,
+    "h": 48,
+    "text": "The most important risk factors for developing breast cancer are female sex and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 1430,
+    "w": 1180,
+    "h": 24,
+    "text": "Additional risk factors can be divided into three categories:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > strong",
+    "x": 130,
+    "y": 1480,
+    "w": 182,
+    "h": 20,
+    "text": "Non-modifiable factors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1506,
+    "w": 1160,
+    "h": 24,
+    "text": "Family history/heredity — including BRCA1/2 mutations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1530,
+    "w": 1160,
+    "h": 24,
+    "text": "High mammographic density"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1554,
+    "w": 1160,
+    "h": 24,
+    "text": "Situational hormonal imbalance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1578,
+    "w": 1160,
+    "h": 24,
+    "text": "History of chest radiation (as part of radiotherapy)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > strong",
+    "x": 130,
+    "y": 1640,
+    "w": 209,
+    "h": 20,
+    "text": "Modifiable lifestyle factors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1666,
+    "w": 1160,
+    "h": 24,
+    "text": "Smoking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1690,
+    "w": 1160,
+    "h": 24,
+    "text": "Alcohol consumption"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1714,
+    "w": 1160,
+    "h": 24,
+    "text": "Unhealthy diet (e.g. high-fat diet)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1738,
+    "w": 1160,
+    "h": 24,
+    "text": "Overweight and type 2 diabetes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1762,
+    "w": 1160,
+    "h": 24,
+    "text": "Low physical activity"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > strong",
+    "x": 130,
+    "y": 1824,
+    "w": 121,
+    "h": 20,
+    "text": "Medical factors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 150,
+    "y": 1850,
+    "w": 1160,
+    "h": 24,
+    "text": "Hormone replacement therapy during menopause"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > h3#genetic-component",
+    "x": 130,
+    "y": 1902,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "genetic component"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 1958,
+    "w": 1180,
+    "h": 72,
+    "text": "Overall, approximately 5–10% of breast cancers are attributable to gene mutation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 2070,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "media_194b5831f3994074a8313b2ceb87897017"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#symptoms",
+    "x": 130,
+    "y": 2070,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2120,
+    "w": 575,
+    "h": 72,
+    "text": "Most patients experience no symptoms when the cancer is still at an early stage "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2196,
+    "w": 555,
+    "h": 48,
+    "text": "— hard, spherical lumps or indurations in the breast or under the arm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2244,
+    "w": 555,
+    "h": 48,
+    "text": "— changes in size, shape or colour of the breast; skin changes such as dimpling,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2292,
+    "w": 555,
+    "h": 48,
+    "text": "— abnormal or bloody fluid from the nipple — unintentional weight loss"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2352,
+    "w": 1180,
+    "h": 48,
+    "text": "Over time, cancer cells can spread to other organs such as the lungs, liver, bra"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > h3#early-detection-and-screening",
+    "x": 130,
+    "y": 2440,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "early detection and screening"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 2496,
+    "w": 1180,
+    "h": 24,
+    "text": "Because breast cancer usually causes no symptoms at an early stage, systematic e"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 2544,
+    "w": 1180,
+    "h": 48,
+    "text": "Systematic early detection through breast cancer screening programmes can help d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 2616,
+    "w": 1180,
+    "h": 24,
+    "text": "For women at average risk aged 50–69, regular mammography screening every 2 year"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-0 > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 2664,
+    "w": 1180,
+    "h": 96,
+    "text": "For those with an increased familial risk, international guidelines recommend ge"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 2796,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "media_186ff017b0b71526f63351e23ffef88bff"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#diagnosis",
+    "x": 735,
+    "y": 2796,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 2846,
+    "w": 575,
+    "h": 144,
+    "text": "Diagnosis is based on clinical examination combined with imaging, which should i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.space > div.media-text-row-text > p",
+    "x": 130,
+    "y": 3076,
+    "w": 1180,
+    "h": 72,
+    "text": "Diagnosis is confirmed by biopsy and pathological examination.¹⁰ The examination"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.space > div.media-text-row-text > p",
+    "x": 130,
+    "y": 3148,
+    "w": 1180,
+    "h": 48,
+    "text": "Investigation for distant metastases (bone, liver and lungs) is recommended only"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 3256,
+    "w": 575,
+    "h": 280,
+    "text": "",
+    "file": "media_1a662fd591ff8c1af2b94e3dc272b7a9f2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#treatment",
+    "x": 130,
+    "y": 3256,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 3306,
+    "w": 575,
+    "h": 96,
+    "text": "Treatment options for breast cancer include surgery, radiotherapy and systemic d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 3402,
+    "w": 575,
+    "h": 240,
+    "text": "Breast-conserving surgery (usually with postoperative radiotherapy) is an approp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-item-first > p > strong",
+    "x": 130,
+    "y": 3684,
+    "w": 83,
+    "h": 15,
+    "text": "Abbreviations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item > p",
+    "x": 130,
+    "y": 3718,
+    "w": 1180,
+    "h": 20,
+    "text": "BRCA1/2: Breast cancer 1/2 · HER2: human epidermal growth factor receptor 2 · MR"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item > p > strong",
+    "x": 130,
+    "y": 3756,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3794,
+    "w": 1160,
+    "h": 20,
+    "text": "Bray F, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3814,
+    "w": 1160,
+    "h": 20,
+    "text": "Krebs in der Schweiz: wichtige Zahlen; Krebsliga Schweiz, as of November 2025, a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 725,
+    "y": 3816,
+    "w": 303,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten",
+    "href": "/ueber-krebs/zahlen-fakten"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3834,
+    "w": 1160,
+    "h": 20,
+    "text": "Feng Y, et al. Breast cancer development and progression: Risk factors, cancer s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3854,
+    "w": 1160,
+    "h": 40,
+    "text": "Bundesamt für Statistik. Krebs: Anzahl und Rate der Neuerkrankungen und Todesfäl"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 168,
+    "y": 3876,
+    "w": 749,
+    "h": 15,
+    "text": "https://www.bfs.admin.ch/bfs/de/home/statistiken/gesundheit/gesundheitszustand/k",
+    "href": "/bfs/de/home/statistiken/gesundheit/gesundheitszustand/krankheiten/krebs.assetdetail.36138872.html."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3894,
+    "w": 1160,
+    "h": 40,
+    "text": "Deutsche Krebsgesellschaft. Brustkrebs – Ursachen und Risikofaktoren. As of: 31."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 3896,
+    "w": 1068,
+    "h": 35,
+    "text": "https://www.krebsgesellschaft.de/onko-internetportal/basis-informationen-krebs/k",
+    "href": "/onko-internetportal/basis-informationen-krebs/krebsarten/brustkrebs/ursachen-und-risikofaktoren.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3934,
+    "w": 1160,
+    "h": 20,
+    "text": "Fragomeni SM, et al. Molecular Subtypes and Local-Regional Control of Breast Can"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3954,
+    "w": 1160,
+    "h": 20,
+    "text": "Rinnerthaler G, et al. HER2 Directed Antibody-Drug-Conjugates beyond T-DM1 in Br"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3974,
+    "w": 1160,
+    "h": 20,
+    "text": "Breast cancer, Factsheet, WHO. As of 16 April 2026. Available online at: . Last "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 560,
+    "y": 3976,
+    "w": 378,
+    "h": 15,
+    "text": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+    "href": "/news-room/fact-sheets/detail/breast-cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 3994,
+    "w": 1160,
+    "h": 20,
+    "text": "Krebsliga Schweiz. Brustkrebs (Mammakarzinom). As of Dec 2024. Available online "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 646,
+    "y": 3996,
+    "w": 353,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/krebsarten/brustkrebs",
+    "href": "/ueber-krebs/krebsarten/brustkrebs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 4014,
+    "w": 1160,
+    "h": 20,
+    "text": "Loibl S, et al. Early breast cancer: ESMO Clinical Practice Guideline for diagno"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 4034,
+    "w": 1160,
+    "h": 40,
+    "text": "ESMO Guidelines Committee, Metastatic breast cancer: ESMO Clinical Practice Guid"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 174,
+    "y": 4056,
+    "w": 136,
+    "h": 15,
+    "text": "https://doi.org/10.1016/j",
+    "href": "/10.1016/j.annonc.2026.05.707."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 4074,
+    "w": 1160,
+    "h": 20,
+    "text": "Sessa C, et al. Risk reduction and screening of cancer in hereditary breast-ovar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 4094,
+    "w": 1160,
+    "h": 40,
+    "text": "Karch André et al. Evaluation der Brustkrebsmortalität im Deutschen Mammographie"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 4134,
+    "w": 1160,
+    "h": 20,
+    "text": "Krebsliga Schweiz. Früherkennung von Brustkrebs. As of Oct. 2025. Available onli"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 648,
+    "y": 4136,
+    "w": 385,
+    "h": 15,
+    "text": "https://www.krebsliga.ch/ueber-krebs/frueherkennung/brustkrebs",
+    "href": "/ueber-krebs/frueherkennung/brustkrebs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references.block > div.references-item > p",
+    "x": 130,
+    "y": 4182,
+    "w": 1180,
+    "h": 20,
+    "text": "Healthcare professionals can request the cited references from AstraZeneca AG."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.text-t > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 4234,
+    "w": 1180,
+    "h": 24,
+    "text": "CH-12902 05/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 130,
+    "y": 4315,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 4315,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 130,
+    "y": 4373,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 4317,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 4365,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 4413,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 4461,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 4317,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 4365,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 4413,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 126,
+    "controls": 28,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 55,
+    "textHidden": 0,
+    "image": 7,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"breast cancer\" (y 209) has no origin heading",
+   "text": "breast cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"breast cancer (mammary carcinoma): facts, early detection and treatment\" (y 364) has no origin heading",
+   "text": "breast cancer (mammary carcinoma): facts, early detection and treatment"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"the disease at a glance\" (y 544) has no origin heading",
+   "text": "the disease at a glance"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"key figures\" (y 856) has no origin heading",
+   "text": "key figures"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"risk factors\" (y 1302) has no origin heading",
+   "text": "risk factors"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"genetic component\" (y 1902) has no origin heading",
+   "text": "genetic component"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"early detection and screening\" (y 2440) has no origin heading",
+   "text": "early detection and screening"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"home\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "home"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"therapy areas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "therapy areas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"oncology\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "oncology"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.krebsliga.ch/ueber-krebs/zahlen-fakten\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.bfs.admin.ch/bfs/de/home/statistiken/gesundheit/gesundheitszustand/k\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.bfs.admin.ch/bfs/de/home/statistiken/gesundheit/gesundheitszustand/k"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.krebsgesellschaft.de/onko-internetportal/basis-informationen-krebs/k\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.krebsgesellschaft.de/onko-internetportal/basis-informationen-krebs/k"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.who.int/news-room/fact-sheets/detail/breast-cancer\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.krebsliga.ch/ueber-krebs/krebsarten/brustkrebs\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.krebsliga.ch/ueber-krebs/krebsarten/brustkrebs"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://doi.org/10.1016/j\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://doi.org/10.1016/j"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.krebsliga.ch/ueber-krebs/frueherkennung/brustkrebs\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.krebsliga.ch/ueber-krebs/frueherkennung/brustkrebs"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 55 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 55,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 7 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 7,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 7,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 10,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 19,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 201,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 325,
+    "y": 91,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 419,
+    "y": 91,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 346,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 401,
+    "w": 1054,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 451,
+    "w": 515,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 542,
+    "w": 395,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 602,
+    "w": 1139,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 626,
+    "w": 1147,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 650,
+    "w": 488,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 698,
+    "w": 1142,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 722,
+    "w": 1149,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 746,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 309,
+    "y": 746,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 320,
+    "y": 746,
+    "w": 967,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 770,
+    "w": 1170,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 794,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 430,
+    "y": 794,
+    "w": 17,
+    "h": 12
+   },
+   {
+    "x": 448,
+    "y": 794,
+    "w": 853,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 818,
+    "w": 499,
+    "h": 20
+   },
+   {
+    "x": 629,
+    "y": 818,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 878,
+    "w": 193,
+    "h": 43
+   },
+   {
+    "x": 270,
+    "y": 1141,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 290,
+    "y": 1192,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 161,
+    "y": 1216,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 292,
+    "y": 1240,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 649,
+    "y": 1141,
+    "w": 141,
+    "h": 32
+   },
+   {
+    "x": 703,
+    "y": 1192,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 556,
+    "y": 1216,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 650,
+    "y": 1240,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 1028,
+    "y": 1141,
+    "w": 177,
+    "h": 32
+   },
+   {
+    "x": 1099,
+    "y": 1192,
+    "w": 35,
+    "h": 20
+   },
+   {
+    "x": 966,
+    "y": 1216,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 1082,
+    "y": 1240,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 1132,
+    "y": 1240,
+    "w": 19,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1364,
+    "w": 201,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 1424,
+    "w": 1139,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1448,
+    "w": 836,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1496,
+    "w": 446,
+    "h": 20
+   },
+   {
+    "x": 576,
+    "y": 1496,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1544,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1572,
+    "w": 415,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1596,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1620,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1644,
+    "w": 381,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1704,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1732,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1756,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1780,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1804,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1828,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1888,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1916,
+    "w": 376,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1964,
+    "w": 324,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 2024,
+    "w": 1147,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2048,
+    "w": 1132,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2072,
+    "w": 980,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2135,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2186,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2210,
+    "w": 410,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2234,
+    "w": 452,
+    "h": 20
+   },
+   {
+    "x": 582,
+    "y": 2234,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2262,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 288,
+    "y": 2262,
+    "w": 414,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2286,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2310,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 275,
+    "y": 2310,
+    "w": 409,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2334,
+    "w": 552,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2358,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 229,
+    "y": 2358,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2382,
+    "w": 147,
+    "h": 20
+   },
+   {
+    "x": 297,
+    "y": 2382,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2418,
+    "w": 1178,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2442,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2498,
+    "w": 494,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 2558,
+    "w": 885,
+    "h": 20
+   },
+   {
+    "x": 1015,
+    "y": 2558,
+    "w": 19,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2606,
+    "w": 352,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2630,
+    "w": 1155,
+    "h": 20
+   },
+   {
+    "x": 1285,
+    "y": 2630,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2654,
+    "w": 792,
+    "h": 20
+   },
+   {
+    "x": 922,
+    "y": 2654,
+    "w": 24,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2702,
+    "w": 367,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2726,
+    "w": 1124,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2750,
+    "w": 1156,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2774,
+    "w": 342,
+    "h": 20
+   },
+   {
+    "x": 472,
+    "y": 2774,
+    "w": 23,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 2873,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 2924,
+    "w": 550,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2948,
+    "w": 551,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2972,
+    "w": 521,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2996,
+    "w": 547,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 3020,
+    "w": 494,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 3044,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3154,
+    "w": 1117,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3178,
+    "w": 1133,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3202,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3226,
+    "w": 1173,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3250,
+    "w": 378,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3333,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 3384,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3408,
+    "w": 517,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3432,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3456,
+    "w": 423,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3480,
+    "w": 556,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3504,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3528,
+    "w": 564,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3552,
+    "w": 556,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3576,
+    "w": 462,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3600,
+    "w": 567,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3624,
+    "w": 536,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3648,
+    "w": 567,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3672,
+    "w": 536,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3696,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 249,
+    "y": 3696,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 3776,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3796,
+    "w": 650,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3836,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3880,
+    "w": 1055,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3900,
+    "w": 575,
+    "h": 15
+   },
+   {
+    "x": 725,
+    "y": 3900,
+    "w": 303,
+    "h": 15
+   },
+   {
+    "x": 1028,
+    "y": 3900,
+    "w": 160,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3920,
+    "w": 1075,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3940,
+    "w": 1119,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3960,
+    "w": 18,
+    "h": 15
+   },
+   {
+    "x": 168,
+    "y": 3960,
+    "w": 749,
+    "h": 15
+   },
+   {
+    "x": 917,
+    "y": 3960,
+    "w": 157,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3980,
+    "w": 631,
+    "h": 15
+   },
+   {
+    "x": 781,
+    "y": 3980,
+    "w": 437,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4000,
+    "w": 364,
+    "h": 15
+   },
+   {
+    "x": 514,
+    "y": 4000,
+    "w": 163,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4020,
+    "w": 760,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4040,
+    "w": 760,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4060,
+    "w": 410,
+    "h": 15
+   },
+   {
+    "x": 560,
+    "y": 4060,
+    "w": 378,
+    "h": 15
+   },
+   {
+    "x": 938,
+    "y": 4060,
+    "w": 160,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4080,
+    "w": 496,
+    "h": 15
+   },
+   {
+    "x": 646,
+    "y": 4080,
+    "w": 353,
+    "h": 15
+   },
+   {
+    "x": 999,
+    "y": 4080,
+    "w": 160,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4100,
+    "w": 818,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4120,
+    "w": 902,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4140,
+    "w": 24,
+    "h": 15
+   },
+   {
+    "x": 174,
+    "y": 4140,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 311,
+    "y": 4140,
+    "w": 123,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4160,
+    "w": 974,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4180,
+    "w": 1118,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4200,
+    "w": 1118,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4220,
+    "w": 498,
+    "h": 15
+   },
+   {
+    "x": 648,
+    "y": 4220,
+    "w": 385,
+    "h": 15
+   },
+   {
+    "x": 1032,
+    "y": 4220,
+    "w": 160,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 4272,
+    "w": 462,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 4332,
+    "w": 147,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4494,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4518,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4437,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4485,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4533,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4581,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4437,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4485,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4533,
+    "w": 132,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 1213,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 315,
+    "y": 91,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 405,
+    "y": 91,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 346,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 401,
+    "w": 1054,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 451,
+    "w": 515,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 542,
+    "w": 395,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 602,
+    "w": 1139,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 626,
+    "w": 1147,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 650,
+    "w": 488,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 698,
+    "w": 1142,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 722,
+    "w": 1149,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 746,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 309,
+    "y": 746,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 320,
+    "y": 746,
+    "w": 967,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 770,
+    "w": 1170,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 794,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 430,
+    "y": 794,
+    "w": 17,
+    "h": 12
+   },
+   {
+    "x": 448,
+    "y": 794,
+    "w": 853,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 818,
+    "w": 499,
+    "h": 20
+   },
+   {
+    "x": 629,
+    "y": 818,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 854,
+    "w": 193,
+    "h": 43
+   },
+   {
+    "x": 270,
+    "y": 1117,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 290,
+    "y": 1168,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 161,
+    "y": 1192,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 292,
+    "y": 1216,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 649,
+    "y": 1117,
+    "w": 141,
+    "h": 32
+   },
+   {
+    "x": 703,
+    "y": 1168,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 556,
+    "y": 1192,
+    "w": 329,
+    "h": 20
+   },
+   {
+    "x": 650,
+    "y": 1216,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 1028,
+    "y": 1117,
+    "w": 177,
+    "h": 32
+   },
+   {
+    "x": 1099,
+    "y": 1168,
+    "w": 35,
+    "h": 20
+   },
+   {
+    "x": 966,
+    "y": 1192,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 1082,
+    "y": 1216,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 1132,
+    "y": 1216,
+    "w": 19,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1300,
+    "w": 201,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 1360,
+    "w": 1139,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1384,
+    "w": 836,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1432,
+    "w": 446,
+    "h": 20
+   },
+   {
+    "x": 576,
+    "y": 1432,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1480,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1508,
+    "w": 415,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1532,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1556,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1580,
+    "w": 381,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1640,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1668,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1692,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1716,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1740,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1764,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1824,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1852,
+    "w": 376,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1900,
+    "w": 324,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 1960,
+    "w": 1147,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1984,
+    "w": 1132,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2008,
+    "w": 980,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2071,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2122,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2146,
+    "w": 410,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2170,
+    "w": 452,
+    "h": 20
+   },
+   {
+    "x": 582,
+    "y": 2170,
+    "w": 15,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2198,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 288,
+    "y": 2198,
+    "w": 414,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2222,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2246,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 275,
+    "y": 2246,
+    "w": 409,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2270,
+    "w": 552,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2294,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 229,
+    "y": 2294,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2318,
+    "w": 147,
+    "h": 20
+   },
+   {
+    "x": 297,
+    "y": 2318,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2354,
+    "w": 1178,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2378,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2438,
+    "w": 494,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 2498,
+    "w": 885,
+    "h": 20
+   },
+   {
+    "x": 1015,
+    "y": 2498,
+    "w": 19,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2546,
+    "w": 352,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2570,
+    "w": 1155,
+    "h": 20
+   },
+   {
+    "x": 1285,
+    "y": 2570,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2618,
+    "w": 792,
+    "h": 20
+   },
+   {
+    "x": 922,
+    "y": 2618,
+    "w": 24,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2666,
+    "w": 367,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2690,
+    "w": 1124,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2714,
+    "w": 1156,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2738,
+    "w": 342,
+    "h": 20
+   },
+   {
+    "x": 472,
+    "y": 2738,
+    "w": 23,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 2797,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 2848,
+    "w": 550,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2872,
+    "w": 551,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2896,
+    "w": 521,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2920,
+    "w": 547,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2944,
+    "w": 494,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2968,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3078,
+    "w": 1117,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3102,
+    "w": 1133,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3126,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3150,
+    "w": 1173,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3174,
+    "w": 378,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3257,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 3308,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3332,
+    "w": 517,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3356,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3380,
+    "w": 423,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3404,
+    "w": 556,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3428,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3452,
+    "w": 564,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3476,
+    "w": 556,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3500,
+    "w": 462,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3524,
+    "w": 567,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3548,
+    "w": 536,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3572,
+    "w": 567,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3596,
+    "w": 536,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3620,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 249,
+    "y": 3620,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 3684,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3720,
+    "w": 650,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 3756,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3796,
+    "w": 1055,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3816,
+    "w": 575,
+    "h": 15
+   },
+   {
+    "x": 725,
+    "y": 3816,
+    "w": 303,
+    "h": 15
+   },
+   {
+    "x": 1028,
+    "y": 3816,
+    "w": 160,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3836,
+    "w": 1075,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3856,
+    "w": 1119,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3876,
+    "w": 18,
+    "h": 15
+   },
+   {
+    "x": 168,
+    "y": 3876,
+    "w": 749,
+    "h": 15
+   },
+   {
+    "x": 917,
+    "y": 3876,
+    "w": 157,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3896,
+    "w": 631,
+    "h": 15
+   },
+   {
+    "x": 781,
+    "y": 3896,
+    "w": 437,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3916,
+    "w": 364,
+    "h": 15
+   },
+   {
+    "x": 514,
+    "y": 3916,
+    "w": 163,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3936,
+    "w": 760,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3956,
+    "w": 760,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3976,
+    "w": 410,
+    "h": 15
+   },
+   {
+    "x": 560,
+    "y": 3976,
+    "w": 378,
+    "h": 15
+   },
+   {
+    "x": 938,
+    "y": 3976,
+    "w": 160,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 3996,
+    "w": 496,
+    "h": 15
+   },
+   {
+    "x": 646,
+    "y": 3996,
+    "w": 353,
+    "h": 15
+   },
+   {
+    "x": 999,
+    "y": 3996,
+    "w": 160,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4016,
+    "w": 818,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4036,
+    "w": 902,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4056,
+    "w": 24,
+    "h": 15
+   },
+   {
+    "x": 174,
+    "y": 4056,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 311,
+    "y": 4056,
+    "w": 123,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4076,
+    "w": 974,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4096,
+    "w": 1118,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4116,
+    "w": 1118,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4136,
+    "w": 498,
+    "h": 15
+   },
+   {
+    "x": 648,
+    "y": 4136,
+    "w": 385,
+    "h": 15
+   },
+   {
+    "x": 1032,
+    "y": 4136,
+    "w": 160,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 4184,
+    "w": 462,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 4236,
+    "w": 147,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4375,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 4399,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4317,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4365,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4413,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 4461,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4317,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4365,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 4413,
+    "w": 132,
+    "h": 20
+   }
+  ]
+ }
+}

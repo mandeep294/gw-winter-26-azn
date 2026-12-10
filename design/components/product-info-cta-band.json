@@ -1,0 +1,52 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-info-cta-band",
+  "title": "Product info cta band",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "image",
+      "selector": ".cta-band-image"
+    },
+    {
+      "part": "description",
+      "selector": ".cta-band-description"
+    },
+    {
+      "part": "action",
+      "selector": ".cta-band-action"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image-desktop",
+      "type": "image",
+      "required": true,
+      "part": "image"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "required": false,
+      "description": "linked to the CTA target",
+      "part": "image"
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "required": true,
+      "part": "description"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": true,
+      "description": "<strong><a> primary button",
+      "part": "action"
+    }
+  ]
+}

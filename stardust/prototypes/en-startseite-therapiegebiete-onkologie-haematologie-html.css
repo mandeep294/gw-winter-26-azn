@@ -1,0 +1,19 @@
+/* en-startseite-therapiegebiete-onkologie-haematologie-html (unique archetype) — the source serves its
+   German "404 Error" page at this URL (HTTP 200); replicated as served. On top of canon.css.
+   Owned here (not canon): single-item breadcrumb (hidden as on the source), tb-space-lg container,
+   text variants (mobile-center, link colour title-2). */
+
+/* breadcrumb with only the current page: the source hides the lone item (last-child:first-child) */
+.breadcrumb .cmp-breadcrumb { width: 100%; margin: auto; padding: 0 16px; font-family: var(--font-title);
+  font-size: 10px; line-height: 18px; }
+.cmp-breadcrumb__list { margin: 0; padding: 0; list-style: none; }
+.cmp-breadcrumb__item { display: inline-block; padding: 6px 0; vertical-align: middle; }
+.cmp-breadcrumb__item:last-child:first-child { display: none; }
+@media (min-width: 768px) { .breadcrumb .cmp-breadcrumb { padding: 0 20px; font-size: 14px; line-height: 16px; } }
+@media (min-width: 1280px) { .breadcrumb .cmp-breadcrumb { max-width: var(--content-max); padding: 0; } }
+
+.container--tb-space-lg { padding-top: 40px; padding-bottom: 40px; }
+@media (min-width: 768px) { .container--tb-space-lg { padding-top: 80px; padding-bottom: 80px; } }
+
+.text--link-color-title-2 a { color: var(--textColor-title-2); text-decoration: underline; }
+@media (max-width: 767px) { .text--mobile-center { text-align: center; } }

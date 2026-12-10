@@ -1,0 +1,32 @@
+{
+  "total": 6,
+  "limit": 6,
+  "offset": 0,
+  "data": [
+    {
+      "key": "Article",
+      "value": "https://content.da.live/aemcoder/63d55235/library/templates/article"
+    },
+    {
+      "key": "En startseite contact us",
+      "value": "https://content.da.live/aemcoder/63d55235/library/templates/en-startseite-contact-us"
+    },
+    {
+      "key": "En startseite",
+      "value": "https://content.da.live/aemcoder/63d55235/library/templates/en-startseite"
+    },
+    {
+      "key": "En startseite produkte",
+      "value": "https://content.da.live/aemcoder/63d55235/library/templates/en-startseite-produkte"
+    },
+    {
+      "key": "En startseite therapiegebiete cvrm diabetes",
+      "value": "https://content.da.live/aemcoder/63d55235/library/templates/en-startseite-therapiegebiete-cvrm-diabetes"
+    },
+    {
+      "key": "En startseite therapiegebiete onkologie haematologie",
+      "value": "https://content.da.live/aemcoder/63d55235/library/templates/en-startseite-therapiegebiete-onkologie-haematologie"
+    }
+  ],
+  ":type": "sheet"
+}

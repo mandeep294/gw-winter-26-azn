@@ -1,0 +1,731 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-10T06:15:04.018Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-10T06:15:04.018Z",
+  "finalUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+  "title": "Information on Liver & Gallbladder Cancer | MyAstraZeneca",
+  "description": "Learn more about hepatocellular and biliary carcinoma, including symptoms, diagnosis, risk factors and treatment options for healthcare professionals.",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": "https://www.myastrazeneca.ch//content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/oncology/liver-and-gallbladder-cancer/leberkrebs-thumb.jpg",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Liver and gallbladder cancer"
+    },
+    {
+      "tag": "h2",
+      "text": "Information on hepatocellular and biliary carcinoma"
+    },
+    {
+      "tag": "h4",
+      "text": "Mortality"
+    },
+    {
+      "tag": "h4",
+      "text": "Survival odds"
+    },
+    {
+      "tag": "h4",
+      "text": "Cause"
+    },
+    {
+      "tag": "h4",
+      "text": "Symptoms"
+    },
+    {
+      "tag": "h4",
+      "text": "Diagnosis"
+    },
+    {
+      "tag": "h4",
+      "text": "Treatment of liver cancer"
+    },
+    {
+      "tag": "h4",
+      "text": "Treatment of gallbladder cancer"
+    },
+    {
+      "tag": "h3",
+      "text": "Useful product information"
+    }
+  ],
+  "body": [
+    "EN",
+    "Our medicines Cardiovascular, Renal & Metabolism Heart Failure Forxiga® (Dapagliflozin) Chronic Kidney Disease (CKD) Forxiga® (Dapagliflozin) Type 2 diabetes Forxiga® (Dapagliflozin) Xigduo® (Dapagliflozin/Metformin HCI) Amyloidosis Wainzua® (Eplontersen) Respiratory & Immunology COPD Trixeo® (Formoterol/Glycopyrronium/Budesonid) Eosinophilic granulomatosis with polyangiitis (EGPA) Fasenra® (Benralizumab) Systemic lupus erythematosus (SLE) Saphnelo® (Anifrolumab) Asthma Fasenra® (Benralizumab) Symbicort® (Budesonid/Formoterol) Tezspire® (Tezepelumab) Oncology & Hematology Breast Cancer Lynparza® (Olaparib) Enhertu® (Trastuzumab Deruxtecan) Truqap® (Capivasertib) Hematology Calquence® (Acalabrutinib) Hepatocellular Carcinoma Imfinzi® (Durvalumab) + Imjudo® (Tremelimumab) Biliary Tract Cancer Imfinzi® (Durvalumab) Lung Cancer Enhertu® (Trastuzumab Deruxtecan) Imfinzi® (Durvalumab) Tagrisso® (Osimertinib) Ovarian Cancer Lynparza® (Olaparib) Endometrial Cancer Imfinzi® (Durvalumab) Prostate Cancer Lynparza® (Olaparib) Muscle Invasive Bladder Cancer Imfinzi® (Durvalumab) Pancreatic Cancer Lynparza® (Olaparib) Gastric Cancer & Gastroesophageal adenocarcinoma (GC/GEJC) Enhertu® (Trastuzumab Deruxtecan) Imfinzi® (Durvalumab) Tumor Agnostic Enhertu® (Trastuzumab Deruxtecan) View all Medicines",
+    "Therapeutic Areas Cardiovascular, Renal & Metabolism Acute care Chronic Kidney Disease (CKD) Diabetes Heart failure Respiratory & Immunology Asthma COPD Systemic lupus erythematosus (SLE) Oncology Breast Cancer Liver and gallbladder cancer Ovarian cancer Haematology Lung cancer",
+    "Contact us",
+    "Home",
+    "Therapy areas",
+    "Oncology",
+    "Liver & Gallbladder Cancer",
+    "Liver and gallbladder cancer",
+    "Primary liver cancer is a hepatocellular carcinoma in 75-85% of cases.1 In 2022, there were > 860,000 new cases of liver cancer worldwide and > 750,000 people died from liver cancer.1 Men are more commonly affected than women: both the incidence and mortality rates are two to three times higher in men than in women.1",
+    "In Switzerland, around 1000 people are diagnosed with liver cancer every year and 700 patients die from the disease.2 The 5-year survival rate is only 26%.2 The main risk factors for hepatocellular carcinoma are chronic liver diseases (especially hepatic cirrhosis and non-alcoholic fatty liver disease).3 Hepatic cirrhosis is often the result of chronic hepatitis B or C infection or excessive alcohol consumption.3 Smoking is another risk factor and diseases such as metabolic syndrome associated with obesity and diabetes also increase the risk of developing liver cancer.3",
+    "Liver cancer is the 6th most common cause of cancer deaths Switzerland2",
+    "Only 26% of patients in Switzerland survive for 5 years after diagnosis2",
+    "Excessive alcohol consumption is the most common cause of HCC and is responsible for 32-45% of cases in western countries4",
+    "Biliary carcinomas include cancers of the bile ducts as well as gallbladder cancer.5 In Switzerland, 430 people are diagnosed with gallbladder or bile duct cancer every year and 230 patients die from the disease.2 The 5-year survival rate is only 24%.2 The incidence of gallbladder cancer increases with age and women are more frequently affected than men.5",
+    "Little is known about the risk factors for cancer of the gallbladder and bile ducts, but chronic irritation and inflammation appear to play an important role in the development of this type of cancer.3 Risk factors for inflammation include: gallstones, chronic inflammation of the bile ducts, porcelain gallbladder (calcium deposits on the gallbladder wall), infections caused by viruses or parasites or a congenital malformation of the junction between the pancreas and the gallbladder.3 In addition, being overweight or obese increases the risk of gallbladder cancer.3",
+    "Mortality",
+    "In 2022, 89,000 people worldwide died from gallbladder cancer1",
+    "Survival odds",
+    "Only 1 in 4 patients survive for 5 years after diagnosis2",
+    "Cause",
+    "70-90% of patients with gallbladder cancer have a history of gallstones5",
+    "Symptoms",
+    "Due to the late onset of symptoms and their non-specific nature, liver cancer is often only recognised at an advanced stage, which means the prognosis is worse.6,7 In early stages of the disease, there are usually no or only non-specific symptoms.6,7",
+    "Symptoms that may indicate liver cancer include:6",
+    "Pain on palpation in the right or middle upper abdomen",
+    "Nausea",
+    "Loss of appetite",
+    "Feeling of weakness, reduced physical performance",
+    "Elevated temperature without a recognisable cause",
+    "Unexplained weight loss",
+    "Palpable swelling under the right costal arch",
+    "Jaundice",
+    "As bile duct cancer and gallbladder cancer do not cause any or only non-specific symptoms for a long time, they are usually only discovered at an advanced stage.5,8",
+    "Constitutional symptoms can include the following:5,8",
+    "Fatigue",
+    "Anorexia",
+    "Vomiting, nausea, inappetence",
+    "Weight loss",
+    "Pain in the upper abdomen",
+    "Night sweats",
+    "Obstruction of the bile ducts can also cause the following symptoms:5,8",
+    "Yellowing of the skin and conjunctiva (jaundice, icterus)",
+    "Dark urine",
+    "Light-coloured stools",
+    "Itching",
+    "Upper abdominal pain on right side",
+    "Diagnosis",
+    "Various imaging procedures can be used to investigate suspected liver cancer, whereby an ultrasound examination is usually used for the initial assessment.9 Liver values can be determined, tumour markers examined and, if necessary, hepatitis viruses detected with the help of a blood count.6",
+    "If liver cancer is suspected, the tumour can be diagnosed using contrast-enhanced MRI or contrast ultrasonography.9 A dynamic MRI should be performed to diagnose local spread.9 If the MRI findings are unclear or there are contraindications to the MRI, a CT scan can be performed for further diagnosis.9",
+    "Ultrasound is often used for the initial assessment of suspected biliary carcinoma.8 In addition, the tumour marker Ca 19-9 can be elevated in the blood in cancers of the bile duct.6 Contrast-enhanced cross-sectional imaging (MRI and/or CT) is one method for diagnosing biliary carcinoma.8",
+    "Treatment of liver cancer",
+    "The treatment of liver cancer depends on the location, size and spread of the tumour, as well as on the patient's liver function and state of health.6 Hepatocellular carcinoma can be treated curatively by surgical resection or liver transplantation if it is diagnosed at an early stage.9",
+    "At the advanced stage, various local and systemic treatment options are available.9 The tumour can be treated locally by means of radiofrequency, thermal ablation or embolization.9",
+    "In addition, high-precision radiotherapy can be considered if other local treatment methods are not possible or only possible with limitations.9",
+    "For patients with metastasised or locally advanced, not resectable hepatocellular carcinoma, systemic immunotherapy with antibody combinations is recommended for first-line treatment.9 If there are contraindications, treatment with tyrosine kinase inhibitors may be offered.9-11",
+    "Due to the complex treatment options and the rarity of the diseases, recommendations should always be discussed and decided on a multidisciplinary basis.8",
+    "Surgery is often no longer possible at the advanced stage, but various local and systemic therapies are available.8 Local treatment includes photodynamic therapy, intraductal radiofrequency ablation or stereotactic radiotherapy.9 Combinations with immunotherapies are recommended as systemic therapies for first-line treatment.8,12",
+    "CT: computed tomography; HCC: hepatocellular carcinoma; MRI: magnetic resonance imaging.",
+    "References:",
+    "Bray F, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin. 2024 May-Jun:74(3):229-263.",
+    "Cancer in Switzerland: key figures; Swiss Cancer League, last revised in December 2023. Available online at: https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf. Last accessed on: 07/2026.",
+    "2021 Swiss Cancer Report, Federal Office of Public Health, published on 14/10/2021, last updated on: 31/05/2022. Available online at: https://www.bfs.admin.ch/asset/de/19305696. Last accessed on: 07/2026.",
+    "Testino G, et al. Alcohol and hepatocellular carcinoma: a review and a point of view. World J Gastroenterol. 2014 Nov 21;20(43):15943-54.",
+    "Valle JW, et al. Biliary tract cancer. Lancet. 2021 Jan 30;397(10272):428-444.",
+    "University Hospital Zurich, diseases and therapies. Liver cancer. Available online at: https://www.usz.ch/krankheit/leberkrebs/. Last accessed on: 07/2026.",
+    "Pathomjaruwat T, et al. Symptoms and symptom clusters in patients with hepatocellular carcinoma and commonly used instruments: An integrated review. Int J Nurs Sci. 2023 Sep 21;11(1):66-75.",
+    "Krebsliga Switzerland. Gallbladder cancer and bile duct cancer (biliary cancer). Available online at: https://www.krebsliga.ch/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkrebs. Last accessed on: 07/2026.",
+    "Krebsliga Switzerland. Liver Cancer. Available online at: https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs. Last accessed on: 07/2026.",
+    "Wie werde ich behandelt, wenn der Tumor nicht entfernt werden kann?. Available online at: Wie werde ich behandelt, wenn der Tumor nicht entfernt werden kann?",
+    "ESMO Living Guideline: Hepatocellular Carcinoma, v1.0 April 2025.",
+    "Vogel A, Ducreux M. ESMO Clinical Practice Guideline interim update on the management of biliary tract cancer. ESMO Open, 2024.",
+    "We apply our broad expertise in the areas of research and development throughout the entire lifecycle of a medication. Discover our indications or browse through all our products.",
+    "CH-13077 -Revision date 07/2026",
+    "This website is intended for healthcare professionals in Switzerland only.",
+    "Cookie policy",
+    "Contact",
+    "Terms of use",
+    "Report side effects",
+    "Report quality complaint",
+    "Medical enquiries"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "EN",
+      "href": "/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+    },
+    {
+      "label": "Contact us",
+      "href": "/en/startseite/contact-us.html"
+    },
+    {
+      "label": "Login",
+      "href": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+    },
+    {
+      "label": "Home",
+      "href": "/en/startseite.html"
+    },
+    {
+      "label": "Therapy areas",
+      "href": "/en/startseite/therapiegebiete.html"
+    },
+    {
+      "label": "Oncology",
+      "href": "/en/startseite/therapiegebiete/onkologie.html"
+    },
+    {
+      "label": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf",
+      "href": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf"
+    },
+    {
+      "label": "https://www.bfs.admin.ch/asset/de/19305696",
+      "href": "https://www.bfs.admin.ch/asset/de/19305696"
+    },
+    {
+      "label": "https://www.usz.ch/krankheit/leberkrebs/",
+      "href": "https://www.usz.ch/krankheit/leberkrebs/"
+    },
+    {
+      "label": "https://www.krebsliga.ch/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkrebs",
+      "href": "https://www.krebsliga.ch/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkrebs"
+    },
+    {
+      "label": "https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs",
+      "href": "https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs"
+    },
+    {
+      "label": "Wie werde ich behandelt, wenn der Tumor nicht entfernt werden kann?",
+      "href": "https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs/wie-werde-ich-behandelt-wenn-der-tumor-nicht-entfernt-werden-kann/?_gl=118a6ssg_gaMTQzMzcyMTk2Ny4xNzg3NzUxMjE4_ga_7ETTSSGFK4czE3ODc3NTEyMTckbzEkZzEkdDE3ODc3NTEzNTEkajYwJGwwJGgw_gcl_auMTU2NjQ4MjEyMS4xNzg3NzUxMjE5"
+    },
+    {
+      "label": "ESMO",
+      "href": "https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-hepatocellular-carcinoma"
+    },
+    {
+      "label": "Discover now",
+      "href": "/en/startseite/produkte.html#tabs-f628d3cc6a-item-e4374fdcd1-tab"
+    },
+    {
+      "label": "Cookie policy",
+      "href": "//policy.cookiereports.com/b50c8635-en-gb.html"
+    },
+    {
+      "label": "Contact",
+      "href": "https://www.astrazeneca.ch/en/contact-us.html"
+    },
+    {
+      "label": "Terms of use",
+      "href": "https://www.astrazeneca.ch/en/terms-of-use.html"
+    },
+    {
+      "label": "Report side effects",
+      "href": "https://contactazmedical.astrazeneca.com/content/astrazeneca-champion/global/en/amp-form.html"
+    },
+    {
+      "label": "Report quality complaint",
+      "href": "mailto:Swiss-QA@astrazeneca.com"
+    },
+    {
+      "label": "Medical enquiries",
+      "href": "mailto:medinfo.ch@astrazeneca.com"
+    }
+  ],
+  "links": [
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite.html",
+    "https://forxiga.ch/",
+    "https://www.myastrazeneca.ch/de/wainzua.html",
+    "https://www.myastrazeneca.ch/de/trixeo/uberblick.html",
+    "https://www.myastrazeneca.ch/de/fasenra/egpa/zusammenfassung.html",
+    "https://saphnelo.ch/",
+    "https://www.myastrazeneca.ch/de/fasenra/asthma/indikation.html",
+    "https://www.myastrazeneca.ch/de/symbicort.html",
+    "https://tezspire.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA.html",
+    "http://www.enhertu.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/truqap.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/calquence/calquence-overview.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/uhcc.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/biliary-tract-cancer.html",
+    "https://imfinzi.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/tagrisso.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA/ovarian-cancer.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/endometrial-cancer.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA/prostate-cancer.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/imfinzi/mibc.html",
+    "https://www.myastrazeneca.ch/en/startseite/produkte/LYNPARZA/pancreatic-cancer.html",
+    "https://enhertu.ch/",
+    "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/acutecare.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/asthma.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/copd.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/ri/lupus.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/hematology.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+    "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete.html",
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie.html",
+    "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf",
+    "https://www.bfs.admin.ch/asset/de/19305696",
+    "https://www.usz.ch/krankheit/leberkrebs/",
+    "https://www.krebsliga.ch/ueber-krebs/krebsarten/gallenblasenkrebs-gallengangkrebs",
+    "https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs",
+    "https://www.krebsliga.ch/ueber-krebs/krebsarten/leberkrebs/wie-werde-ich-behandelt-wenn-der-tumor-nicht-entfernt-werden-kann/?_gl=118a6ssg_gaMTQzMzcyMTk2Ny4xNzg3NzUxMjE4_ga_7ETTSSGFK4czE3ODc3NTEyMTckbzEkZzEkdDE3ODc3NTEzNTEkajYwJGwwJGgw_gcl_auMTU2NjQ4MjEyMS4xNzg3NzUxMjE5",
+    "https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-hepatocellular-carcinoma",
+    "https://www.myastrazeneca.ch/en/startseite/produkte.html#tabs-f628d3cc6a-item-e4374fdcd1-tab",
+    "https://policy.cookiereports.com/b50c8635-en-gb.html",
+    "https://www.astrazeneca.ch/en/contact-us.html",
+    "https://www.azprivacy.astrazeneca.com/europe/switzerland/ch-en/privacy-notices.html",
+    "https://www.astrazeneca.ch/en/terms-of-use.html",
+    "https://contactazmedical.astrazeneca.com/content/astrazeneca-champion/global/en/amp-form.html",
+    "mailto:Swiss-QA@astrazeneca.com",
+    "mailto:medinfo.ch@astrazeneca.com"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.myastrazeneca.ch/content/experience-fragments/intelligentcontent/portals/hcp/ch/en/Header/master/_jcr_content/root/image.coreimg.svg/1789487620440/astrazeneca-logo.svg",
+        "alt": "AstraZeneca Logo",
+        "w": 82,
+        "h": 20
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/icons/astrazeneca-logo.svg",
+        "alt": "AstraZeneca Logo",
+        "w": 82,
+        "h": 20
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/_jcr_content/root/container/container_copy_copy/teaser.coreimg.80.1920.jpeg/1724999586463/liver-cancer-banner.jpeg",
+        "alt": "liver-cancer-banner",
+        "w": 1071,
+        "h": 211
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/oncology/liver-and-gallbladder-cancer/liver-cancer-banner-mobile.jpg",
+        "alt": "",
+        "w": 540,
+        "h": 525
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/social-sharing/mail.svg",
+        "alt": "",
+        "w": 32,
+        "h": 32
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/_jcr_content/root/container/container_1905038694/teaser.coreimg.80.1920.jpeg/1796134147199/mortality-gallbladder-cancer.jpeg",
+        "alt": "mortality-gallbladder-cancer",
+        "w": 1440,
+        "h": 582
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/oncology/liver-and-gallbladder-cancer/mortality-gallbladder-cancer.jpg",
+        "alt": "",
+        "w": 2427,
+        "h": 983
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/_jcr_content/root/container/container_1905038694/teaser_copy.coreimg.80.1920.jpeg/1796134169950/survival-odds-gallbladder-cancer.jpeg",
+        "alt": "survival-odds-gallbladder-cancer",
+        "w": 291,
+        "h": 117
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/oncology/liver-and-gallbladder-cancer/survival-odds-gallbladder-cancer.jpg",
+        "alt": "",
+        "w": 388,
+        "h": 157
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/_jcr_content/root/container/container_1905038694/teaser_copy_1034236098.coreimg.80.1920.jpeg/1796134181448/cause-gallbladder-cancer.jpeg",
+        "alt": "cause-gallbladder-cancer",
+        "w": 1440,
+        "h": 582
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/oncology/liver-and-gallbladder-cancer/cause-gallbladder-cancer.jpg",
+        "alt": "",
+        "w": 2103,
+        "h": 852
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/_jcr_content/root/container/container_285268105_/teaser.coreimg.80.1920.jpeg/1787827410820/symptoms-of-liver-cancer.jpeg",
+        "alt": "symptoms-of-liver-cancer",
+        "w": 1123,
+        "h": 547
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/oncology/liver-and-gallbladder-cancer/symptoms-of-liver-cancer-mob.jpg",
+        "alt": "",
+        "w": 360,
+        "h": 225
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/_jcr_content/root/container/container_285268105__766806874/teaser.coreimg.80.1920.jpeg/1724999663092/diagnosis-of-liver-cancer.jpeg",
+        "alt": "diagnosis-of-liver-cancer",
+        "w": 1349,
+        "h": 657
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/oncology/liver-and-gallbladder-cancer/diagnosis-of-liver-cancer-mob.jpg",
+        "alt": "",
+        "w": 468,
+        "h": 293
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/_jcr_content/root/container/container_285268105__934726272/teaser.coreimg.80.1920.jpeg/1787828581458/treatment-of-liver-cancer.jpeg",
+        "alt": "treatment-of-liver-cancer",
+        "w": 1347,
+        "h": 657
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/oncology/liver-and-gallbladder-cancer/treatment-of-liver-cancer-mob.jpg",
+        "alt": "",
+        "w": 468,
+        "h": 293
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/_jcr_content/root/container/container_285268105__511347676/teaser_copy_236458861.coreimg.80.1920.jpeg/1789726540105/nutzliche-produktinformationen.jpeg",
+        "alt": "Nützliche Produktinformationen",
+        "w": 431,
+        "h": 210
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/de/home/therapiegebiete/oncology/leber-und-gallenkrebs/nutzliche-produktinformationen-mob.jpg",
+        "alt": "Nützliche Produktinformationen",
+        "w": 360,
+        "h": 225
+      },
+      {
+        "src": "https://www.myastrazeneca.ch/content/experience-fragments/intelligentcontent/portals/hcp/ch/en/footer/master/_jcr_content/root/container/image.coreimg.svg/1724337901081/astrazeneca-logo.svg",
+        "alt": "Connessiallasalute.it",
+        "w": 82,
+        "h": 20
+      }
+    ],
+    "allImgCount": 20,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--bgColor-core-1": "#830051",
+    "--bgColor-core-2": "#4F0031",
+    "--bgColor-core-3": "#D0006F",
+    "--bgColor-secondary-1": "#F0AB00",
+    "--bgColor-secondary-2": "#9DB0AC",
+    "--bgColor-secondary-3": "#3C4242",
+    "--bgColor-supporting-1": "#EBEFEE",
+    "--bgColor-supporting-2": "#ffffff",
+    "--textColor-body-1": "#3C4242",
+    "--textColor-body-2": "#ffffff",
+    "--textColor-placeholder-1": "#B2B4B4",
+    "--textColor-placeholder-2": "#656969",
+    "--textColor-title-1": "#830051",
+    "--textColor-title-2": "#D0006F",
+    "--textColor-warning": "#D0006F",
+    "--textColor-label-1": "#8D8F8F",
+    "--textColor-label-2": "#656969",
+    "--textColor-interaction": "#D0006F",
+    "--borderColor-1": "#EBEFEE",
+    "--borderColor-2": "#D8DFDE",
+    "--borderColor-3": "#D8DADA",
+    "--borderColor-4": "#3C4242",
+    "--borderColor-5": "#ffffff",
+    "--borderColor-6": "#D0006F",
+    "--borderColor-7": "#B2B4B4",
+    "--borderColor-8": "#656969",
+    "--button-primary-bgColor": "#D0006F",
+    "--button-secondary-bgColor": "#ffffff",
+    "--button-tertiary-bgColor": "#ffffff",
+    "--button-primary-borderColor": "#D0006F",
+    "--button-secondary-borderColor": "#D0006F",
+    "--button-tertiary-borderColor": "#3C4242",
+    "--button-primary-textColor": "#ffffff",
+    "--button-secondary-textColor": "#D0006F",
+    "--button-tertiary-textColor": "#3C4242",
+    "--popup-backdrop-color": "#3C4242",
+    "--table-bgColor-1": "#C4CFCD",
+    "--tableHeader": "#D8DFDE",
+    "--tableRowBG-1": "#ffffff",
+    "--tableRowBG-2": "#EBEFEE",
+    "--tableHighlight": "#E6CCDC",
+    "--tabsOn": "#D0006F",
+    "--tabsOff": "#EBEFEE",
+    "--inpage-textColor-1": "#E366A9",
+    "--icon-color-light": "#ffffff",
+    "--icon-color-dark": "#3C4242"
+  },
+  "_signals": {
+    "filteredInterstitials": 1,
+    "distinctHeadings": 10,
+    "mainTextLen": 11631,
+    "realImageCount": 20,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 4433
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "astrazenecauklimited.tt.omtrdc.net",
+        "path": "/rest/v1/delivery",
+        "query": [
+          "client",
+          "sessionId",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://astrazenecauklimited.tt.omtrdc.net/rest/v1/delivery",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.myastrazeneca.ch",
+        "path": "/bin/secureCookies",
+        "query": [
+          "cookieName"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.myastrazeneca.ch/bin/secureCookies",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/init",
+        "query": [
+          "dh",
+          "dnt",
+          "dw",
+          "gdpr",
+          "href",
+          "ori",
+          "p",
+          "page",
+          "pxr",
+          "ref",
+          "res",
+          "ret",
+          "s",
+          "time",
+          "title",
+          "to",
+          "tz",
+          "u",
+          "url",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 13,
+        "hits": 1,
+        "example": "https://us01.rec.mouseflow.com/init",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.myastrazeneca.ch",
+        "path": "/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/jcr:content.socialFeaturesPost.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 21,
+        "hits": 1,
+        "example": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/jcr:content.socialFeaturesPost.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "us01.rec.mouseflow.com",
+        "path": "/html",
+        "query": [
+          "gz",
+          "page",
+          "session",
+          "website"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://us01.rec.mouseflow.com/html",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "tags.tiqcdn.com",
+        "count": 4
+      },
+      {
+        "host": "policy.cookiereports.com",
+        "count": 2
+      },
+      {
+        "host": "rum.hlx.page",
+        "count": 1
+      },
+      {
+        "host": "cdn.mouseflow.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [
+      "aem-sites"
+    ],
+    "forms": [
+      {
+        "action": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+        "hasAction": false,
+        "method": "get",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "search-text-box"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 2,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 2,
+      "thirdPartyEndpoints": 3,
+      "thirdPartyScriptHosts": 4,
+      "inlineDataBlobs": 0,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/en-startseite-therapiegebiete-onkologie-leberkrebs-html.png",
+  "renderedHtml": "pages/en-startseite-therapiegebiete-onkologie-leberkrebs-html.html",
+  "slots": {
+    "pageType": "article",
+    "headline": {
+      "value": "Liver and gallbladder cancer",
+      "source": "census headings h1: #container-aa0cbd9faa > div > div > div:nth-of-type(2) > h1"
+    },
+    "deck": {
+      "value": "Information on hepatocellular and bilia…",
+      "source": "census headings h2: #title-12e81e70fd > h2"
+    },
+    "byline": {
+      "value": null,
+      "source": "none on page — articles carry no author line"
+    },
+    "meta": {
+      "value": "CH-13077 -Revision date 07/2026",
+      "source": "body text /CH-\\d+ … Revision date/ (approval-code module)"
+    },
+    "lead-image": {
+      "value": {
+        "src": "https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/therapiegebiete/onkologie/leberkrebs/_jcr_content/root/container/container_copy_copy/teaser.coreimg.80.1920.jpeg/1724999586463/liver-cancer-banner.jpeg",
+        "alt": "liver-cancer-banner",
+        "mobile": "https://www.myastrazeneca.ch/content/dam/intelligentcontent/portals/hcp/ch/en/home/therapy-areas/oncology/liver-and-gallbladder-cancer/liver-cancer-banner-mobile.jpg"
+      },
+      "source": "media.imgs (div.teaser.teaser--home-hero)"
+    },
+    "body": {
+      "value": {
+        "sections": [
+          {
+            "level": "h2",
+            "text": "Information on hepatocellular and bilia…"
+          },
+          {
+            "level": "h4",
+            "text": "Mortality"
+          },
+          {
+            "level": "h4",
+            "text": "Survival odds"
+          },
+          {
+            "level": "h4",
+            "text": "Cause"
+          },
+          {
+            "level": "h4",
+            "text": "Symptoms"
+          },
+          {
+            "level": "h4",
+            "text": "Diagnosis"
+          },
+          {
+            "level": "h4",
+            "text": "Treatment of liver cancer"
+          },
+          {
+            "level": "h4",
+            "text": "Treatment of gallbladder cancer"
+          }
+        ],
+        "paragraphCount": 36,
+        "firstParagraph": "Primary liver cancer is a hepatocellular carcinoma in 75-85% of cases.1 In 2022, there were > 860,000 new cases of liver cancer worldwide and > 750,000 people died from liver cancer.1 Men are more commonly affected than women: both the incidence and mortality rates are two to three times higher in men than in women.1"
+      },
+      "source": "pages/<slug>.json#headings + #body"
+    },
+    "key-figures": {
+      "value": {
+        "module": "candidate-72e792b",
+        "cards": 3
+      },
+      "source": "div.teaser.teaser--image-top-text-bottom.teaser--bgColor-supporting-1"
+    },
+    "media-text": {
+      "value": [
+        "Symptoms",
+        "Diagnosis",
+        "Treatment of liver cancer",
+        "Treatment of gallbladder cancer"
+      ],
+      "source": "module candidate-92890fd"
+    },
+    "references": {
+      "value": {
+        "module": "candidate-5de5354",
+        "selector": "div.text.text--small",
+        "externalLinks": 5
+      },
+      "source": "rendered DOM \"References\" + div.text.text--small"
+    },
+    "pullquotes": [],
+    "related": [
+      {
+        "kind": "cta-band",
+        "module": "candidate-1738247",
+        "title": "Useful product information",
+        "cta": "Discover now",
+        "selector": "#container-20c8da8ee8 > div > div > h3"
+      }
+    ]
+  }
+}

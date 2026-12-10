@@ -1,0 +1,42 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-10T08:02:57.631Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.myastrazeneca.ch/",
+    "da": {
+      "org": "aemcoder",
+      "site": "63d55235",
+      "ref": "main"
+    },
+    "liveHost": "main--63d55235--aemcoder.aem.live",
+    "site": "63d55235"
+  },
+  "scope": {
+    "pages": 15,
+    "discovered": 15,
+    "capped": false,
+    "pageCap": null
+  },
+  "lastRun": {
+    "at": "2026-12-10T12:08:17.127Z",
+    "pages": {
+      "total": 15,
+      "verified": 15,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 10,
+      "converted": 0,
+      "pending": 10
+    },
+    "verifyFailures": 0
+  }
+}

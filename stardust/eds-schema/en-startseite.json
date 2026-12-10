@@ -1,0 +1,25 @@
+{
+ "source": "file:///workspace/63d55235/stardust/prototypes/en-startseite-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "teaser",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Welcome to myAstraZeneca!"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Discover comprehensive information about our therapy areas and products."
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

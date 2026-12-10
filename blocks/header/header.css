@@ -1,273 +1,632 @@
-/* header and nav layout */
-header .nav-wrapper {
-  background-color: var(--background-color);
+/* stylelint-disable no-descending-specificity -- state rules (.open, :hover) follow their base */
+
+/* header — language bar + header row + mega menu (lifted from stardust/prototypes/canon.css) */
+
+/* ---- Language bar ---- */
+header .languagenavigation {
   width: 100%;
-  z-index: 2;
-  position: fixed;
-}
-
-header nav {
-  box-sizing: border-box;
-  display: grid;
-  grid-template:
-    'hamburger brand tools' var(--nav-height)
-    'sections sections sections' 1fr / auto 1fr auto;
-  align-items: center;
-  gap: 0 24px;
   margin: auto;
-  max-width: 1248px;
-  height: var(--nav-height);
-  padding: 0 24px;
-  font-family: var(--body-font-family);
+  padding: 8px 16px;
+  border-top: 1px solid var(--border-color-1);
+  font-family: var(--font-title);
+  font-size: 10px;
+  line-height: 18px;
 }
 
-header nav[aria-expanded='true'] {
-  grid-template:
-    'hamburger brand' var(--nav-height)
-    'sections sections' 1fr
-    'tools tools' var(--nav-height) / auto 1fr;
-  overflow-y: auto;
-  min-height: 100dvh;
-}
-
-@media (width >= 900px) {
-  header .nav-wrapper {
-    position: relative;
-  }
-
-  header nav {
-    display: flex;
-    justify-content: space-between;
-    gap: 0 32px;
-    max-width: 1264px;
-    padding: 0 32px;
-  }
-}
-
-header nav p {
+header .langnav ul {
+  display: flex;
+  justify-content: flex-end;
+  list-style: none;
   margin: 0;
-  line-height: 1;
+  padding: 0;
 }
 
-header nav a:any-link {
-  color: currentcolor;
+header .langnav li {
+  border-right: 1px solid var(--border-color-4);
+  line-height: 12px;
 }
 
-/* hamburger */
-header nav .nav-hamburger {
-  grid-area: hamburger;
-  height: 22px;
+header .langnav li:first-child {
+  border-left: 1px solid var(--border-color-4);
+}
+
+header .langnav a {
+  padding: 0 6px;
+  text-transform: uppercase;
+}
+
+header .langnav li.active {
+  color: var(--text-color-interaction);
+}
+
+@media (width >= 1280px) {
+  header .languagenavigation {
+    box-sizing: content-box;
+    width: var(--content-max);
+    padding-left: calc((100% - var(--content-max)) / 2);
+    padding-right: calc((100% - var(--content-max)) / 2);
+  }
+}
+
+/* ---- Header row ---- */
+header .header-bar {
+  display: block;
+  padding: 10px 0;
+  border-top: 1px solid var(--border-color-1);
+  border-bottom: 1px solid var(--border-color-1);
+  font-family: var(--font-title);
+  font-size: 14px;
+  line-height: 16px;
+}
+
+header .header-inner {
+  position: relative;
+  z-index: 20;
   display: flex;
   align-items: center;
+  width: 100%;
+  max-width: 100%;
+  min-height: 35px;
+  margin: auto;
+  padding: 0 16px;
 }
 
-header nav .nav-hamburger button {
-  height: 22px;
-  margin: 0;
-  border: 0;
-  border-radius: 0;
-  padding: 0;
-  background-color: var(--background-color);
-  color: inherit;
-  overflow: initial;
-  text-overflow: initial;
-  white-space: initial;
+header .header-logo {
+  min-width: 82px;
+  max-width: 120px;
+  line-height: 0;
 }
 
-header nav .nav-hamburger-icon,
-header nav .nav-hamburger-icon::before,
-header nav .nav-hamburger-icon::after {
-  box-sizing: border-box;
+header .header-logo a {
   display: block;
-  position: relative;
-  width: 20px;
 }
 
-header nav .nav-hamburger-icon::before,
-header nav .nav-hamburger-icon::after {
-  content: '';
-  position: absolute;
-  background: currentcolor;
+header .header-logo :is(picture, img) {
+  display: block;
 }
 
-header nav[aria-expanded='false'] .nav-hamburger-icon,
-header nav[aria-expanded='false'] .nav-hamburger-icon::before,
-header nav[aria-expanded='false'] .nav-hamburger-icon::after {
-  height: 2px;
-  border-radius: 2px;
-  background: currentcolor;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon::before {
-  top: -6px;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon::after {
-  top: 6px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon {
-  height: 22px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon::before,
-header nav[aria-expanded='true'] .nav-hamburger-icon::after {
-  top: 3px;
-  left: 1px;
-  transform: rotate(45deg);
-  transform-origin: 2px 1px;
-  width: 24px;
-  height: 2px;
-  border-radius: 2px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon::after {
-  top: unset;
-  bottom: 3px;
-  transform: rotate(-45deg);
-}
-
-@media (width >= 900px) {
-  header nav .nav-hamburger {
-    display: none;
-    visibility: hidden;
-  }
-}
-
-/* brand */
-header .nav-brand {
-  grid-area: brand;
-  flex-basis: 128px;
-  font-size: var(--heading-font-size-s);
-  font-weight: 700;
-  line-height: 1;
-}
-
-header nav .nav-brand img {
-  width: 128px;
+header .header-logo img {
+  width: 82px;
   height: auto;
 }
 
-/* sections */
-header nav .nav-sections {
-  grid-area: sections;
-  flex: 1 1 auto;
-  display: none;
-  visibility: hidden;
+header .mega-menu {
+  order: 3;
+  width: auto;
+  min-width: 20px;
+  margin-left: 12px;
+  font-size: 14px;
 }
 
-header nav[aria-expanded='true'] .nav-sections {
-  display: block;
-  visibility: visible;
-  align-self: start;
-}
-
-header nav .nav-sections ul {
-  list-style: none;
-  padding-left: 0;
-  font-size: var(--body-font-size-s);
-}
-
-header nav .nav-sections ul > li {
-  font-weight: 500;
-}
-
-header nav .nav-sections .nav-drop > button {
-  all: unset;
-  display: inline-block;
+header .header-tools {
   position: relative;
-  padding-right: 16px;
+  order: 2;
+  display: flex;
+  align-items: center;
+  width: auto;
+  margin: 0 0 0 auto;
+}
+
+@media (width >= 768px) {
+  header .header-logo img {
+    width: 120px;
+  }
+}
+
+@media (width >= 1024px) {
+  header .mega-menu {
+    flex: 1;
+    order: 0;
+    margin-left: 0;
+  }
+
+  header .header-tools {
+    flex: 0 1 auto;
+    order: 0;
+    margin: 0;
+  }
+}
+
+@media (width >= 1280px) {
+  header .header-inner {
+    max-width: var(--content-max);
+    padding: 0;
+  }
+}
+
+/* login (secondary button) */
+header .header-login p {
+  display: contents;
+}
+
+header .header-login a {
+  display: inline-block;
+  padding: 6px 16px;
+  border: 1px solid var(--button-secondary-border-color);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--button-secondary-text-color);
+  font-family: var(--font-medium);
+  font-size: 12px;
+  font-weight: normal;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+header .header-login a:hover {
+  opacity: 0.8;
+  color: var(--button-secondary-text-color);
+  text-decoration: none;
+}
+
+/* search toggle (field is inert — dynamics disposition); the toggle adds .searchbox-enabled */
+header .searchbox {
+  position: absolute;
+  right: calc(100% + 6px);
+  z-index: 2;
+  width: 928px;
+  max-width: 40px;
+  overflow: hidden;
+  background-color: transparent;
+  transition: all 0.5s;
+}
+
+header .searchbox.searchbox-enabled {
+  max-width: calc(100vw - 150px);
+  background-color: var(--bg-color-supporting-2);
+}
+
+header .searchbox-field {
+  display: flex;
+  align-items: center;
+  height: 40px;
+}
+
+header .searchbox-toggle {
+  display: flex;
+  flex: 0 0 40px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-color-body-1);
+  font-size: 18px;
   cursor: pointer;
 }
 
-header nav .nav-sections .nav-drop > button::after {
-  content: '';
+header .searchbox-toggle .glyph {
+  padding: 0 12px;
+  white-space: nowrap;
+}
+
+header .searchbox-input {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  padding: 4px 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--text-color-body-1);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+header .searchbox.searchbox-enabled .searchbox-field {
+  border: 1px solid var(--border-color-7);
+  border-radius: 2px;
+}
+
+@media (width >= 1024px) {
+  header .searchbox.searchbox-enabled {
+    max-width: 928px;
+  }
+}
+
+/* ---- Mega menu: mobile (<1024) hamburger + drill-down overlay; desktop click panels ---- */
+header .megamenu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header .megamenu a {
+  text-decoration: none;
+}
+
+header .megamenu-header {
+  position: relative;
+  min-width: 22px;
+  min-height: 30px;
+}
+
+header .megamenu-hamburger-box {
   position: absolute;
-  top: 0.5em;
-  right: 2px;
-  transform: rotate(135deg);
-  width: 6px;
-  height: 6px;
-  border: 2px solid currentcolor;
-  border-radius: 0 1px 0 0;
-  border-width: 2px 2px 0 0;
+  top: 2px;
+  right: 0;
+  z-index: 2;
+  display: block;
+  width: 20px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  visibility: visible;
+  cursor: pointer;
 }
 
-header nav .nav-sections .nav-drop > button[aria-expanded='true']::after {
-  top: unset;
-  bottom: 0.5em;
-  transform: rotate(315deg);
+header .megamenu-hamburger {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--bg-color-secondary-3);
 }
 
-header nav .nav-sections .nav-drop > button:focus-visible {
-  outline: 2px solid currentcolor;
-  outline-offset: 2px;
+header .megamenu-hamburger-top {
+  top: 8px;
 }
 
-header nav .nav-sections ul > li > ul {
-  margin-top: 0;
+header .megamenu-hamburger-bottom {
+  top: 16px;
 }
 
-header nav .nav-sections ul > li > ul > li {
-  font-weight: 400;
+header .megamenu-hamburger-box[aria-expanded="true"] .megamenu-hamburger-top {
+  transform: rotate(45deg);
+  transform-origin: 5px 5px;
 }
 
-header nav .nav-sections .nav-drop > button[aria-expanded='false'] + ul {
+header .megamenu-hamburger-box[aria-expanded="true"] .megamenu-hamburger-bottom {
+  transform: rotate(-45deg);
+  transform-origin: 6px -1px;
+}
+
+header .megamenu {
+  position: fixed;
+  inset: var(--menu-top, 86px) 0 0;
+  z-index: 1000;
+  display: none;
+  padding: 0 16px;
+  overflow: auto;
+  background: var(--bg-color-supporting-1);
+  box-shadow: 0 6px 12px rgb(0 0 0 / 18%);
+}
+
+header .megamenu.show {
+  display: block;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+header .megamenu-bar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  gap: 0;
+}
+
+header .level-0 {
+  padding: 7px 0 0;
+  cursor: pointer;
+}
+
+header .megamenu-toggle {
+  all: unset;
+  display: inline;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+header .megamenu-toggle:focus-visible,
+header .megamenu-content:focus-visible,
+header .megamenu-back:focus-visible {
+  outline: auto 1px;
+}
+
+header .megamenu-toggle .glyph {
+  float: right;
+  font-size: 14px;
+}
+
+/* observed live: the top-level items do not change colour on hover (motion-observe) */
+header .megamenu-toggle:hover,
+header .level-0 > a:hover {
+  color: inherit;
+}
+
+header .level-0 > .megamenu-toggle,
+header .level-0 > a {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--table-bg-color-1);
+  font-family: var(--font-title);
+  font-size: 14px;
+  line-height: 18px;
+}
+
+header .megamenu-item.open > .megamenu-toggle,
+header .megamenu-item.open > .megamenu-content {
+  color: var(--bg-color-core-3);
+}
+
+header .megamenu-item.open > .megamenu-toggle .glyph,
+header .megamenu-item.open > .megamenu-content .glyph {
   display: none;
 }
 
-@media (width >= 900px) {
-  header nav .nav-sections {
+header .megamenu-back {
+  display: none;
+  width: 100%;
+  margin: 0;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--table-bg-color-1);
+  background: none;
+  color: var(--text-color-title-1);
+  font: inherit;
+  font-size: 14px;
+  line-height: 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+header .megamenu-back .glyph {
+  float: left;
+  padding-right: 16px;
+}
+
+/* drill-down: only the deepest open item stays, with its Back button and its children */
+header .megamenu-item.open:not(:has(.megamenu-item.open)) > .megamenu-back {
+  display: block;
+}
+
+header .megamenu-bar:has(> li.open) > li:not(.open),
+header .megamenu-panel:has(> li.open) > li:not(.open),
+header .megamenu-sub:has(> li.open) > li:not(.open) {
+  display: none;
+}
+
+header .megamenu-item.open:has(.megamenu-item.open) > .megamenu-toggle,
+header .megamenu-item.open:has(.megamenu-item.open) > .megamenu-content {
+  display: none;
+}
+
+header .megamenu-panel {
+  position: static;
+  z-index: 1;
+  display: none;
+  flex-direction: column;
+  width: auto;
+  height: calc(85vh - 90px);
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  background: none;
+  cursor: default;
+}
+
+header .megamenu-item.open > .megamenu-panel {
+  display: flex;
+}
+
+header .megamenu-item:has(.megamenu-item.open) > .megamenu-panel {
+  height: auto;
+}
+
+header .megamenu-panel > li {
+  position: relative;
+  left: 0;
+  display: block;
+  width: auto;
+}
+
+header .megamenu-panel > li.megamenu-viewall {
+  margin-top: auto;
+}
+
+header .megamenu-content {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 8px 4px 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--table-bg-color-1);
+  background: none;
+  color: var(--text-color-body-1);
+  font-family: var(--font-title);
+  font-size: 16px;
+  line-height: 18px;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+header .megamenu-content:hover {
+  color: var(--text-color-interaction);
+}
+
+header .megamenu-content .glyph {
+  display: inline;
+  float: right;
+}
+
+header .megamenu-sub {
+  position: static;
+  top: 0;
+  display: none;
+  grid-template-columns: repeat(auto-fill, minmax(0, 229px));
+  grid-template-rows: repeat(10, auto);
+  grid-auto-flow: column;
+  width: auto;
+  padding-left: 0;
+  border-left: 0;
+  white-space: normal;
+}
+
+header .megamenu-item.open > .megamenu-sub {
+  display: block;
+}
+
+header .megamenu-sub .megamenu-content {
+  width: 100%;
+  white-space: normal;
+}
+
+@media (width >= 1024px) {
+  header .megamenu-header {
+    position: static;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  header .megamenu-hamburger-box {
+    visibility: hidden;
+  }
+
+  header .megamenu {
+    position: static;
+    z-index: auto;
     display: block;
-    visibility: visible;
+    padding: 0;
+    overflow: visible;
+    background: none;
+    box-shadow: none;
+  }
+
+  header .megamenu-bar {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+
+  header .level-0 {
+    padding: 7px 10px 8px;
+  }
+
+  header .level-0 > .megamenu-toggle {
+    display: inline;
+    width: auto;
+    box-sizing: content-box;
+    padding: 0;
+    border-bottom: 0;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  header .level-0 > a {
+    display: inline;
+    width: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+
+  header .megamenu-toggle .glyph {
+    float: none;
+  }
+
+  header .megamenu-item.open > .megamenu-toggle .glyph {
+    display: inline;
+  }
+
+  header .megamenu-item.open:not(:has(.megamenu-item.open)) > .megamenu-back {
+    display: none;
+  }
+
+  header .megamenu-bar:has(> li.open) > li:not(.open),
+  header .megamenu-sub:has(> li.open) > li:not(.open) {
+    display: list-item;
+  }
+
+  header .megamenu-panel:has(> li.open) > li:not(.open) {
+    display: flex;
+  }
+
+  header .megamenu-item.open:has(.megamenu-item.open) > .megamenu-toggle {
+    display: inline;
+  }
+
+  header .megamenu-item.open:has(.megamenu-item.open) > .megamenu-content {
+    display: block;
+  }
+
+  header .megamenu-panel {
+    position: absolute;
+    top: calc(100% + 9px);
+    left: calc(50% - 50vw);
+    width: 100vw;
+    height: 75vh;
+    padding: 32px 32px 38px;
+    overflow: hidden;
+    background: var(--bg-color-supporting-1);
+  }
+
+  header .megamenu-item:has(.megamenu-item.open) > .megamenu-panel {
+    height: 75vh;
+  }
+
+  header .megamenu-panel > li {
+    display: flex;
+    width: max-content;
+  }
+
+  header .megamenu-content {
+    width: 220px;
+    padding: 8px 20px 8px 8px;
+    border-bottom: 0;
+  }
+
+  header .megamenu-content .glyph {
+    display: none;
+  }
+
+  header .megamenu-sub {
+    position: absolute;
+    left: 252px;
+    padding-left: 16px;
+    border-left: 1px solid var(--table-bg-color-1);
+  }
+
+  header .megamenu-item.open > .megamenu-sub {
+    display: grid;
+  }
+
+  header .megamenu-sub .megamenu-content {
+    width: 229px;
+  }
+
+  header .megamenu-sub-l3 {
+    left: 270px;
+    width: 312px;
     white-space: nowrap;
   }
 
-  header nav .nav-sections ul {
-    display: flex;
-    gap: 24px;
-    margin: 0;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li {
-    flex: 0 1 auto;
-    position: relative;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > ul {
-    display: none;
-    position: relative;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > button[aria-expanded='true'] + ul {
+  header .megamenu-item.open > .megamenu-sub-l3 {
     display: block;
-    position: absolute;
-    left: -24px;
-    width: 200px;
-    top: 150%;
-    padding: 16px;
-    background-color: var(--light-color);
-    white-space: initial;
   }
 
-  header nav .nav-sections .default-content-wrapper > ul > li > ul::before {
-    content: '';
-    position: absolute;
-    top: -8px;
-    left: 16px;
-    width: 0;
-    height: 0;
-    border-left: 8px solid transparent;
-    border-right: 8px solid transparent;
-    border-bottom: 8px solid var(--light-color);
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > ul > li {
-    padding: 8px 0;
+  header .megamenu-sub-l3 .megamenu-content {
+    width: auto;
+    white-space: nowrap;
   }
 }
 
-/* tools */
-header nav .nav-tools {
-  grid-area: tools;
+@media (width >= 1440px) {
+  header .megamenu-panel > li {
+    left: calc(50% - 650px);
+  }
 }

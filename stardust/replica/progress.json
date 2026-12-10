@@ -1,0 +1,575 @@
+{
+  "archetypes": {
+    "landing": {
+      "slug": "en-startseite-html",
+      "liveUrl": "https://www.myastrazeneca.ch/en/startseite.html",
+      "prototype": "stardust/prototypes/en-startseite-html-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/en-startseite-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "contentRoot": ".root > .cmp-container > .container.responsivegrid",
+      "canonOwner": true,
+      "status": "pass",
+      "rounds": {
+        "360": 3,
+        "1440": 3
+      },
+      "gate": {
+        "360": {
+          "round": "iter3",
+          "pixelPct": 0.01,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0,
+            "acceptedOwner": 1,
+            "advisory": 175
+          },
+          "visualDiffFlags": 0,
+          "clipped": 0,
+          "units": "3 compared, 0 off",
+          "overflow": false,
+          "chromeParity": "pass",
+          "cropHeader": 0,
+          "cropFooter": 0,
+          "headerContract": "CAPPED (1 instrument class)",
+          "verdict": "pass"
+        },
+        "1440": {
+          "round": "iter3",
+          "pixelPct": 0.04,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0,
+            "acceptedOwner": 1,
+            "advisory": 175
+          },
+          "visualDiffFlags": 0,
+          "clipped": 0,
+          "units": "3 compared, 0 off",
+          "overflow": false,
+          "chromeParity": "pass (1 accepted)",
+          "cropHeader": 0,
+          "cropFooter": 0.33,
+          "headerContract": "CAPPED (1 instrument class)",
+          "capProbe": "PASS at 2560 (0 of 4 rows failed)",
+          "verdict": "pass"
+        }
+      },
+      "residuals": [
+        "Hidden personalisation rows (#specialityParentDiv 'Your Speciality', #interestParentDiv 'Your Interests', class .hidden, JS carousels) not authored: hidden at rest on live; content-diff MISSING BODY advisory only.",
+        "Header contract @390: control-missing (unnamed live hamburger vs build toggle named 'Mobile Navigation Menu') classed instrument; build-side drill-down states therefore not paired against the source's 390 states (source record was budget-truncated).",
+        "Header contract compare-2 ran against a stale build record (explore still running) and consumed a counted round.",
+        "Desktop mega-menu level-1/level-2 open states were not recorded on the source (contract 1440: hover/click null); build opens them on click per the source CSS (.open) — state-extra warnings.",
+        "Revision id (#vivo-id-wrap) top offset is a fixed per-breakpoint value (300px >=768, 465px below) reproducing the live JS placement; widths between the gate widths are approximate.",
+        "Spacing/heading/footer tiers between 480-1439 use the 360/1440 values at a 768/1024/1280 split (source CSS has per-range rules only partially lifted)."
+      ],
+      "motion": {
+        "observed": [
+          "hover .cmp-teaser__description a: color -> #D0006F",
+          "hover #loginHeader: opacity -> .8",
+          "hover .cmp-languagenavigation__item-link: color -> #D0006F",
+          "click .cmp-searchbox__icon: class searchbox-enabled + background-color transition 500ms"
+        ],
+        "implemented": [
+          "a:hover color (card + language links)",
+          "#loginHeader:hover opacity .8",
+          ".searchbox.searchbox-enabled, transition all .5s"
+        ],
+        "dead": [
+          "hover .cmp-teaser__action-link (no change; source :hover opacity rule never applied)",
+          "hover .cmp-megamenu__item--level-0",
+          "hover #FooterLinks a",
+          "hover .teaser--image-top-text-bottom",
+          "header scroll-morph",
+          "searchbox widget transform/scroll"
+        ],
+        "evidence": [
+          "stardust/replica/motion/en-startseite-html-live.json",
+          "stardust/replica/motion/en-startseite-html-build.json",
+          "stardust/replica/motion/en-startseite-html-compare.json"
+        ],
+        "compare": "5 parity, 0 missing, 0 extra, 1 advisory (max-width transition, incidental)"
+      },
+      "at": "2026-12-10"
+    },
+    "article": {
+      "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "liveUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "prototype": "stardust/prototypes/en-startseite-therapiegebiete-cvrm-diabetes-html-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/article.css",
+        "stardust/prototypes/en-startseite-therapiegebiete-cvrm-diabetes-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "contentRoot": ".root > .cmp-container > .container.responsivegrid",
+      "gateFlags": "--consent \"#CookieReportsBannerAZ .wscrOk\" --dismiss \"#CookieReportsBannerAZ,#CookieReportsOverlay\"",
+      "canonOwner": false,
+      "canonChanged": false,
+      "modules": [
+        "breadcrumb",
+        "page-hero (canon teaser--home-hero)",
+        "social-actions",
+        "stat feature cards (canon .cards)",
+        "media-text (default image-left, --image-right)",
+        "references (.text--small + .references__list)",
+        "product-info CTA band (canon .cta-band, no desktop image)",
+        "approval-code (canon .vivo)"
+      ],
+      "status": "pass",
+      "rounds": {
+        "360": 3,
+        "1440": 3
+      },
+      "gate": {
+        "360": {
+          "round": "iter4 (confirm)",
+          "pixelPct": 0.03,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0,
+            "acceptedOwner": 1,
+            "advisory": 176
+          },
+          "visualDiffFlags": "1 advisory (IMAGE DID NOT LOAD on live: produkt-informationen-mobile.jpg)",
+          "clipped": 0,
+          "units": "3 compared, 0 off",
+          "overflow": false,
+          "chromeParity": "pass",
+          "cropHeader": 0.91,
+          "cropFooter": 0,
+          "verdict": "pass"
+        },
+        "1440": {
+          "round": "iter4 (confirm)",
+          "pixelPct": 0.04,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0,
+            "acceptedOwner": 1,
+            "advisory": 177
+          },
+          "visualDiffFlags": 0,
+          "clipped": 0,
+          "units": "3 compared, 0 off (stat-feature-cards)",
+          "overflow": false,
+          "chromeParity": "pass (1 accepted)",
+          "cropHeader": 0.43,
+          "cropFooter": 0.33,
+          "capProbe": "PASS at 2560 (0 of 11 rows failed)",
+          "verdict": "pass"
+        }
+      },
+      "residuals": [
+        "Rounds iter1/iter2 were spent on a capture trap: the CookieReports banner + whitening overlay appeared on the live captures (22.6%/23.8%); --dismiss alone only clicks, --consent '#CookieReportsBannerAZ .wscrOk' cleared it (iter3 0.04%/0.03%).",
+        "Live 'Useful product information' band: the mobile image (produkt-informationen-mobile.jpg) never loads on live (natural 0x0, 16x16 box); the prototype reproduces the 16x16 box with the real file (img.img--unloaded). Migrate should decide whether to restore the full image.",
+        "Header/footer logo on this page references media/diabetes/astrazeneca-logo.svg (copy of canon az-logo.svg) — chrome-parity pairs icons by file name and the diabetes live page's signature did not pair with az-logo.svg.",
+        "Breadcrumb separator: the source's Font Awesome U+F04B glyph (face not captured) drawn as a CSS triangle of the measured size.",
+        "Hidden social popups (share/mail, 'errorMessage', 'requestToSignInContent' placeholders) authored hidden, verbatim as captured; social actions static (dynamics disposition)."
+      ],
+      "motion": {
+        "observed": [],
+        "implemented": [
+          "removed build-only hovers: breadcrumb links and reference links keep their colour (live: no hover diff)"
+        ],
+        "dead": [
+          "hover .cmp-breadcrumb__item-link",
+          "hover .cmp-socialFeatures__icon",
+          "hover .cmp-teaser__action-link",
+          "hover .text--small a",
+          "header scroll-morph"
+        ],
+        "evidence": [
+          "stardust/replica/motion/en-startseite-therapiegebiete-cvrm-diabetes-html-live.json",
+          "stardust/replica/motion/en-startseite-therapiegebiete-cvrm-diabetes-html-build.json",
+          "stardust/replica/motion/en-startseite-therapiegebiete-cvrm-diabetes-html-compare.txt"
+        ],
+        "compare": "0 parity, 0 missing, 0 extra, 0 advisory (6 dead/unobserved on live)"
+      },
+      "at": "2026-12-10"
+    },
+    "listing": {
+      "slug": "en-startseite-produkte-html",
+      "liveUrl": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+      "prototype": "stardust/prototypes/en-startseite-produkte-html-proposed.html",
+      "contentRoot": ".root > .cmp-container > .container.responsivegrid",
+      "gateFlags": "--consent \"#CookieReportsBannerAZ .wscrOk\" --dismiss \"#CookieReportsBannerAZ,#CookieReportsOverlay\"",
+      "canonOwner": false,
+      "canonChanged": false,
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/en-startseite-produkte-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/en-startseite-produkte-html.js"
+      ],
+      "modules": [
+        "page-hero (canon teaser--home-hero)",
+        "listing tabs (sticky tablist, therapy-area panels)",
+        "product cards with protected-CTA overlay",
+        "product-info CTA band",
+        "approval-code (canon .vivo)"
+      ],
+      "status": "pass",
+      "rounds": {
+        "360": 3,
+        "1440": 5
+      },
+      "gate": {
+        "360": {
+          "round": "iter3 (accept-residual)",
+          "pixelPct": 0.02,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0
+          },
+          "clipped": 2,
+          "overflow": false,
+          "chromeParity": "pass",
+          "verdict": "pass (residual accepted)"
+        },
+        "1440": {
+          "round": "iter5",
+          "pixelPct": 0.06,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0
+          },
+          "clipped": 0,
+          "overflow": false,
+          "chromeParity": "pass (1 accepted)",
+          "verdict": "pass",
+          "capProbe": "PASS at 2560 (0 of 4 rows failed, cap-iter2)"
+        }
+      },
+      "residuals": [
+        "1440: extend decision recorded — iter2 spent on the CookieReports banner in the frozen reference; iter4 failed on the sticky tab-bar motion fix (left the flow, -54px), corrected in iter5 (0.06%).",
+        "360: Clipped 2 (band h2 link 30px, Contact Us 29px inside the hero overflow box) — the live page clips the same two controls by the same amounts (clip-live.json); faithful replica of a source defect, accept-residual recorded. After the later tab-bar fix, measure at 360 still shows scrollHeight 2231 = live, scrollWidth 360.",
+        "source-spec: product-card titles Forxiga®/Xigduo® line-height 34→36 (the sup ® raises the line box); card and page heights identical, Δy -1 — logged, not iterated.",
+        "cap-iter (first) failed only because it ran without --main/consent; cap-iter2 with the content root passes."
+      ],
+      "motion": {
+        "observed": [
+          "hover .cmp-tabs__tab",
+          "hover .cmp-breadcrumb__item-link",
+          "class cmp-tabs__tab--active",
+          "class cmp-tabs__tablist--sticky",
+          "class cmp-tabs__tabpanel--active"
+        ],
+        "implemented": [
+          "hover .cmp-tabs__tab",
+          "hover .cmp-breadcrumb__item-link",
+          "class cmp-tabs__tab--active",
+          "class cmp-tabs__tablist--sticky",
+          "class cmp-tabs__tabpanel--active"
+        ],
+        "dead": [
+          "header scroll-morph",
+          "widget .cmp-tabs__tab:nth-child(2)",
+          "hover .cmp-container--protected-cta-content a",
+          "hover .cmp-socialFeatures__icon",
+          "hover .teaser--text-center .cmp-teaser__action-link"
+        ],
+        "evidence": [
+          "stardust/replica/motion/en-startseite-produkte-html-live.json",
+          "stardust/replica/motion/en-startseite-produkte-html-build.json",
+          "stardust/replica/motion/en-startseite-produkte-html-compare.json"
+        ],
+        "compare": "5 parity, 0 missing, 0 extra (5 dead/unobserved on live)"
+      },
+      "at": "2026-12-10"
+    },
+    "form": {
+      "slug": "en-startseite-contact-us-html",
+      "liveUrl": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+      "prototype": "stardust/prototypes/en-startseite-contact-us-html-proposed.html",
+      "contentRoot": ".root > .cmp-container > .container.responsivegrid",
+      "gateFlags": "--consent \"#CookieReportsBannerAZ .wscrOk\" --dismiss \"#CookieReportsBannerAZ,#CookieReportsOverlay\"",
+      "canonOwner": false,
+      "canonChanged": false,
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/en-startseite-contact-us-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/en-startseite-contact-us-html.js"
+      ],
+      "modules": [
+        "breadcrumb",
+        "contact-shell (dynamic form: fields, checkboxes, submit)",
+        "approval-code (canon .vivo)"
+      ],
+      "status": "pass",
+      "rounds": {
+        "360": 1,
+        "1440": 1
+      },
+      "gate": {
+        "360": {
+          "round": "iter1",
+          "pixelPct": 0.03,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0
+          },
+          "clipped": 0,
+          "overflow": false,
+          "chromeParity": "pass",
+          "verdict": "pass"
+        },
+        "1440": {
+          "round": "iter1",
+          "pixelPct": 0.08,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0
+          },
+          "clipped": 0,
+          "overflow": false,
+          "chromeParity": "pass (1 accepted)",
+          "verdict": "pass",
+          "capProbe": "PASS at 2560 (0 of 4 rows failed)"
+        }
+      },
+      "residuals": [
+        "source-spec compare: the only off row is the live header search box (role=\"contentinfo\") read as the footer section — documented instrument artefact; main sections Δh 0.",
+        "Form submission is host-bound: dispositioned in stardust/dynamic-features.md (owner batch); the prototype keeps the static form."
+      ],
+      "motion": {
+        "observed": [
+          "hover .cmp-dynamicform__submit-btn",
+          "hover .cmp-breadcrumb__item-link"
+        ],
+        "implemented": [
+          "hover .cmp-dynamicform__submit-btn",
+          "hover .cmp-breadcrumb__item-link"
+        ],
+        "dead": [
+          "header scroll-morph",
+          "hover .checkbox a",
+          "hover .cmp-socialFeatures__icon",
+          "hover .form-control"
+        ],
+        "evidence": [
+          "stardust/replica/motion/en-startseite-contact-us-html-live.json",
+          "stardust/replica/motion/en-startseite-contact-us-html-build.json",
+          "stardust/replica/motion/en-startseite-contact-us-html-compare.json"
+        ],
+        "compare": "2 parity, 0 missing, 0 extra (4 dead/unobserved on live)"
+      },
+      "at": "2026-12-10"
+    },
+    "unique": {
+      "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "liveUrl": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+      "prototype": "stardust/prototypes/en-startseite-therapiegebiete-onkologie-haematologie-html-proposed.html",
+      "contentRoot": ".root > .cmp-container > .container.responsivegrid",
+      "gateFlags": "--consent \"#CookieReportsBannerAZ .wscrOk\" --dismiss \"#CookieReportsBannerAZ,#CookieReportsOverlay\"",
+      "canonOwner": false,
+      "canonChanged": false,
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/en-startseite-therapiegebiete-onkologie-haematologie-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "modules": [
+        "page-hero (canon teaser--home-hero)",
+        "not-found text with link list",
+        "approval-code (canon .vivo)"
+      ],
+      "status": "pass",
+      "rounds": {
+        "360": 1,
+        "1440": 2
+      },
+      "gate": {
+        "360": {
+          "round": "iter1",
+          "pixelPct": 0.06,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0
+          },
+          "clipped": 0,
+          "overflow": false,
+          "chromeParity": "pass",
+          "verdict": "pass"
+        },
+        "1440": {
+          "round": "iter2",
+          "pixelPct": 0.12,
+          "deltaH": 0,
+          "contentDiff": {
+            "red": 0,
+            "nothingLost": 0
+          },
+          "clipped": 0,
+          "overflow": false,
+          "chromeParity": "pass (1 accepted)",
+          "verdict": "pass",
+          "capProbe": "PASS at 2560 (0 of 3 rows failed)"
+        }
+      },
+      "residuals": [
+        "The source serves a soft-404 (German chrome) for this URL; replicated as captured, not fixed.",
+        "source-spec: live search box read as footer — instrument artefact; main sections Δh 0."
+      ],
+      "motion": {
+        "observed": [],
+        "implemented": [],
+        "dead": [
+          "header scroll-morph",
+          "hover .text--link-color-title-2 a"
+        ],
+        "evidence": [
+          "stardust/replica/motion/en-startseite-therapiegebiete-onkologie-haematologie-html-live.json",
+          "stardust/replica/motion/en-startseite-therapiegebiete-onkologie-haematologie-html-build.json",
+          "stardust/replica/motion/en-startseite-therapiegebiete-onkologie-haematologie-html-compare.json"
+        ],
+        "compare": "0 parity, 0 missing, 0 extra (2 dead/unobserved on live)"
+      },
+      "at": "2026-12-10"
+    }
+  },
+  "siblings": {
+    "en-startseite-therapiegebiete-cvrm-acutecare-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/cvrm/acutecare.html"
+    },
+    "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"
+    },
+    "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html"
+    },
+    "en-startseite-therapiegebiete-onkologie-brustkrebs-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/onkologie/brustkrebs.html"
+    },
+    "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+    },
+    "en-startseite-therapiegebiete-onkologie-leberkrebs-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/onkologie/leberkrebs.html"
+    },
+    "en-startseite-therapiegebiete-onkologie-lungenkrebs-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"
+    },
+    "en-startseite-therapiegebiete-ri-asthma-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/ri/asthma.html"
+    },
+    "en-startseite-therapiegebiete-ri-copd-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/ri/copd.html"
+    },
+    "en-startseite-therapiegebiete-ri-lupus-html": {
+      "archetype": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/en/startseite/therapiegebiete/ri/lupus.html"
+    }
+  }
+}

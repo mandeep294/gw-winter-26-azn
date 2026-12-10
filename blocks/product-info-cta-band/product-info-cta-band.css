@@ -1,0 +1,63 @@
+/* product-info-cta-band — canon .cta-band (teaser--text-image) */
+.product-info-cta-band {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-md) 0;
+}
+
+.product-info-cta-band .cta-band-image :is(picture, a) {
+  display: block;
+}
+
+.product-info-cta-band .cta-band-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.product-info-cta-band .cta-band-image .media-desktop {
+  display: none;
+}
+
+.product-info-cta-band .cta-band-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.product-info-cta-band .cta-band-content p {
+  margin: 0;
+}
+
+.product-info-cta-band .cta-band-action {
+  margin-top: auto;
+}
+
+@media (width >= 768px) {
+  .product-info-cta-band {
+    flex-direction: row;
+  }
+
+  .product-info-cta-band .cta-band-content {
+    order: 1;
+    width: 50%;
+    padding: 0 15px 0 0;
+    text-align: left;
+  }
+
+  .product-info-cta-band .cta-band-image {
+    order: 2;
+    width: 50%;
+    padding: 0 0 0 15px;
+  }
+
+  .product-info-cta-band .cta-band-image .media-desktop {
+    display: block;
+  }
+
+  .product-info-cta-band .cta-band-image .media-mobile {
+    display: none;
+  }
+}

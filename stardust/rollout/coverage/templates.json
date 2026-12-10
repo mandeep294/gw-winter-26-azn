@@ -1,0 +1,138 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-10T08:02:57.631Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T12:08:17.127Z",
+  "templates": [
+    {
+      "id": "article",
+      "representativeSlug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+      "pages": [
+        "en-startseite-therapiegebiete-cvrm-acutecare-html",
+        "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+        "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+        "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+        "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+        "en-startseite-therapiegebiete-ri-asthma-html",
+        "en-startseite-therapiegebiete-ri-copd-html",
+        "en-startseite-therapiegebiete-ri-lupus-html"
+      ],
+      "pageCount": 10,
+      "blocks": [],
+      "delivery": {
+        "verified": 10,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-startseite-contact-us-html",
+      "representativeSlug": "en-startseite-contact-us-html",
+      "pages": [
+        "en-startseite-contact-us-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "approval-code",
+        "contact-form"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-startseite-html",
+      "representativeSlug": "en-startseite-html",
+      "pages": [
+        "en-startseite-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "approval-code",
+        "feature-card-trio",
+        "page-hero",
+        "product-info-cta-band"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-startseite-produkte-html",
+      "representativeSlug": "en-startseite-produkte-html",
+      "pages": [
+        "en-startseite-produkte-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "approval-code",
+        "page-hero",
+        "product-cards",
+        "product-info-cta-band",
+        "product-tabs"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "representativeSlug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "pages": [
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "approval-code",
+        "feature-card-trio",
+        "media-text-row",
+        "page-hero",
+        "product-info-cta-band",
+        "references",
+        "social-actions"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "representativeSlug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "pages": [
+        "en-startseite-therapiegebiete-onkologie-haematologie-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "approval-code",
+        "page-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

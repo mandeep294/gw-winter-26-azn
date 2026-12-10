@@ -1,0 +1,1207 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-10T12:11:17.200Z"
+  },
+  "pages": [
+    {
+      "path": "/en/startseite/contact-us",
+      "slug": "en-startseite-contact-us-html",
+      "file": "content/en/startseite/contact-us.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "contact-form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/produkte",
+      "slug": "en-startseite-produkte-html",
+      "file": "content/en/startseite/produkte.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "product-tabs",
+          "variants": []
+        },
+        {
+          "name": "product-cards",
+          "variants": []
+        },
+        {
+          "name": "product-cards",
+          "variants": []
+        },
+        {
+          "name": "product-cards",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": [
+            "band"
+          ]
+        },
+        {
+          "name": "approval-code",
+          "variants": [
+            "inline"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/cvrm/acutecare",
+      "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+      "file": "content/en/startseite/therapiegebiete/cvrm/acutecare.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": [
+            "wide-title"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "desktop-space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "space-md"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+      "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+      "file": "content/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "desktop-space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "space-md"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/cvrm/diabetes",
+      "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "file": "content/en/startseite/therapiegebiete/cvrm/diabetes.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "desktop-space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "space-md"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+      "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+      "file": "content/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "desktop-space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "space-md"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+      "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+      "file": "content/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+      "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+      "file": "content/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/onkologie/haematologie",
+      "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "file": "content/en/startseite/therapiegebiete/onkologie/haematologie.html",
+      "blocks": [
+        {
+          "name": "page-hero",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+      "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+      "file": "content/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "desktop-space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "space"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+      "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+      "file": "content/en/startseite/therapiegebiete/onkologie/lungenkrebs.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "desktop-space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "space-md"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/ri/asthma",
+      "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+      "file": "content/en/startseite/therapiegebiete/ri/asthma.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "desktop-space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "space-md"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/ri/copd",
+      "slug": "en-startseite-therapiegebiete-ri-copd-html",
+      "file": "content/en/startseite/therapiegebiete/ri/copd.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "in-page-nav",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md",
+            "p-gap"
+          ]
+        },
+        {
+          "name": "back-to-top",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "desktop-space"
+          ]
+        },
+        {
+          "name": "data-table",
+          "variants": [
+            "indent"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "data-table",
+          "variants": [
+            "indent",
+            "equal"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "back-to-top",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "space-md"
+          ]
+        },
+        {
+          "name": "data-table",
+          "variants": [
+            "indent",
+            "equal"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "data-table",
+          "variants": [
+            "indent",
+            "equal"
+          ]
+        },
+        {
+          "name": "back-to-top",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "space-md",
+            "p-gap"
+          ]
+        },
+        {
+          "name": "data-table",
+          "variants": [
+            "indent",
+            "equal"
+          ]
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "resource-cards",
+          "variants": []
+        },
+        {
+          "name": "back-to-top",
+          "variants": []
+        },
+        {
+          "name": "accordion",
+          "variants": []
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "space-md"
+          ]
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "back-to-top",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite/therapiegebiete/ri/lupus",
+      "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+      "file": "content/en/startseite/therapiegebiete/ri/lupus.html",
+      "blocks": [
+        {
+          "name": "breadcrumb",
+          "variants": []
+        },
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "social-actions",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "desktop-space-md"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "space"
+          ]
+        },
+        {
+          "name": "media-text-row",
+          "variants": [
+            "image-right",
+            "space-md"
+          ]
+        },
+        {
+          "name": "references",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/startseite",
+      "slug": "en-startseite-html",
+      "file": "content/en/startseite.html",
+      "blocks": [
+        {
+          "name": "page-hero",
+          "variants": []
+        },
+        {
+          "name": "feature-card-trio",
+          "variants": []
+        },
+        {
+          "name": "product-info-cta-band",
+          "variants": []
+        },
+        {
+          "name": "approval-code",
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "other": [
+    {
+      "path": "/de-chrome/footer",
+      "slug": null,
+      "file": "content/de-chrome/footer.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/de-chrome/nav",
+      "slug": null,
+      "file": "content/de-chrome/nav.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/footer",
+      "slug": null,
+      "file": "content/footer.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/nav",
+      "slug": null,
+      "file": "content/nav.html",
+      "kind": "chrome",
+      "blocks": []
+    }
+  ],
+  "blocks": {
+    "accordion": {
+      "pages": [
+        "/en/startseite/therapiegebiete/ri/copd"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "approval-code": {
+      "pages": [
+        "/en/startseite/produkte",
+        "/en/startseite/therapiegebiete/cvrm/acutecare",
+        "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+        "/en/startseite/therapiegebiete/cvrm/diabetes",
+        "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+        "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+        "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+        "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+        "/en/startseite/therapiegebiete/ri/asthma",
+        "/en/startseite/therapiegebiete/ri/lupus",
+        "/en/startseite"
+      ],
+      "variants": {
+        "inline": 1
+      },
+      "undocumented": [
+        "inline"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "back-to-top": {
+      "pages": [
+        "/en/startseite/therapiegebiete/ri/copd"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "breadcrumb": {
+      "pages": [
+        "/en/startseite/contact-us",
+        "/en/startseite/produkte",
+        "/en/startseite/therapiegebiete/cvrm/acutecare",
+        "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+        "/en/startseite/therapiegebiete/cvrm/diabetes",
+        "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+        "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+        "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+        "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+        "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+        "/en/startseite/therapiegebiete/ri/asthma",
+        "/en/startseite/therapiegebiete/ri/copd",
+        "/en/startseite/therapiegebiete/ri/lupus"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "cards": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "columns": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "contact-form": {
+      "pages": [
+        "/en/startseite/contact-us"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "data-table": {
+      "pages": [
+        "/en/startseite/therapiegebiete/ri/copd"
+      ],
+      "variants": {
+        "indent": 5,
+        "equal": 4
+      },
+      "undocumented": [
+        "equal",
+        "indent"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "feature-card-trio": {
+      "pages": [
+        "/en/startseite/therapiegebiete/cvrm/acutecare",
+        "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+        "/en/startseite/therapiegebiete/cvrm/diabetes",
+        "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+        "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+        "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+        "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+        "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+        "/en/startseite/therapiegebiete/ri/asthma",
+        "/en/startseite/therapiegebiete/ri/copd",
+        "/en/startseite/therapiegebiete/ri/lupus",
+        "/en/startseite"
+      ],
+      "variants": {
+        "wide-title": 1
+      },
+      "undocumented": [
+        "wide-title"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "in-page-nav": {
+      "pages": [
+        "/en/startseite/therapiegebiete/ri/copd"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "media-text-row": {
+      "pages": [
+        "/en/startseite/therapiegebiete/cvrm/acutecare",
+        "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+        "/en/startseite/therapiegebiete/cvrm/diabetes",
+        "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+        "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+        "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+        "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+        "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+        "/en/startseite/therapiegebiete/ri/asthma",
+        "/en/startseite/therapiegebiete/ri/copd",
+        "/en/startseite/therapiegebiete/ri/lupus"
+      ],
+      "variants": {
+        "image-right": 22,
+        "desktop-space-md": 13,
+        "desktop-space": 8,
+        "space-md": 10,
+        "space": 4,
+        "p-gap": 2
+      },
+      "undocumented": [
+        "desktop-space",
+        "desktop-space-md",
+        "image-right",
+        "p-gap",
+        "space",
+        "space-md"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "page-hero": {
+      "pages": [
+        "/en/startseite/produkte",
+        "/en/startseite/therapiegebiete/cvrm/acutecare",
+        "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+        "/en/startseite/therapiegebiete/cvrm/diabetes",
+        "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+        "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+        "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+        "/en/startseite/therapiegebiete/onkologie/haematologie",
+        "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+        "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+        "/en/startseite/therapiegebiete/ri/asthma",
+        "/en/startseite/therapiegebiete/ri/copd",
+        "/en/startseite/therapiegebiete/ri/lupus",
+        "/en/startseite"
+      ],
+      "variants": {
+        "band": 1
+      },
+      "undocumented": [
+        "band"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "product-cards": {
+      "pages": [
+        "/en/startseite/produkte"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "product-info-cta-band": {
+      "pages": [
+        "/en/startseite/therapiegebiete/cvrm/acutecare",
+        "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+        "/en/startseite/therapiegebiete/cvrm/diabetes",
+        "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+        "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+        "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+        "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+        "/en/startseite/therapiegebiete/ri/asthma",
+        "/en/startseite/therapiegebiete/ri/copd",
+        "/en/startseite/therapiegebiete/ri/lupus",
+        "/en/startseite"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "product-tabs": {
+      "pages": [
+        "/en/startseite/produkte"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "references": {
+      "pages": [
+        "/en/startseite/therapiegebiete/cvrm/acutecare",
+        "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+        "/en/startseite/therapiegebiete/cvrm/diabetes",
+        "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+        "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+        "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+        "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+        "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+        "/en/startseite/therapiegebiete/ri/asthma",
+        "/en/startseite/therapiegebiete/ri/copd",
+        "/en/startseite/therapiegebiete/ri/lupus"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "resource-cards": {
+      "pages": [
+        "/en/startseite/therapiegebiete/ri/copd"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "social-actions": {
+      "pages": [
+        "/en/startseite/contact-us",
+        "/en/startseite/produkte",
+        "/en/startseite/therapiegebiete/cvrm/acutecare",
+        "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+        "/en/startseite/therapiegebiete/cvrm/diabetes",
+        "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+        "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+        "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+        "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+        "/en/startseite/therapiegebiete/ri/asthma",
+        "/en/startseite/therapiegebiete/ri/copd",
+        "/en/startseite/therapiegebiete/ri/lupus"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      },
+      {
+        "script": "lint:breakpoints",
+        "command": "node stardust/scripts/replica/breakpoint-lint.mjs"
+      }
+    ],
+    "workflows": []
+  }
+}

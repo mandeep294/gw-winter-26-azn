@@ -1,0 +1,19 @@
+{
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "sectionWrapper": "div.<name>-wrapper inside div.section.<name>-container",
+  "defaultContentWrapper": "div.default-content-wrapper",
+  "fontsLoading": "styles/fonts.css via loadFonts() (eager on width >= 900 or repeat views, always in loadLazy)",
+  "tokens": "styles/tokens.css generated from design/tokens (design-tokens.mjs css), linked in head.html before styles.css",
+  "chrome": {
+    "header": "blocks/header loads /nav: sections = language list | logo | nested nav list | Login + search label",
+    "footer": "blocks/footer loads /footer: sections = logo + audience note | link column | link column"
+  },
+  "sectionStyles": ["intro", "title-center"],
+  "breakpoints": [768, 1024, 1280, 1440],
+  "martech": "scripts/martech.js (martech-scaffold.mjs); contract all enabled:false"
+}

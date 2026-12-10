@@ -1,0 +1,77 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "media-text-row",
+  "title": "Media text row",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "image-right"
+    },
+    {
+      "name": "space-md"
+    },
+    {
+      "name": "desktop-space"
+    },
+    {
+      "name": "desktop-space-md"
+    },
+    {
+      "name": "space"
+    },
+    {
+      "name": "p-gap"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".media-text-row-item"
+    },
+    {
+      "part": "image",
+      "selector": ".media-text-row-image"
+    },
+    {
+      "part": "title",
+      "selector": ".media-text-row-title"
+    },
+    {
+      "part": "body",
+      "selector": ".media-text-row-body"
+    },
+    {
+      "part": "text",
+      "selector": ".media-text-row-text",
+      "description": "run-on text"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image-desktop",
+      "type": "image",
+      "required": true,
+      "part": "image"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "required": false,
+      "part": "image"
+    },
+    {
+      "name": "content",
+      "type": "richtext",
+      "required": true,
+      "part": "body"
+    },
+    {
+      "name": "run-on text",
+      "type": "richtext",
+      "required": false,
+      "part": "text"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-10T07:31:58.674Z",
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+  "width": 1440,
+  "main": ".root > .cmp-container > .container.responsivegrid",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 905,
+  "scrollWidth": 1440,
+  "root": ".root > .cmp-container > .container.responsivegrid",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Inter-Regular",
+    "n": 5
+   },
+   {
+    "stack": "Lexia",
+    "n": 3
+   }
+  ],
+  "loadedFaces": [
+   "icomoon normal normal",
+   "Lexia 400 normal",
+   "Inter-Regular 400 normal",
+   "Inter-Medium 500 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Inter-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Regular",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 2,
+     "link": 2
+    },
+    "sample": "Besuchen Sie unsere Startseite"
+   },
+   {
+    "key": "36/40 400 Lexia",
+    "fontSize": 36,
+    "lineHeight": 40,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Bitte besuchen Sie einen"
+   },
+   {
+    "key": "56/60 400 Lexia",
+    "fontSize": 56,
+    "lineHeight": 60,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "404 Error"
+   },
+   {
+    "key": "18/28 400 Inter-Regular",
+    "fontSize": 18,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Entschuldigung! Die von Ihnen angeforderte Seite konnte nicht gefunden werden."
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(131, 0, 81)",
+    "n": 2
+   },
+   {
+    "color": "rgb(208, 0, 111)",
+    "n": 2
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 2
+   },
+   {
+    "color": "rgb(60, 66, 66)",
+    "n": 2
+   }
+  ],
+  "container": {
+   "left": 130,
+   "right": 130,
+   "content": 1180,
+   "leftCommon": {
+    "x": 130,
+    "n": 6
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":86,"h":250,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"404 Error"},
+  {"i":1,"region":"main","y":336,"h":320,"background":"none","paddingTop":80,"paddingBottom":80,"selectorHint":"div.container.responsivegrid","firstText":"Bitte besuchen Sie einen"},
+  {"i":2,"region":"footer","y":38,"h":40,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.cmp-searchbox","firstText":""}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":86,"w":1440,"h":250,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,249],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/de/error-404/_jcr_content/root/container/container_copy_copy/teaser.coreimg.80.1920.jpeg/1724999796616/error-banner.jpeg"},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":"h1","text":"404 Error","x":130,"y":145,"w":1180,"h":60,"fontFamily":"Lexia","fontSize":56,"lineHeight":60,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"Entschuldigung! Die von Ihnen angeforderte Seite konnte nicht gefunden werden.","x":130,"y":221,"w":577,"h":56,"fontFamily":"Inter-Regular","fontSize":18,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Bitte besuchen Sie einen","x":130,"y":416,"w":1180,"h":40,"fontFamily":"Lexia","fontSize":36,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(131, 0, 81)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"der folgenden Links:","x":130,"y":456,"w":1180,"h":40,"fontFamily":"Lexia","fontSize":36,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(131, 0, 81)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Besuchen Sie unsere Startseite","x":130,"y":512,"w":1180,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Startseite","x":293,"y":514,"w":74,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(208, 0, 111)","lines":1,"href":"/de/startseite.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Erfahren Sie mehr über unsere Produkte","x":130,"y":536,"w":1180,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"unsere Produkte","x":309,"y":538,"w":124,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(208, 0, 111)","lines":1,"href":"/de/produkte.html"}
+ ]
+}

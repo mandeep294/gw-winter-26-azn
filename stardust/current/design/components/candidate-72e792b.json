@@ -1,0 +1,43 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-72e792b",
+  "title": "feature-card-trio",
+  "properties": [
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "card-image",
+      "type": "image",
+      "required": true
+    },
+    {
+      "name": "card-title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "card-text",
+      "type": "richtext",
+      "required": true
+    },
+    {
+      "name": "card-links",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

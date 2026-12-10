@@ -1,0 +1,25 @@
+{
+ "source": "http://localhost:8811/en-startseite-therapiegebiete-onkologie-haematologie-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "teaser",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "404 Error"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Entschuldigung! Die von Ihnen angeforderte Seite konnte nicht gefunden werden."
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

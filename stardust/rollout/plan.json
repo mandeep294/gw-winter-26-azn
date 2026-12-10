@@ -1,0 +1,264 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-10T08:03:05.003Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T08:03:05.003Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "en-startseite-therapiegebiete-cvrm-acutecare-html",
+    "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+    "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+    "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+    "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+    "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+    "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+    "en-startseite-therapiegebiete-ri-asthma-html",
+    "en-startseite-therapiegebiete-ri-copd-html",
+    "en-startseite-therapiegebiete-ri-lupus-html",
+    "en-startseite-contact-us-html",
+    "en-startseite-html",
+    "en-startseite-produkte-html",
+    "en-startseite-therapiegebiete-cvrm-diabetes-html",
+    "en-startseite-therapiegebiete-onkologie-haematologie-html"
+  ],
+  "steps": [
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-acutecare-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/acutecare",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-chronischeniereninsuffizienz-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-herzinsuffizienz-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/herzinsuffizienz",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-brustkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/brustkrebs",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-eierstockkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-leberkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/leberkrebs",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-lungenkrebs-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/lungenkrebs",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-asthma-html",
+      "path": "/en/startseite/therapiegebiete/ri/asthma",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-copd-html",
+      "path": "/en/startseite/therapiegebiete/ri/copd",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-ri-lupus-html",
+      "path": "/en/startseite/therapiegebiete/ri/lupus",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-contact-us-html",
+      "path": "/en/startseite/contact-us",
+      "templateId": "en-startseite-contact-us-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "contact-form",
+          "edsBlockName": "contact-form"
+        },
+        {
+          "id": "approval-code",
+          "edsBlockName": "approval-code"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "en-startseite-html",
+      "path": "/en/startseite",
+      "templateId": "en-startseite-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "page-hero",
+          "edsBlockName": "page-hero"
+        },
+        {
+          "id": "feature-card-trio",
+          "edsBlockName": "feature-card-trio"
+        },
+        {
+          "id": "product-info-cta-band",
+          "edsBlockName": "product-info-cta-band"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "approval-code",
+          "edsBlockName": "approval-code",
+          "convertedBy": "en-startseite-contact-us-html"
+        }
+      ]
+    },
+    {
+      "slug": "en-startseite-produkte-html",
+      "path": "/en/startseite/produkte",
+      "templateId": "en-startseite-produkte-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "product-tabs",
+          "edsBlockName": "product-tabs"
+        },
+        {
+          "id": "product-cards",
+          "edsBlockName": "product-cards"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "page-hero",
+          "edsBlockName": "page-hero",
+          "convertedBy": "en-startseite-html"
+        },
+        {
+          "id": "product-info-cta-band",
+          "edsBlockName": "product-info-cta-band",
+          "convertedBy": "en-startseite-html"
+        },
+        {
+          "id": "approval-code",
+          "edsBlockName": "approval-code",
+          "convertedBy": "en-startseite-contact-us-html"
+        }
+      ]
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "path": "/en/startseite/therapiegebiete/cvrm/diabetes",
+      "templateId": "en-startseite-therapiegebiete-cvrm-diabetes-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "social-actions",
+          "edsBlockName": "social-actions"
+        },
+        {
+          "id": "media-text-row",
+          "edsBlockName": "media-text-row"
+        },
+        {
+          "id": "references",
+          "edsBlockName": "references"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "page-hero",
+          "edsBlockName": "page-hero",
+          "convertedBy": "en-startseite-html"
+        },
+        {
+          "id": "feature-card-trio",
+          "edsBlockName": "feature-card-trio",
+          "convertedBy": "en-startseite-html"
+        },
+        {
+          "id": "product-info-cta-band",
+          "edsBlockName": "product-info-cta-band",
+          "convertedBy": "en-startseite-html"
+        },
+        {
+          "id": "approval-code",
+          "edsBlockName": "approval-code",
+          "convertedBy": "en-startseite-contact-us-html"
+        }
+      ]
+    },
+    {
+      "slug": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "path": "/en/startseite/therapiegebiete/onkologie/haematologie",
+      "templateId": "en-startseite-therapiegebiete-onkologie-haematologie-html",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "page-hero",
+          "edsBlockName": "page-hero",
+          "convertedBy": "en-startseite-html"
+        },
+        {
+          "id": "approval-code",
+          "edsBlockName": "approval-code",
+          "convertedBy": "en-startseite-contact-us-html"
+        }
+      ]
+    }
+  ]
+}

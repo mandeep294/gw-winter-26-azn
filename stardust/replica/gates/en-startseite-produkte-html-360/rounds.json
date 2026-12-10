@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-10T07:33:23.693Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-10T07:36:03.630Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-10T07:39:07.974Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "Only failing item is clip-probe Clipped: 2 (band h2 link cut 30px, Contact Us cut 29px inside the teaser--home-hero overflow box at 360). The live page clips the same two controls by the same amounts (clip-probe on the live URL: stardust/replica/gates/en-startseite-produkte-html-360/clip-live.json, Clipped: 2, cut 30px/29px). Faithful replica of a source defect; pixel 0.02%, dh 0, content-diff 0/0, chrome-parity quiet.",
+          "at": "2026-12-10T07:39:16.273Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-10T08-50-15-978Z",
+          "at": "2026-12-10T08:51:00.200Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-10T09-08-08-535Z",
+          "at": "2026-12-10T09:09:31.971Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-10T11-19-51-597Z",
+          "at": "2026-12-10T11:21:10.871Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

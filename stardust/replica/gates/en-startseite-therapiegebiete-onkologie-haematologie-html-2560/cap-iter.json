@@ -1,0 +1,254 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-10T07:45:06.762Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+      "http://localhost:8791/en-startseite-therapiegebiete-onkologie-haematologie-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html",
+    "http://localhost:8791/en-startseite-therapiegebiete-onkologie-haematologie-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.page.basicpage > div.root.container > div.cmp-container > div.container.responsivegrid",
+      "isBody": false,
+      "leaves": 8,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "other",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "div.root.container > div.cmp-container > div.experiencefragment > div.cmp-experiencefragment.cmp-experiencefragment--Header",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 1220,
+        "via": "max-width",
+        "selector": "div.cmp-container > div.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content",
+        "tier": 7,
+        "share": 0.25,
+        "section": 0,
+        "w1": 1220,
+        "maxWidth": "1220px"
+      },
+      {
+        "kind": "module",
+        "px": 577,
+        "via": "max-width",
+        "selector": "div.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__description",
+        "tier": 8,
+        "share": 0.13,
+        "section": 0,
+        "w1": 577,
+        "maxWidth": "577px"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid > div.cmp-container",
+        "tier": 4,
+        "share": 0.75,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 403,
+        "via": "fixed",
+        "selector": "div.title.title--mobile-center > div.cmp-title > h3.cmp-title__text.cmp-title__text--h3 > span",
+        "tier": 8,
+        "share": 0.13,
+        "section": 1,
+        "w1": 403,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 333,
+        "via": "fixed",
+        "selector": "#title-38f50a3bcd > h3.cmp-title__text.cmp-title__text--h3 > span",
+        "tier": 8,
+        "share": 0.13,
+        "section": 1,
+        "w1": 333,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "div.root.container > div.cmp-container > div.experiencefragment > div.cmp-experiencefragment.cmp-experiencefragment--footer",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "other",
+        "px": 300,
+        "via": "max-width",
+        "selector": "div.cmp-experiencefragment.cmp-experiencefragment--footer > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "tier": 9,
+        "share": 0,
+        "section": -1,
+        "w1": 300,
+        "maxWidth": "300px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": 1220,
+        "capSelector": "div.cmp-container > div.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content"
+      },
+      {
+        "index": 1,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": 1180,
+        "capSelector": "div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid > div.cmp-container"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1220,
+    "contentFrom": "module",
+    "maxCap": 1220,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 66
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.page.basicpage > div.root > div.cmp-container > main.container.responsivegrid",
+      "isBody": false,
+      "leaves": 8,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1220,
+        "via": "max-width",
+        "selector": "main.container.responsivegrid > section.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content",
+        "tier": 3,
+        "share": 0.25,
+        "section": 0,
+        "w1": 1220,
+        "maxWidth": "1220px"
+      },
+      {
+        "kind": "module",
+        "px": 577,
+        "via": "max-width",
+        "selector": "section.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content > div.cmp-teaser__description",
+        "tier": 4,
+        "share": 0.13,
+        "section": 0,
+        "w1": 577,
+        "maxWidth": "577px"
+      },
+      {
+        "kind": "module",
+        "px": 1180,
+        "via": "max-width",
+        "selector": "div.root > div.cmp-container > main.container.responsivegrid > div.container--fixed.container--tb-space-lg",
+        "tier": 1,
+        "share": 0.75,
+        "section": 1,
+        "w1": 1180,
+        "maxWidth": "1180px"
+      },
+      {
+        "kind": "module",
+        "px": 403,
+        "via": "fixed",
+        "selector": "div.container--fixed.container--tb-space-lg > div.title.title--mobile-center > h3.cmp-title__text > span",
+        "tier": 4,
+        "share": 0.13,
+        "section": 1,
+        "w1": 403,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 333,
+        "via": "fixed",
+        "selector": "div.container--fixed.container--tb-space-lg > div.title.title--mobile-center > h3.cmp-title__text > span",
+        "tier": 4,
+        "share": 0.13,
+        "section": 1,
+        "w1": 333,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.root > div.cmp-container > main.container.responsivegrid > section.teaser.teaser--home-hero",
+        "px": 1220,
+        "capSelector": "main.container.responsivegrid > section.teaser.teaser--home-hero > div.cmp-teaser > div.cmp-teaser__content"
+      },
+      {
+        "index": 1,
+        "selector": "div.root > div.cmp-container > main.container.responsivegrid > div.container--fixed.container--tb-space-lg",
+        "px": 1180,
+        "capSelector": "div.root > div.cmp-container > main.container.responsivegrid > div.container--fixed.container--tb-space-lg"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1220,
+    "contentFrom": "module",
+    "maxCap": 1220,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 46
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1220px = build 1220px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "1220px = 1220px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "1180px = 1180px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/en-startseite-therapiegebiete-onkologie-haematologie-html-2560/cap-iter.json"
+}

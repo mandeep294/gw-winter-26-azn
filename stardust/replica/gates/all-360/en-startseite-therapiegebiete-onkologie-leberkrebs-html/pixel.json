@@ -1,0 +1,361 @@
+{
+  "a": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-leberkrebs-html/origin.png",
+  "b": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-leberkrebs-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8717,
+    "mode": "overlap"
+  },
+  "heightDelta": 10,
+  "differingPixels": 351121,
+  "pct": 11.19,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-leberkrebs-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.51,
+  "textBoxes": 329,
+  "textPixels": 1178627,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 11.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 17.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 12.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 14.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 16.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 10.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 11.3
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 14.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 16.7
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 19.4
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 6.7
+    },
+    {
+      "y0": 8500,
+      "y1": 8717,
+      "pct": 3.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.29,
+    "differingPixels": 9049,
+    "compared": {
+      "width": 360,
+      "height": 8728,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1269,
+        "shift": -10,
+        "cumulative": -10
+      },
+      {
+        "y": 2456,
+        "shift": 1,
+        "cumulative": -9
+      },
+      {
+        "y": 2859,
+        "shift": -1,
+        "cumulative": -10
+      }
+    ],
+    "maxOffset": 10,
+    "totalShift": 12,
+    "insertedRows": 1,
+    "deletedRows": 11,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.6,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 17.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 12.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 14.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 16.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 10.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.2,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.4,
+        "unaligned": 14.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 16.7
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 19.4
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 8500,
+        "y1": 8727,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/en-startseite-therapiegebiete-onkologie-leberkrebs-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 87,
+    "totalShift": 12,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/leberkrebs",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/leberkrebs",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/leberkrebs.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f3d332b7c584abb4",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "733a50e136263826",
+      "options": "13ac72c7e331a74b",
+      "reference": "ec90c80a270a35bd",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "3933d366cdd17f55",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "830e4776df4d187f",
+      "shared code": "9fd3c26de61c587e",
+      "block approval-code": "a69c9e404766a707",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block feature-card-trio": "d7145fe488044610",
+      "block media-text-row": "ea179ec0412e19f0",
+      "block page-hero": "34e1c1ef1cbe486b",
+      "block product-info-cta-band": "d111e2fe1e258608",
+      "block references": "b60bb0b527264b95",
+      "block social-actions": "4190da65d660eb7d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 3,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 14,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 19,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 173,
+          "controls": 31,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 169,
+          "controls": 24,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 15,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T11:26:51.155Z"
+  }
+}

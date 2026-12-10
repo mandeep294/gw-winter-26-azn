@@ -1,0 +1,4 @@
+/* en-startseite-html (landing archetype) — page-level additions on top of canon.css.
+   Every module on this page is shared (hero, title, text, cards, CTA band, revision id),
+   so the page layer only carries the home content wrapper. */
+.home-content { position: relative; }

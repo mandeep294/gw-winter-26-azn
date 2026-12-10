@@ -1,20 +1,123 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/* footer — lifted from stardust/prototypes/canon.css (.cmp-experiencefragment--footerSocial) */
+footer .footer-root {
+  display: block;
+  padding: 20px 0;
+  border-top: 1px solid var(--border-color-1);
 }
 
-footer .footer > div {
+footer .footer-inner {
+  width: 100%;
+  max-width: 100%;
   margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+  padding: 0 16px;
 }
 
-footer .footer p {
+footer .footer-col {
+  display: flex;
+  flex-direction: column;
+  width: calc(80% + 16px);
+  margin: 0 auto;
+}
+
+footer .footer-logo {
+  width: auto;
+  max-width: 165px;
+  margin: 0 auto;
+  line-height: 0;
+}
+
+footer .footer-logo p {
   margin: 0;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+footer .footer-logo :is(a, picture) {
+  display: block;
+}
+
+footer .footer-logo img {
+  display: block;
+  width: 165px;
+  height: auto;
+}
+
+footer .footer-text {
+  margin: 10px 0;
+  text-align: center;
+}
+
+footer .footer-text p {
+  margin: 0 0 16px;
+}
+
+footer .footer-text p:last-child {
+  margin-bottom: 0;
+}
+
+footer .footer-text a {
+  text-decoration: none;
+}
+
+/* observed live: footer links do not change on hover (motion-observe) */
+footer .footer-text a:hover {
+  color: inherit;
+}
+
+footer .footer-brand .footer-text p {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  footer .footer-root {
+    padding: 40px 0;
+  }
+
+  footer .footer-inner {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  footer .footer-brand {
+    width: 100%;
+    max-width: 300px;
+    margin: 0;
+  }
+
+  footer .footer-links {
+    flex-direction: row;
+    width: calc(100% - 300px);
+    margin: 0;
+  }
+
+  footer .footer-logo {
+    margin: 0;
+  }
+
+  footer .footer-brand .footer-text {
+    margin: 17px 0 0;
+    text-align: left;
+  }
+
+  footer .footer-links .footer-text {
+    box-sizing: content-box;
+    width: 50%;
+    max-width: 34%;
+    margin: 0;
+    padding-left: 16%;
+    text-align: left;
+  }
+
+  footer .footer-links .footer-text p {
+    margin-bottom: 24px;
+  }
+
+  footer .footer-links .footer-text p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 1280px) {
+  footer .footer-inner {
+    max-width: var(--content-max);
+    padding: 0;
   }
 }

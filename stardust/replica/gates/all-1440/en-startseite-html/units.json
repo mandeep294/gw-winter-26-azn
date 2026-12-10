@@ -1,0 +1,1001 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-10T11:13:55.585Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite.html",
+  "at": "2026-12-10T07:58:14.192Z",
+  "docH": 2058
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite",
+  "at": "2026-12-10T11:13:55.537Z",
+  "docH": 2058
+ },
+ "results": [
+  {
+   "sel": ".container--3-column-wrap > .cmp-container > .teaser=.feature-card-trio > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-40bacb47d5 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 131
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 131,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 131,
+        "w": 387,
+        "h": 492
+       },
+       "eds": {
+        "x": 0,
+        "y": 131,
+        "w": 387,
+        "h": 492,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:cardiovascular, renal and metabolism (cv",
+       "role": "heading",
+       "text": "cardiovascular, renal and metabolism (cvrm)",
+       "edsText": "cardiovascular, renal and metabolism (cvrm)",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 155,
+        "w": 339,
+        "h": 68
+       },
+       "eds": {
+        "x": 24,
+        "y": 155,
+        "w": 339,
+        "h": 68,
+        "sel": "h4#cardiovascular-renal-and-metabolism-cvrm",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:cvrm diseases are complex and interconne",
+       "role": "text",
+       "text": "cvrm diseases are complex and interconnected. it’s by unders",
+       "edsText": "cvrm diseases are complex and interconnected. it’s by unders",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 239,
+        "w": 339,
+        "h": 240
+       },
+       "eds": {
+        "x": 24,
+        "y": 239,
+        "w": 339,
+        "h": 240,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:chronical kidney disease",
+       "role": "link",
+       "text": "chronical kidney disease",
+       "edsText": "chronical kidney disease",
+       "byPosition": false,
+       "origin": {
+        "x": 97,
+        "y": 505,
+        "w": 192,
+        "h": 20
+       },
+       "eds": {
+        "x": 97,
+        "y": 505,
+        "w": 192,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:diabetes type 2",
+       "role": "link",
+       "text": "diabetes type 2",
+       "edsText": "diabetes type 2",
+       "byPosition": false,
+       "origin": {
+        "x": 132,
+        "y": 529,
+        "w": 123,
+        "h": 20
+       },
+       "eds": {
+        "x": 132,
+        "y": 529,
+        "w": 123,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:heart failure",
+       "role": "link",
+       "text": "heart failure",
+       "edsText": "heart failure",
+       "byPosition": false,
+       "origin": {
+        "x": 147,
+        "y": 553,
+        "w": 93,
+        "h": 20
+       },
+       "eds": {
+        "x": 147,
+        "y": 553,
+        "w": 93,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:see the pattrns",
+       "role": "link",
+       "text": "see the pattrns",
+       "edsText": "see the pattrns",
+       "byPosition": false,
+       "origin": {
+        "x": 128,
+        "y": 577,
+        "w": 130,
+        "h": 20
+       },
+       "eds": {
+        "x": 128,
+        "y": 577,
+        "w": 130,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 131,
+       "absY": 591,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 130,
+       "y": 591,
+       "w": 387,
+       "h": 623
+      },
+      "eds": {
+       "x": 130,
+       "y": 591,
+       "w": 387,
+       "h": 623
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-40bacb47d5 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 132
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 132,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 132,
+        "w": 387,
+        "h": 492
+       },
+       "eds": {
+        "x": 0,
+        "y": 132,
+        "w": 387,
+        "h": 492,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:respiratory & immunology",
+       "role": "heading",
+       "text": "respiratory & immunology",
+       "edsText": "respiratory & immunology",
+       "byPosition": false,
+       "origin": {
+        "x": 36,
+        "y": 156,
+        "w": 315,
+        "h": 34
+       },
+       "eds": {
+        "x": 36,
+        "y": 156,
+        "w": 315,
+        "h": 34,
+        "sel": "h4#respiratory--immunology",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:we are focused on chronic respiratory di",
+       "role": "text",
+       "text": "we are focused on chronic respiratory diseases including ast",
+       "edsText": "we are focused on chronic respiratory diseases including ast",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 206,
+        "w": 339,
+        "h": 288
+       },
+       "eds": {
+        "x": 24,
+        "y": 206,
+        "w": 339,
+        "h": 288,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:asthma",
+       "role": "link",
+       "text": "asthma",
+       "edsText": "asthma",
+       "byPosition": false,
+       "origin": {
+        "x": 165,
+        "y": 520,
+        "w": 58,
+        "h": 20
+       },
+       "eds": {
+        "x": 165,
+        "y": 520,
+        "w": 58,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:copd",
+       "role": "link",
+       "text": "copd",
+       "edsText": "copd",
+       "byPosition": false,
+       "origin": {
+        "x": 171,
+        "y": 544,
+        "w": 45,
+        "h": 20
+       },
+       "eds": {
+        "x": 171,
+        "y": 544,
+        "w": 45,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:lupus",
+       "role": "link",
+       "text": "lupus",
+       "edsText": "lupus",
+       "byPosition": false,
+       "origin": {
+        "x": 170,
+        "y": 568,
+        "w": 46,
+        "h": 20
+       },
+       "eds": {
+        "x": 170,
+        "y": 568,
+        "w": 46,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 132,
+       "absY": 591,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 527,
+       "y": 591,
+       "w": 387,
+       "h": 623
+      },
+      "eds": {
+       "x": 527,
+       "y": 591,
+       "w": 387,
+       "h": 623
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.responsivegrid > div#container-40bacb47d5 > div.teaser.teaser--image-top-text-bottom"
+     },
+     "eds": {
+      "path": "div.feature-card-trio-wrapper > div.feature-card-trio.block > div.card"
+     },
+     "rows": [
+      {
+       "key": "image:img.cmp-image__image.cmp-image--desktop#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 132
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 132,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cmp-teaser__content#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 132,
+        "w": 387,
+        "h": 491
+       },
+       "eds": {
+        "x": 0,
+        "y": 132,
+        "w": 387,
+        "h": 491,
+        "sel": "div.card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:oncology & hematology",
+       "role": "heading",
+       "text": "oncology & hematology",
+       "edsText": "oncology & hematology",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 156,
+        "w": 287,
+        "h": 34
+       },
+       "eds": {
+        "x": 50,
+        "y": 156,
+        "w": 287,
+        "h": 34,
+        "sel": "h4#oncology--hematology",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/34/400",
+        "eds": "26/34/400"
+       }
+      },
+      {
+       "key": "text:we are investigating combinations of bio",
+       "role": "text",
+       "text": "we are investigating combinations of biologic and small mole",
+       "edsText": "we are investigating combinations of biologic and small mole",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 206,
+        "w": 339,
+        "h": 168
+       },
+       "eds": {
+        "x": 24,
+        "y": 206,
+        "w": 339,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:biliary carcinoma",
+       "role": "link",
+       "text": "biliary carcinoma",
+       "edsText": "biliary carcinoma",
+       "byPosition": false,
+       "origin": {
+        "x": 129,
+        "y": 400,
+        "w": 129,
+        "h": 20
+       },
+       "eds": {
+        "x": 129,
+        "y": 400,
+        "w": 129,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:breast cancer",
+       "role": "link",
+       "text": "breast cancer",
+       "edsText": "breast cancer",
+       "byPosition": false,
+       "origin": {
+        "x": 141,
+        "y": 424,
+        "w": 105,
+        "h": 20
+       },
+       "eds": {
+        "x": 141,
+        "y": 424,
+        "w": 105,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:ovarian cancer",
+       "role": "link",
+       "text": "ovarian cancer",
+       "edsText": "ovarian cancer",
+       "byPosition": false,
+       "origin": {
+        "x": 136,
+        "y": 448,
+        "w": 114,
+        "h": 20
+       },
+       "eds": {
+        "x": 136,
+        "y": 448,
+        "w": 114,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:hematology",
+       "role": "link",
+       "text": "hematology",
+       "edsText": "hematology",
+       "byPosition": false,
+       "origin": {
+        "x": 148,
+        "y": 472,
+        "w": 91,
+        "h": 20
+       },
+       "eds": {
+        "x": 148,
+        "y": 472,
+        "w": 91,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:hepatocellular carcinoma",
+       "role": "link",
+       "text": "hepatocellular carcinoma",
+       "edsText": "hepatocellular carcinoma",
+       "byPosition": false,
+       "origin": {
+        "x": 97,
+        "y": 496,
+        "w": 192,
+        "h": 20
+       },
+       "eds": {
+        "x": 97,
+        "y": 496,
+        "w": 192,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:lung cancers",
+       "role": "link",
+       "text": "lung cancers",
+       "edsText": "lung cancers",
+       "byPosition": false,
+       "origin": {
+        "x": 142,
+        "y": 520,
+        "w": 102,
+        "h": 20
+       },
+       "eds": {
+        "x": 142,
+        "y": 520,
+        "w": 102,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 387,
+       "h": 132,
+       "absY": 591,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(60, 66, 66)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 923,
+       "y": 591,
+       "w": 387,
+       "h": 623
+      },
+      "eds": {
+       "x": 923,
+       "y": 591,
+       "w": 387,
+       "h": 623
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 10,
+      "within": 10,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 25,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

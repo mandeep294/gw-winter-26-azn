@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.myastrazeneca.ch/en/startseite.html",
+  "width": 360,
+  "at": "2026-12-10T06:53:52.567Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-10T06:53:52.567Z",
+    "height": 3629
+  }
+}

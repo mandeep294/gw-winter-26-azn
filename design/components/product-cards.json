@@ -1,0 +1,82 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-cards",
+  "title": "Product cards",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "card",
+      "selector": ".product-card",
+      "description": "one protected product (row)"
+    },
+    {
+      "part": "image",
+      "selector": ".product-card-image",
+      "description": "desktop image >=768, mobile image (linked) below"
+    },
+    {
+      "part": "title",
+      "selector": ".product-card-title",
+      "description": "product name heading (blurred teaser)"
+    },
+    {
+      "part": "description",
+      "selector": ".product-card-description",
+      "description": "indications"
+    },
+    {
+      "part": "action",
+      "selector": ".product-card-action",
+      "description": "Learn more CTA (blurred teaser)"
+    },
+    {
+      "part": "overlay",
+      "selector": ".product-card-overlay",
+      "description": "sign-in overlay: name, generic name, Learn more / Login link"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image-desktop",
+      "type": "image",
+      "required": true,
+      "part": "image"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "required": false,
+      "part": "image"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "description": "heading with the product link",
+      "part": "title"
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "required": false,
+      "part": "description"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": false,
+      "part": "action"
+    },
+    {
+      "name": "overlay",
+      "type": "richtext",
+      "required": false,
+      "description": "one paragraph: name, generic name, link",
+      "part": "overlay"
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.myastrazeneca.ch/en/startseite.html",
+ "at": "2026-12-10T06:38:44.431Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "390": {
+   "root": "#container-dbd2d303b2>div:nth-of-type(2)",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "#image-05c981a58a>a",
+     "href": "https://www.myastrazeneca.ch/en/startseite.html",
+     "expanded": null,
+     "rect": [
+      16,
+      48,
+      82,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      354,
+      45,
+      20,
+      28
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 4,
+       "panel": {
+        "links": [
+         {
+          "text": "Contact us",
+          "href": "https://www.myastrazeneca.ch/en/startseite/contact-us.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         55,
+         390,
+         787
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-001-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 4,
+       "panel": {
+        "links": [
+         {
+          "text": "Contact us",
+          "href": "https://www.myastrazeneca.ch/en/startseite/contact-us.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         55,
+         390,
+         787
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-002-toggle-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Our medicines",
+       "key": "our medicines",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(2)>div>nav>ul>li:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        0,
+        55,
+        390,
+        42
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "View all Medicines",
+            "href": "https://www.myastrazeneca.ch/en/startseite/produkte.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Back"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           55,
+           390,
+           789
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-003-Our-medicines-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "View all Medicines",
+            "href": "https://www.myastrazeneca.ch/en/startseite/produkte.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Back"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           55,
+           390,
+           789
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-004-Our-medicines-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(2)>div>nav>ul>li:nth-of-type(1)>div:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          16,
+          62,
+          358,
+          33
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 6,
+           "panel": {
+            "links": [
+             {
+              "text": "Contact us",
+              "href": "https://www.myastrazeneca.ch/en/startseite/contact-us.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             55,
+             390,
+             126
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-005-Back-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 6,
+           "panel": {
+            "links": [
+             {
+              "text": "Contact us",
+              "href": "https://www.myastrazeneca.ch/en/startseite/contact-us.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             55,
+             390,
+             126
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-006-Back-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "returns": true
+        },
+        {
+         "name": "Cardiovascular, Renal & Metabolism",
+         "key": "cardiovascular renal metabolism",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(2)>div>nav>ul>li:nth-of-type(1)>ul>li:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          16,
+          130,
+          358,
+          35
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 3,
+           "panel": {
+            "links": [],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             62,
+             358,
+             208
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-007-Cardiovascular-Renal-Metabolism-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 3,
+           "panel": {
+            "links": [],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [
+             "Back"
+            ],
+            "options": 0,
+            "rect": [
+             16,
+             62,
+             358,
+             208
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "390-008-Cardiovascular-Renal-Metabolism-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 29,
+     "height": 57,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -971,
+     "height": 57,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -671,
+     "height": 57,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 29,
+     "height": 57,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 8,
+   "truncated": "request-budget",
+   "loads": 10,
+   "requests": 630,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "#container-dbd2d303b2>div:nth-of-type(2)",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "#image-05c981a58a>a",
+     "href": "https://www.myastrazeneca.ch/en/startseite.html",
+     "expanded": null,
+     "rect": [
+      130,
+      59,
+      120,
+      17
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Our medicines",
+     "key": "our medicines",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(1)>nav>ul>li:nth-of-type(1)",
+     "expanded": null,
+     "rect": [
+      549,
+      42,
+      131,
+      31
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "View all Medicines",
+          "href": "https://www.myastrazeneca.ch/en/startseite/produkte.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         84,
+         1440,
+         675
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-Our-medicines-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "View all Medicines",
+          "href": "https://www.myastrazeneca.ch/en/startseite/produkte.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         84,
+         1440,
+         675
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-Our-medicines-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Cardiovascular, Renal & Metabolism",
+       "key": "cardiovascular renal metabolism",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(1)>nav>ul>li:nth-of-type(1)>ul>li:nth-of-type(1)",
+       "expanded": "false",
+       "rect": [
+        70,
+        116,
+        220,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Respiratory & Immunology",
+       "key": "respiratory immunology",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(1)>nav>ul>li:nth-of-type(1)>ul>li:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        70,
+        168,
+        220,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Oncology & Hematology",
+       "key": "oncology hematology",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(1)>nav>ul>li:nth-of-type(1)>ul>li:nth-of-type(3)",
+       "expanded": null,
+       "rect": [
+        70,
+        220,
+        220,
+        34
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "View all Medicines",
+       "key": "view all medicines",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(1)>nav>ul>li:nth-of-type(1)>ul>li:nth-of-type(4)",
+       "expanded": null,
+       "rect": [
+        70,
+        687,
+        220,
+        34
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.myastrazeneca.ch/en/startseite/produkte.html"
+        },
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Therapeutic Areas",
+     "key": "therapeutic areas",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(1)>nav>ul>li:nth-of-type(2)",
+     "expanded": null,
+     "rect": [
+      691,
+      42,
+      154,
+      31
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Contact us",
+     "key": "contact us",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(1)>nav>ul>li:nth-of-type(3)",
+     "expanded": null,
+     "rect": [
+      858,
+      41,
+      88,
+      33
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": false,
+       "navigates": "https://www.myastrazeneca.ch/en/startseite/contact-us.html"
+      },
+      "key": null
+     }
+    },
+    {
+     "name": "Contact us",
+     "key": "contact us",
+     "role": "link",
+     "kind": "link",
+     "sel": "#container-913ab3a4ea>div>div:nth-of-type(2)>div:nth-of-type(1)>nav>ul>li:nth-of-type(3)>div>a",
+     "href": "https://www.myastrazeneca.ch/en/startseite/contact-us.html",
+     "expanded": null,
+     "rect": [
+      868,
+      48,
+      68,
+      17
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Login",
+     "key": "login",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#loginHeader",
+     "expanded": null,
+     "rect": [
+      1244,
+      41,
+      66,
+      34
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": false,
+       "navigates": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://www.myastrazeneca.ch/en/user/login.html?requesturl=/content/intelligentcontent/portals/hcp/ch/en/startseite.html"
+      }
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 29,
+     "height": 57,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -971,
+     "height": 57,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -671,
+     "height": 57,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 29,
+     "height": 57,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 2,
+   "truncated": null,
+   "loads": 1,
+   "requests": 63,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

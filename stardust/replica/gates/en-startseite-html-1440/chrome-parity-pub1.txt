@@ -1,0 +1,21 @@
+chrome-parity: --live-cache stardust/replica/gates/en-startseite-html-1440/chrome-live.json was probed for a different url/width/regions/overlay state — re-probing live
+[live-session] waiting to pace live navigations to www.myastrazeneca.ch (7500 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.myastrazeneca.ch/en/startseite.html
+  build: https://main--63d55235--aemcoder.aem.page/en/startseite
+
+■ header: 4 delta(s) — 4 paired of 4/4 texts, 1/1 icons
+  region live:  .cmp-experiencefragment--customMenu — given by --region, box 0,29 1440×57
+  region build: .cmp-experiencefragment--customMenu — given by --region, box 0,29 1440×57
+  REGION STYLE backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255)
+  PAIR         "Our medicines"  Δw +4px (93→97)
+  PAIR         "Therapeutic Areas"  Δw +4px (116→120)
+  PAIR         "Login"  tag <span> → <a>; paddingTop 0px → 6px; paddingRight 0px → 16px; paddingBottom 0px → 6px; paddingLeft 0px → 16px; borderRadius 0px → 4px; Δx -17px (1261→1244); Δy -9px (21→12); Δw +34px (32→66); Δh +19px (15→34)
+  🟢 MISSING      "Mobile Navigation Menu"  live aria-label "Mobile Navigation Menu" on <div> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost  — accepted: Look-neutral: on the live page the name sits on an empty, unrendered mobile-overlay <div> that JS fills only below 1024px. The build names the visible mobile-menu button ("Mobile Navigation Menu", <1024px) and the open overlay dialog; at 1440 neither side renders the control. Decided hands-off by the replica archetype agent (en-startseite-html).
+
+■ footer: 1 delta(s) — 8 paired of 8/8 texts, 1/1 icons
+  region live:  div.experiencefragment.cmp-experiencefragment--footerSocial — auto-detected (no usable <footer> landmark), box 0,1694 1440×249; selector #container-dbd2d303b2 > div:nth-of-type(5)
+  region build: footer.footer-wrapper — outermost <footer>, box 0,1694 1440×249; selector body > footer
+  REGION STYLE backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255)
+
+✗ 5 delta(s), 1 accepted — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

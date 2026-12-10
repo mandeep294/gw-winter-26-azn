@@ -1,0 +1,28 @@
+{
+  "therapy-area-cards": {
+    "origin": ".container--3-column-wrap > .cmp-container > .teaser",
+    "build": ".cards > .card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "en-startseite-html"
+    ],
+    "templates": [
+      "landing"
+    ],
+    "eds": ".feature-card-trio > .card"
+  },
+  "stat-feature-cards": {
+    "origin": ".container--3-column-wrap > .cmp-container > .teaser",
+    "build": ".cards > .card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "en-startseite-therapiegebiete-cvrm-diabetes-html"
+    ],
+    "templates": [
+      "article"
+    ],
+    "eds": ".feature-card-trio > .card"
+  }
+}

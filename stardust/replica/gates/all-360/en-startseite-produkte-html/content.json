@@ -1,0 +1,2284 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T11:21:10.192Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/produkte.html",
+  "at": "2026-12-10T11:21:10.083Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 2231,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 268,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite/produkte.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 295,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite/produkte.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 321,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite/produkte.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-05c981a58a > a.cmp-image__link",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-05c981a58a > a.cmp-image__link > img.cmp-image__image.cmp-image--mobile",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.megaMenu.aem-GridColumn--default--none > div.megamenu-header > button.megamenu-hamburger-box",
+    "x": 324,
+    "y": 45,
+    "w": 20,
+    "h": 28,
+    "text": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 16,
+    "y": 94,
+    "w": 29,
+    "h": 13,
+    "text": "home",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item.cmp-breadcrumb__item--active > span.cmp-breadcrumb--current-pagelink",
+    "x": 72,
+    "y": 94,
+    "w": 40,
+    "h": 13,
+    "text": "Products"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > img.cmp-image__image",
+    "x": 0,
+    "y": 116,
+    "w": 360,
+    "h": 350,
+    "text": "",
+    "file": "banner-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-1096763923 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 16,
+    "y": 271,
+    "w": 328,
+    "h": 40,
+    "level": 1,
+    "text": "our products"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 16,
+    "y": 271,
+    "w": 328,
+    "h": 40,
+    "text": "Our products"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-tabs__tablist-wrapper > ol.cmp-tabs__tablist > li#tabs-f628d3cc6a-item-7198d790f2-tab",
+    "x": 0,
+    "y": 546,
+    "w": 263,
+    "h": 39,
+    "label": "tab selected",
+    "value": "cardiovascular, renal & metabolism",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--large > div#text-14a4befb26 > p",
+    "x": 16,
+    "y": 624,
+    "w": 328,
+    "h": 140,
+    "text": "Upon signing in, you will receive further information about our medications, suc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > a.cmp-teaser__title-link",
+    "x": 1,
+    "y": 934,
+    "w": 358,
+    "h": 20,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-image > a.cmp-teaser__title-link > img.cmp-image__image",
+    "x": 1,
+    "y": 805,
+    "w": 358,
+    "h": 145,
+    "text": "",
+    "file": "forxiga-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-158eb77fcd > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 17,
+    "y": 974,
+    "w": 326,
+    "h": 34,
+    "level": 4,
+    "text": "forxiga ®"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > a.cmp-teaser__title-link",
+    "x": 17,
+    "y": 974,
+    "w": 326,
+    "h": 34,
+    "text": "forxiga ®",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 17,
+    "y": 1024,
+    "w": 326,
+    "h": 72,
+    "text": "Chronic heart failure Chronic kidney disease Type-2 diabetes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 119,
+    "y": 1112,
+    "w": 122,
+    "h": 42,
+    "text": "learn more",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div.cmp-text > p",
+    "x": 101,
+    "y": 926,
+    "w": 159,
+    "h": 130,
+    "text": "Forxiga dapagliflozin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-text > p > a",
+    "x": 119,
+    "y": 1014,
+    "w": 122,
+    "h": 42,
+    "text": "learn more",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > a.cmp-teaser__title-link",
+    "x": 1,
+    "y": 1330,
+    "w": 358,
+    "h": 20,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-image > a.cmp-teaser__title-link > img.cmp-image__image",
+    "x": 1,
+    "y": 1190,
+    "w": 358,
+    "h": 156,
+    "text": "",
+    "file": "xigduo-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-ab47b503fe > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 17,
+    "y": 1370,
+    "w": 326,
+    "h": 34,
+    "level": 4,
+    "text": "xigduo ®"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > a.cmp-teaser__title-link",
+    "x": 17,
+    "y": 1370,
+    "w": 326,
+    "h": 34,
+    "text": "xigduo ®",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 17,
+    "y": 1420,
+    "w": 326,
+    "h": 24,
+    "text": "Type-2 diabetes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 119,
+    "y": 1460,
+    "w": 122,
+    "h": 42,
+    "text": "learn more",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text > div.cmp-text > p",
+    "x": 31,
+    "y": 1276,
+    "w": 298,
+    "h": 164,
+    "text": "Xigduo Dapagliflozin/Metformin HCl"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-text > p > a",
+    "x": 119,
+    "y": 1398,
+    "w": 122,
+    "h": 42,
+    "text": "learn more",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-mobile > div.cmp-image > a.cmp-teaser__title-link",
+    "x": 0,
+    "y": 1567,
+    "w": 360,
+    "h": 119,
+    "text": "",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-image > a.cmp-teaser__title-link > img.cmp-image__image",
+    "x": 0,
+    "y": 1567,
+    "w": 360,
+    "h": 119,
+    "text": "",
+    "file": "home-banner"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-dfe7a4cf9e > div.cmp-teaser__content > h2.cmp-teaser__title",
+    "x": 16,
+    "y": 1537,
+    "w": 328,
+    "h": 120,
+    "level": 2,
+    "text": "want to know more about our products?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h2.cmp-teaser__title > a.cmp-teaser__title-link",
+    "x": 16,
+    "y": 1537,
+    "w": 328,
+    "h": 120,
+    "text": "want to know more about our products?",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 119,
+    "y": 1673,
+    "w": 121,
+    "h": 42,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--right > div#vivo-id-wrap > p",
+    "x": 16,
+    "y": 1726,
+    "w": 328,
+    "h": 24,
+    "text": "Revision date 05/2026 CH-12812"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-af2899e61c > a.cmp-image__link",
+    "x": 97,
+    "y": 1815,
+    "w": 165,
+    "h": 20,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-af2899e61c > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 97,
+    "y": 1791,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-64c18f9b11 > p",
+    "x": 41,
+    "y": 1841,
+    "w": 278,
+    "h": 72,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a.CookieReportsLink",
+    "x": 129,
+    "y": 1935,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 150,
+    "y": 1975,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 127,
+    "y": 2015,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 131,
+    "y": 2055,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 108,
+    "y": 2099,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 88,
+    "y": 2139,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 114,
+    "y": 2179,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 2,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 2,
+    "offPage": 2,
+    "textNodes": 40,
+    "controls": 29,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "CONTROL CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.teaser.teaser--home-hero",
+     "path": "div#teaser-dfe7a4cf9e > div.cmp-teaser__content > h2.cmp-teaser__title > a.cmp-teaser__title-link",
+     "text": "want to know more about our products?",
+     "cutMin": 30,
+     "cutMax": 30
+    },
+    {
+     "kind": "CONTROL CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.teaser.teaser--home-hero",
+     "path": "div#teaser-dfe7a4cf9e > div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+     "text": "contact us",
+     "cutMin": 29,
+     "cutMax": 29
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ol.cmp-tabs__tablist",
+     "path": "div#tabs-f628d3cc6a > div.cmp-tabs__tablist-wrapper > ol.cmp-tabs__tablist > li#tabs-f628d3cc6a-item-71c798e524-tab",
+     "text": "respiratory & immunology",
+     "cutMin": 105,
+     "cutMax": 105
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ol.cmp-tabs__tablist",
+     "path": "div#tabs-f628d3cc6a > div.cmp-tabs__tablist-wrapper > ol.cmp-tabs__tablist > li#tabs-f628d3cc6a-item-71c798e524-tab",
+     "text": "respiratory & immunology",
+     "cutMin": 89,
+     "cutMax": 89
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/produkte",
+  "at": "2026-12-10T11:21:06.686Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 2231,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 241,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 268,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 295,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 321,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 16,
+    "y": 48,
+    "w": 82,
+    "h": 20,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.mega-menu > div.megamenu-header > button.megamenu-hamburger-box",
+    "x": 324,
+    "y": 45,
+    "w": 20,
+    "h": 28,
+    "text": "mobile navigation menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.mega-menu > div.megamenu-header > button.megamenu-hamburger-box",
+    "x": 324,
+    "y": 45,
+    "w": 20,
+    "h": 28,
+    "label": "mobile navigation menu",
+    "value": "mobile navigation menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "enter search term"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "enter search term",
+    "value": "enter search term",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 94,
+    "w": 27,
+    "h": 13,
+    "text": "home",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 69,
+    "y": 86,
+    "w": 40,
+    "h": 30,
+    "label": "current",
+    "value": "products",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 69,
+    "y": 86,
+    "w": 40,
+    "h": 30,
+    "text": "Products"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-mobile > picture > img",
+    "x": 0,
+    "y": 116,
+    "w": 360,
+    "h": 350,
+    "text": "",
+    "file": "media_1b30aa27e19fc4ac4bbefeabc0eae09184"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#our-products",
+    "x": 16,
+    "y": 271,
+    "w": 328,
+    "h": 40,
+    "level": 1,
+    "text": "our products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-like > div.social-actions-button",
+    "x": 16,
+    "y": 486,
+    "w": 36,
+    "h": 32,
+    "text": "like"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-share > div.social-actions-button",
+    "x": 108,
+    "y": 486,
+    "w": 36,
+    "h": 32,
+    "text": "share"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-save > div.social-actions-button",
+    "x": 62,
+    "y": 486,
+    "w": 36,
+    "h": 32,
+    "text": "save"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-tabs-bar > ol.product-tabs-list > li#product-tab-1",
+    "x": 0,
+    "y": 546,
+    "w": 263,
+    "h": 39,
+    "label": "tab selected",
+    "value": "cardiovascular, renal & metabolism",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#product-tabpanel-1 > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 624,
+    "w": 328,
+    "h": 140,
+    "text": "Upon signing in, you will receive further information about our medications, suc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-teaser > div.product-card-image > a.media-mobile",
+    "x": 1,
+    "y": 805,
+    "w": 358,
+    "h": 145,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.media-mobile > picture > img",
+    "x": 1,
+    "y": 805,
+    "w": 358,
+    "h": 145,
+    "text": "",
+    "file": "media_109d9159e5fd3d539f0c4122c5741f03e1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-content > div.product-card-title > h4#forxiga",
+    "x": 17,
+    "y": 973,
+    "w": 326,
+    "h": 36,
+    "level": 4,
+    "text": "forxiga ®"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-title > h4#forxiga > a",
+    "x": 17,
+    "y": 973,
+    "w": 326,
+    "h": 36,
+    "text": "forxiga ®",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-content > div.product-card-description > p",
+    "x": 17,
+    "y": 1024,
+    "w": 326,
+    "h": 72,
+    "text": "Chronic heart failure Chronic kidney disease Type-2 diabetes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-action > p.button-wrapper > a.button.primary",
+    "x": 119,
+    "y": 1112,
+    "w": 122,
+    "h": 42,
+    "text": "learn more",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-overlay-content > div.product-card-overlay-text > p",
+    "x": 104,
+    "y": 926,
+    "w": 152,
+    "h": 130,
+    "text": "Forxiga dapagliflozin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-overlay-text > p > a",
+    "x": 119,
+    "y": 1014,
+    "w": 122,
+    "h": 42,
+    "text": "learn more",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-teaser > div.product-card-image > a.media-mobile",
+    "x": 1,
+    "y": 1190,
+    "w": 358,
+    "h": 156,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.media-mobile > picture > img",
+    "x": 1,
+    "y": 1190,
+    "w": 358,
+    "h": 156,
+    "text": "",
+    "file": "media_110b5ac33edc42f4f1495d46b6596287aa"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-content > div.product-card-title > h4#xigduo",
+    "x": 17,
+    "y": 1369,
+    "w": 326,
+    "h": 36,
+    "level": 4,
+    "text": "xigduo ®"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-title > h4#xigduo > a",
+    "x": 17,
+    "y": 1369,
+    "w": 326,
+    "h": 36,
+    "text": "xigduo ®",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-content > div.product-card-description > p",
+    "x": 17,
+    "y": 1420,
+    "w": 326,
+    "h": 24,
+    "text": "Type-2 diabetes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-action > p.button-wrapper > a.button.primary",
+    "x": 119,
+    "y": 1460,
+    "w": 122,
+    "h": 42,
+    "text": "learn more",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-overlay-content > div.product-card-overlay-text > p",
+    "x": 15,
+    "y": 1276,
+    "w": 330,
+    "h": 164,
+    "text": "Xigduo Dapagliflozin/Metformin HCl"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.product-card-overlay-text > p > a",
+    "x": 119,
+    "y": 1398,
+    "w": 122,
+    "h": 42,
+    "text": "learn more",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-mobile > picture > img",
+    "x": 0,
+    "y": 1567,
+    "w": 360,
+    "h": 119,
+    "text": "",
+    "file": "media_1649d244c29af9384a9f2d829b3fe29f33"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h2#want-to-know-more-about-our-products",
+    "x": 16,
+    "y": 1537,
+    "w": 328,
+    "h": 120,
+    "level": 2,
+    "text": "want to know more about our products?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-title > h2#want-to-know-more-about-our-products > a",
+    "x": 16,
+    "y": 1535,
+    "w": 328,
+    "h": 83,
+    "text": "want to know more about our products?",
+    "href": "/en/startseite/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-description > p.button-wrapper > a.button.primary",
+    "x": 119,
+    "y": 1673,
+    "w": 121,
+    "h": 42,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.approval-code.inline > div.approval-code-text > p",
+    "x": 16,
+    "y": 1725,
+    "w": 328,
+    "h": 24,
+    "text": "Revision date 05/2026 CH-12812"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 97,
+    "y": 1790,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 97,
+    "y": 1790,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 41,
+    "y": 1841,
+    "w": 278,
+    "h": 72,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 129,
+    "y": 1935,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 150,
+    "y": 1975,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 127,
+    "y": 2015,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 131,
+    "y": 2055,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 108,
+    "y": 2099,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 88,
+    "y": 2139,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 114,
+    "y": 2179,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 2,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 2,
+    "offPage": 2,
+    "textNodes": 42,
+    "controls": 33,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "CONTROL CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.page-hero-inner",
+     "path": "div.page-hero-content > div.page-hero-title > h2#want-to-know-more-about-our-products > a",
+     "text": "want to know more about our products?",
+     "cutMin": 32,
+     "cutMax": 32
+    },
+    {
+     "kind": "CONTROL CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.page-hero-inner",
+     "path": "div.page-hero-content > div.page-hero-description > p.button-wrapper > a.button.primary",
+     "text": "contact us",
+     "cutMin": 29,
+     "cutMax": 29
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ol.product-tabs-list",
+     "path": "div.product-tabs.block > div.product-tabs-bar > ol.product-tabs-list > li#product-tab-2",
+     "text": "respiratory & immunology",
+     "cutMin": 105,
+     "cutMax": 105
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ol.product-tabs-list",
+     "path": "div.product-tabs-bar > ol.product-tabs-list > li#product-tab-2 > p",
+     "text": "respiratory & immunology",
+     "cutMin": 89,
+     "cutMax": 89
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 105,
+     "path": "div.product-tabs.block > div.product-tabs-bar > ol.product-tabs-list > li#product-tab-2",
+     "text": "respiratory & immunology",
+     "clipper": "ol.product-tabs-list",
+     "rect": {
+      "l": 263,
+      "t": 546,
+      "r": 465,
+      "b": 585,
+      "w": 202,
+      "h": 39
+     },
+     "clip": {
+      "l": 0,
+      "t": 546,
+      "r": 360,
+      "b": 585,
+      "w": 360,
+      "h": 39
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 89,
+     "path": "div.product-tabs-bar > ol.product-tabs-list > li#product-tab-2 > p",
+     "text": "respiratory & immunology",
+     "clipper": "ol.product-tabs-list",
+     "rect": {
+      "l": 279,
+      "t": 556,
+      "r": 449,
+      "b": 573,
+      "w": 170,
+      "h": 17
+     },
+     "clip": {
+      "l": 0,
+      "t": 546,
+      "r": 360,
+      "b": 585,
+      "w": 360,
+      "h": 39
+     },
+     "lines": 1
+    },
+    {
+     "kind": "CONTROL CLIPPED",
+     "cut": 32,
+     "path": "div.page-hero-content > div.page-hero-title > h2#want-to-know-more-about-our-products > a",
+     "text": "want to know more about our products?",
+     "clipper": "div.page-hero-inner",
+     "rect": {
+      "l": 16,
+      "t": 1535,
+      "r": 344,
+      "b": 1618,
+      "w": 328,
+      "h": 83
+     },
+     "clip": {
+      "l": 0,
+      "t": 1567,
+      "r": 360,
+      "b": 1686,
+      "w": 360,
+      "h": 119
+     }
+    },
+    {
+     "kind": "CONTROL CLIPPED",
+     "cut": 29,
+     "path": "div.page-hero-content > div.page-hero-description > p.button-wrapper > a.button.primary",
+     "text": "contact us",
+     "clipper": "div.page-hero-inner",
+     "rect": {
+      "l": 119,
+      "t": 1673,
+      "r": 241,
+      "b": 1715,
+      "w": 121,
+      "h": 42
+     },
+     "clip": {
+      "l": 0,
+      "t": 1567,
+      "r": 360,
+      "b": 1686,
+      "w": 360,
+      "h": 119
+     }
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 1,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"our products\" (y 271) has no origin heading",
+   "text": "our products"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"want to know more about our products?\" (y 1537) has no origin heading",
+   "text": "want to know more about our products?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"home\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "home"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"like\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "like"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"share\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "share"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"save\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "save"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"forxiga ®\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "forxiga ®"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×4 \"learn more\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 4,
+   "text": "learn more"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"xigduo ®\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "xigduo ®"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"want to know more about our products?\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "want to know more about our products?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 7 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 7,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 4 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 4,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 2,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 11,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 12,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 274,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 301,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 327,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 94,
+    "w": 27,
+    "h": 13
+   },
+   {
+    "x": 72,
+    "y": 94,
+    "w": 40,
+    "h": 13
+   },
+   {
+    "x": 16,
+    "y": 269,
+    "w": 215,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 556,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 279,
+    "y": 556,
+    "w": 170,
+    "h": 17
+   },
+   {
+    "x": 16,
+    "y": 627,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 655,
+    "w": 247,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 683,
+    "w": 279,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 711,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 739,
+    "w": 286,
+    "h": 21
+   },
+   {
+    "x": 129,
+    "y": 975,
+    "w": 88,
+    "h": 32
+   },
+   {
+    "x": 217,
+    "y": 975,
+    "w": 14,
+    "h": 19
+   },
+   {
+    "x": 103,
+    "y": 1026,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 92,
+    "y": 1050,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 118,
+    "y": 1074,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 136,
+    "y": 1123,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 128,
+    "y": 927,
+    "w": 88,
+    "h": 32
+   },
+   {
+    "x": 216,
+    "y": 933,
+    "w": 9,
+    "h": 13
+   },
+   {
+    "x": 101,
+    "y": 961,
+    "w": 159,
+    "h": 32
+   },
+   {
+    "x": 136,
+    "y": 1025,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1371,
+    "w": 85,
+    "h": 32
+   },
+   {
+    "x": 216,
+    "y": 1371,
+    "w": 14,
+    "h": 19
+   },
+   {
+    "x": 118,
+    "y": 1422,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 136,
+    "y": 1471,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 1277,
+    "w": 85,
+    "h": 32
+   },
+   {
+    "x": 215,
+    "y": 1282,
+    "w": 9,
+    "h": 13
+   },
+   {
+    "x": 36,
+    "y": 1311,
+    "w": 287,
+    "h": 32
+   },
+   {
+    "x": 154,
+    "y": 1345,
+    "w": 53,
+    "h": 32
+   },
+   {
+    "x": 136,
+    "y": 1409,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 1728,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 76,
+    "y": 1843,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 79,
+    "y": 1867,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 116,
+    "y": 1891,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 1935,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1975,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 127,
+    "y": 2015,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 131,
+    "y": 2055,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 108,
+    "y": 2099,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 2139,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 114,
+    "y": 2179,
+    "w": 132,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 247,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 274,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 301,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 327,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 16,
+    "y": 94,
+    "w": 27,
+    "h": 13
+   },
+   {
+    "x": 69,
+    "y": 94,
+    "w": 40,
+    "h": 13
+   },
+   {
+    "x": 16,
+    "y": 269,
+    "w": 215,
+    "h": 43
+   },
+   {
+    "x": 16,
+    "y": 556,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 279,
+    "y": 556,
+    "w": 170,
+    "h": 17
+   },
+   {
+    "x": 16,
+    "y": 627,
+    "w": 272,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 655,
+    "w": 247,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 683,
+    "w": 279,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 711,
+    "w": 302,
+    "h": 21
+   },
+   {
+    "x": 16,
+    "y": 739,
+    "w": 286,
+    "h": 21
+   },
+   {
+    "x": 131,
+    "y": 975,
+    "w": 88,
+    "h": 32
+   },
+   {
+    "x": 220,
+    "y": 980,
+    "w": 9,
+    "h": 13
+   },
+   {
+    "x": 103,
+    "y": 1026,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 92,
+    "y": 1050,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 118,
+    "y": 1074,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 136,
+    "y": 1123,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 131,
+    "y": 927,
+    "w": 88,
+    "h": 32
+   },
+   {
+    "x": 220,
+    "y": 933,
+    "w": 9,
+    "h": 13
+   },
+   {
+    "x": 104,
+    "y": 961,
+    "w": 152,
+    "h": 32
+   },
+   {
+    "x": 136,
+    "y": 1025,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 133,
+    "y": 1371,
+    "w": 85,
+    "h": 32
+   },
+   {
+    "x": 218,
+    "y": 1376,
+    "w": 9,
+    "h": 13
+   },
+   {
+    "x": 118,
+    "y": 1422,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 136,
+    "y": 1471,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 133,
+    "y": 1277,
+    "w": 85,
+    "h": 32
+   },
+   {
+    "x": 218,
+    "y": 1282,
+    "w": 9,
+    "h": 13
+   },
+   {
+    "x": 36,
+    "y": 1311,
+    "w": 287,
+    "h": 32
+   },
+   {
+    "x": 157,
+    "y": 1345,
+    "w": 46,
+    "h": 32
+   },
+   {
+    "x": 136,
+    "y": 1409,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 1727,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 76,
+    "y": 1843,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 79,
+    "y": 1867,
+    "w": 202,
+    "h": 20
+   },
+   {
+    "x": 116,
+    "y": 1891,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 1935,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1975,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 127,
+    "y": 2015,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 131,
+    "y": 2055,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 108,
+    "y": 2099,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 2139,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 114,
+    "y": 2179,
+    "w": 132,
+    "h": 20
+   }
+  ]
+ }
+}

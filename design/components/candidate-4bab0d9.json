@@ -1,0 +1,11 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-4bab0d9",
+  "title": "social-actions",
+  "properties": [
+    {
+      "name": "share-url",
+      "type": "link"
+    }
+  ]
+}

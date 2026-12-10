@@ -1,0 +1,77 @@
+{
+ "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/produkte",
+ "at": "2026-12-10T11:21:10.192Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 2,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 2,
+  "textNodes": 42,
+  "controls": 33,
+  "total": 2
+ },
+ "groups": [
+  {
+   "kind": "CONTROL CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "div.page-hero-inner",
+   "path": "div.page-hero-content > div.page-hero-title > h2#want-to-know-more-about-our-products > a",
+   "text": "want to know more about our products?",
+   "cutMin": 32,
+   "cutMax": 32
+  },
+  {
+   "kind": "CONTROL CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "div.page-hero-inner",
+   "path": "div.page-hero-content > div.page-hero-description > p.button-wrapper > a.button.primary",
+   "text": "contact us",
+   "cutMin": 29,
+   "cutMax": 29
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ol.product-tabs-list",
+   "path": "div.product-tabs.block > div.product-tabs-bar > ol.product-tabs-list > li#product-tab-2",
+   "text": "respiratory & immunology",
+   "cutMin": 105,
+   "cutMax": 105
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ol.product-tabs-list",
+   "path": "div.product-tabs-bar > ol.product-tabs-list > li#product-tab-2 > p",
+   "text": "respiratory & immunology",
+   "cutMin": 89,
+   "cutMax": 89
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 2,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 2,
+   "textNodes": 40,
+   "controls": 29,
+   "total": 2
+  }
+ }
+}

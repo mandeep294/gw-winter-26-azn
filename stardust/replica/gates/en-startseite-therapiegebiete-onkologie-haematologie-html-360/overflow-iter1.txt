@@ -1,0 +1,8 @@
+measure  http://localhost:8791/en-startseite-therapiegebiete-onkologie-haematologie-html-proposed.html
+  widths 360 · 1 selector(s) · 1 props · first match
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   1113
+  html
+       x     0  y      0  w   360  h  1113  vis  "DE Anmelden Suchbegriff eingeben 404 Er…"
+      display: block

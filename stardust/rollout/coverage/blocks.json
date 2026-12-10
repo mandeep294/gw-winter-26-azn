@@ -1,0 +1,233 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-10T08:03:04.938Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-10T08:03:04.938Z",
+  "blocks": [
+    {
+      "id": "approval-code",
+      "label": "approval-code",
+      "kind": "module",
+      "signature": "module:approval-code",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-contact-us-html",
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-onkologie-haematologie-html"
+      ],
+      "usedByPages": [
+        "en-startseite-contact-us-html",
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-onkologie-haematologie-html"
+      ],
+      "instanceCount": 5,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "approval-code",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "contact-form",
+      "label": "contact-form",
+      "kind": "module",
+      "signature": "module:contact-form",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-contact-us-html"
+      ],
+      "usedByPages": [
+        "en-startseite-contact-us-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "contact-form",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "feature-card-trio",
+      "label": "feature-card-trio",
+      "kind": "module",
+      "signature": "module:feature-card-trio",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "usedByPages": [
+        "en-startseite-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "feature-card-trio",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "media-text-row",
+      "label": "media-text-row",
+      "kind": "module",
+      "signature": "module:media-text-row",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "usedByPages": [
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "media-text-row",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "page-hero",
+      "label": "page-hero",
+      "kind": "module",
+      "signature": "module:page-hero",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-onkologie-haematologie-html"
+      ],
+      "usedByPages": [
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html",
+        "en-startseite-therapiegebiete-onkologie-haematologie-html"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "page-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "product-cards",
+      "label": "product-cards",
+      "kind": "module",
+      "signature": "module:product-cards",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-produkte-html"
+      ],
+      "usedByPages": [
+        "en-startseite-produkte-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "product-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "product-info-cta-band",
+      "label": "product-info-cta-band",
+      "kind": "module",
+      "signature": "module:product-info-cta-band",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "usedByPages": [
+        "en-startseite-html",
+        "en-startseite-produkte-html",
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "product-info-cta-band",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "product-tabs",
+      "label": "product-tabs",
+      "kind": "module",
+      "signature": "module:product-tabs",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-produkte-html"
+      ],
+      "usedByPages": [
+        "en-startseite-produkte-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "product-tabs",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "references",
+      "label": "references",
+      "kind": "module",
+      "signature": "module:references",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "usedByPages": [
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "references",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "social-actions",
+      "label": "social-actions",
+      "kind": "module",
+      "signature": "module:social-actions",
+      "source": null,
+      "usedByTemplates": [
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "usedByPages": [
+        "en-startseite-therapiegebiete-cvrm-diabetes-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "social-actions",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

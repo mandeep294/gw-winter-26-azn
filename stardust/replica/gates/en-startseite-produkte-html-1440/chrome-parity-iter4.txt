@@ -1,0 +1,14 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.myastrazeneca.ch/en/startseite/produkte.html (live side from cache stardust/replica/gates/en-startseite-produkte-html-1440/chrome-live.json, probed 2026-12-10T07:38:31.988Z — delete the file to re-probe)
+  build: http://localhost:8791/en-startseite-produkte-html-proposed.html
+
+■ header: ✓ parity — 4 paired of 4/4 texts, 1/1 icons
+  region live:  .cmp-experiencefragment--customMenu — given by --region, box 0,29 1440×57
+  region build: .cmp-experiencefragment--customMenu — given by --region, box 0,29 1440×57
+  🟢 MISSING      "Mobile Navigation Menu"  live aria-label "Mobile Navigation Menu" on <div> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost  — accepted: Look-neutral: on the live page the name sits on an empty, unrendered mobile-overlay <div> that JS fills only below 1024px. The build names the visible mobile-menu button ("Mobile Navigation Menu", <1024px) and the open overlay dialog; at 1440 neither side renders the control. Decided hands-off by the replica archetype agent (en-startseite-html).
+
+■ footer: ✓ parity — 8 paired of 8/8 texts, 1/1 icons
+  region live:  div.experiencefragment.cmp-experiencefragment--footerSocial — auto-detected (no usable <footer> landmark), box 0,1599 1440×249; selector #container-dbd2d303b2 > div:nth-of-type(5)
+  region build: footer.experiencefragment.cmp-experiencefragment--footerSocial — outermost <footer>, box 0,1599 1440×249; selector body > div > div > footer
+
+✓ chrome parity within tolerance, 1 accepted — run crop-compare (pass bar item 5) to confirm in pixels.

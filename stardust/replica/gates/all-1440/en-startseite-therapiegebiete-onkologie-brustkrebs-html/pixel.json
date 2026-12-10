@@ -1,0 +1,290 @@
+{
+  "a": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-onkologie-brustkrebs-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-onkologie-brustkrebs-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4523,
+    "mode": "overlap"
+  },
+  "heightDelta": 120,
+  "differingPixels": 1113570,
+  "pct": 17.1,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-onkologie-brustkrebs-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.36,
+  "textBoxes": 169,
+  "textPixels": 1402230,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 43.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 25
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 18.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 29.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 15.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.9
+    },
+    {
+      "y0": 4500,
+      "y1": 4523,
+      "pct": 2.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 7.73,
+    "differingPixels": 516649,
+    "compared": {
+      "width": 1440,
+      "height": 4643,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 837,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 1291,
+        "shift": -40,
+        "cumulative": -64
+      },
+      {
+        "y": 2821,
+        "shift": -12,
+        "cumulative": -76
+      },
+      {
+        "y": 3865,
+        "shift": -8,
+        "cumulative": -84
+      },
+      {
+        "y": 4267,
+        "shift": -4,
+        "cumulative": -88
+      },
+      {
+        "y": 4320,
+        "shift": -8,
+        "cumulative": -96
+      },
+      {
+        "y": 4370,
+        "shift": -24,
+        "cumulative": -120
+      }
+    ],
+    "maxOffset": 120,
+    "totalShift": 120,
+    "insertedRows": 0,
+    "deletedRows": 120,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 43.3,
+        "unaligned": 43.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.8,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 8,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 25
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 6.3,
+        "unaligned": 18.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 29.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.7,
+        "unaligned": 15.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 7.2,
+        "unaligned": 6.9
+      },
+      {
+        "y0": 4500,
+        "y1": 4643,
+        "pct": 0.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/en-startseite-therapiegebiete-onkologie-brustkrebs-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 46,
+    "totalShift": 120,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 120px total — −24px at y=837, −40px at y=1291, −12px at y=2821, −8px at y=3865, −4px at y=4267, −8px at y=4320, … 1 more (bound 46px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/brustkrebs",
+    "key": {
+      "v": 3,
+      "build": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/brustkrebs",
+      "source": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/brustkrebs.html",
+      "masks": "74234e98afe7498f",
+      "presence": "f3d332b7c584abb4",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "733a50e136263826",
+      "options": "fe668ab9ae716176",
+      "reference": "05932bf2d3ab9656",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "2480d6dd14c4817a",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "0bf712b0ffb89788",
+      "shared code": "9fd3c26de61c587e",
+      "block breadcrumb": "b5519176c23d7e5e",
+      "block feature-card-trio": "d7145fe488044610",
+      "block media-text-row": "ea179ec0412e19f0",
+      "block page-hero": "34e1c1ef1cbe486b",
+      "block references": "b60bb0b527264b95"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 7,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 10,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 19,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "live has no <main>; its language bar and header XF sit outside any header landmark, so without the content root they are read as body content on live and as chrome on EDS (notes.md § Content root)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 126,
+          "controls": 28,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 124,
+          "controls": 27,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 16,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-10T11:17:06.261Z"
+  }
+}

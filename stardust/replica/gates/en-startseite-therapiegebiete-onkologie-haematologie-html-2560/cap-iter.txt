@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/haematologie.html
+  other    3 capped box(es) outside the section tier (in the JSON) — e.g. 1180px div.root.container > div.cmp-container > div.experiencefragment > div.cmp-experiencefragment.cmp-experiencefragment--Header
+  modules  2 sections: capped 1220 ×1, 1180 ×1 · full-bleed ×0
+  contentMaxWidth 1220px (module) · shellMaxWidth fluid · root body.page.basicpage > div.root.container > div.cmp-container > div.container.responsivegrid
+build  http://localhost:8791/en-startseite-therapiegebiete-onkologie-haematologie-html-proposed.html
+  modules  2 sections: capped 1220 ×1, 1180 ×1 · full-bleed ×0
+  contentMaxWidth 1220px (module) · shellMaxWidth fluid · root body.page.basicpage > div.root > div.cmp-container > main.container.responsivegrid
+rows
+  ✓ content cap: live 1220px = build 1220px (±20, shared module cap)
+  ✓ module 1/2: 1220px = 1220px
+  ✓ module 2/2: 1180px = 1180px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/en-startseite-therapiegebiete-onkologie-haematologie-html-2560/cap-iter.json)

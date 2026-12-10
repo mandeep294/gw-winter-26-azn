@@ -1,0 +1,31 @@
+{
+ "pages": 5,
+ "vendors": [
+  {
+   "host": "rum.hlx.page",
+   "pages": 5,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "policy.cookiereports.com",
+   "pages": 5,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "www.myastrazeneca.ch",
+   "pages": 5,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {},
+ "cspHosts": []
+}

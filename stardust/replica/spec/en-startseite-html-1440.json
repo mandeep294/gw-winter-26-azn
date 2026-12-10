@@ -1,0 +1,195 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-10T06:43:31.605Z",
+  "url": "https://www.myastrazeneca.ch/en/startseite.html",
+  "width": 1440,
+  "main": ".root > .cmp-container > .container.responsivegrid",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.myastrazeneca.ch/en/startseite.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 2058,
+  "scrollWidth": 1440,
+  "root": ".root > .cmp-container > .container.responsivegrid",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Inter-Regular",
+    "n": 20
+   },
+   {
+    "stack": "Lexia",
+    "n": 6
+   },
+   {
+    "stack": "Inter-Bold",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "icomoon normal normal",
+   "Lexia 400 normal",
+   "Inter-Regular 400 normal",
+   "Inter-Medium 500 normal",
+   "Inter-Bold 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Inter-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Regular",
+    "textTransform": "none",
+    "n": 19,
+    "roles": {
+     "p": 6,
+     "link": 13
+    },
+    "sample": "The information platform for health care professionals."
+   },
+   {
+    "key": "26/34 400 Lexia",
+    "fontSize": 26,
+    "lineHeight": 34,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h4": 3
+    },
+    "sample": "Cardiovascular, Renal and Metabolism (CVRM)"
+   },
+   {
+    "key": "36/40 400 Lexia",
+    "fontSize": 36,
+    "lineHeight": 40,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Our therapy areas"
+   },
+   {
+    "key": "56/60 400 Lexia",
+    "fontSize": 56,
+    "lineHeight": 60,
+    "fontWeight": "400",
+    "fontFamily": "Lexia",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Welcome to myAstraZeneca!"
+   },
+   {
+    "key": "18/28 400 Inter-Regular",
+    "fontSize": 18,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Discover comprehensive information about our therapy areas and products."
+   },
+   {
+    "key": "16/24 400 Inter-Bold",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Inter-Bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Discover now"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(60, 66, 66)",
+    "n": 22
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 3
+   },
+   {
+    "color": "rgb(131, 0, 81)",
+    "n": 2
+   }
+  ],
+  "container": {
+   "left": 130,
+   "right": 130,
+   "content": 1180,
+   "leftCommon": {
+    "x": 130,
+    "n": 8
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":86,"h":245,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Welcome to myAstraZeneca!"},
+  {"i":1,"region":"main","y":331,"h":1363,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"The information platform for health care professionals."},
+  {"i":2,"region":"footer","y":38,"h":40,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.cmp-searchbox","firstText":""}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":86,"w":1440,"h":245,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1080,183],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container_copy/teaser.coreimg.80.1920.jpeg/1743379590821/banner-home-page-desktop.jpeg"},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":"h1","text":"Welcome to myAstraZeneca!","x":130,"y":143,"w":1180,"h":60,"fontFamily":"Lexia","fontSize":56,"lineHeight":60,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"Discover comprehensive information about our therapy areas and products.","x":130,"y":219,"w":577,"h":56,"fontFamily":"Inter-Regular","fontSize":18,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The information platform for health care professionals.","x":130,"y":387,"w":1180,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"On our portal we offer you information about our therapy areas, indications and…","x":130,"y":427,"w":1180,"h":24,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Our therapy areas","x":130,"y":511,"w":1180,"h":40,"fontFamily":"Lexia","fontSize":36,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(131, 0, 81)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":130,"y":591,"w":387,"h":131,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[387,623]},"natural":[1440,489],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container/container_1646591385/teaser_copy.coreimg.80.1920.jpeg/1795788630493/cvrm-des…"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"h4","text":"Cardiovascular, Renal and Metabolism (CVRM)","x":154,"y":746,"w":339,"h":68,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"CVRM diseases are complex and interconnected. It’s by understanding their inter…","x":154,"y":830,"w":339,"h":240,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":10},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Chronical Kidney Disease","x":227,"y":1096,"w":192,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/cvrm/chronischeniereninsuffizienz.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Diabetes Type 2","x":262,"y":1120,"w":123,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/cvrm/diabetes.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Heart failure","x":277,"y":1144,"w":93,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/cvrm/herzinsuffizienz.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See the pATTRns","x":258,"y":1168,"w":130,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/see-the-pattrns/home.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":527,"y":591,"w":387,"h":132,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[387,623]},"natural":[1440,490],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container/container_1646591385/teaser_copy_1045094369.coreimg.80.1920.jpeg/17957886610…"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"h4","text":"Respiratory & Immunology","x":562,"y":747,"w":315,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We are focused on chronic respiratory diseases including asthma and chronic obs…","x":551,"y":797,"w":339,"h":288,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":12},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Asthma","x":691,"y":1111,"w":58,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/ri/asthma.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"COPD","x":697,"y":1135,"w":45,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/ri/copd.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Lupus","x":697,"y":1159,"w":46,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/ri/lupus.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":923,"y":591,"w":387,"h":132,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[387,623]},"natural":[1440,492],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container/container_1646591385/teaser_copy_83723111.coreimg.80.1920.jpeg/1791468578891…"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"h4","text":"Oncology & Hematology","x":973,"y":747,"w":287,"h":34,"fontFamily":"Lexia","fontSize":26,"lineHeight":34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We are investigating combinations of biologic and small molecule therapies for …","x":947,"y":797,"w":339,"h":168,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":7},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Biliary carcinoma","x":1052,"y":991,"w":129,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/onkologie/leberkrebs.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Breast cancer","x":1064,"y":1015,"w":105,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/onkologie/brustkrebs.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Ovarian cancer","x":1060,"y":1039,"w":114,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Hematology","x":1071,"y":1063,"w":91,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/onkologie/hematology.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Hepatocellular carcinoma","x":1021,"y":1087,"w":192,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/onkologie/leberkrebs.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Lung cancers","x":1066,"y":1111,"w":102,"h":20,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(60, 66, 66)","lines":1,"href":"/en/startseite/therapiegebiete/onkologie/lungenkrebs.html"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Useful product information","x":130,"y":1294,"w":1180,"h":40,"fontFamily":"Lexia","fontSize":36,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(131, 0, 81)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Nützliche Produktinformationen","x":735,"y":1374,"w":575,"h":280,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[431,210],"src":"https://www.myastrazeneca.ch/content/intelligentcontent/portals/hcp/ch/en/startseite/_jcr_content/root/container/container/container_285268105_/teaser.coreimg.80.1920.jpeg/1795789053506/nutzliche-pro…"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We apply our broad expertise in the areas of research and development throughou…","x":130,"y":1374,"w":575,"h":72,"fontFamily":"Inter-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(60, 66, 66)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Discover now","x":130,"y":1612,"w":140,"h":42,"fontFamily":"Inter-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/en/startseite/produkte.html"}
+ ]
+}

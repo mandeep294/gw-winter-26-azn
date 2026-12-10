@@ -1,0 +1,4596 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-10T11:17:22.393Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.myastrazeneca.ch/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html",
+  "at": "2026-12-10T11:17:22.312Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3501,
+  "root": "div.container.responsivegrid",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.cmp-languagenavigation__group > li.cmp-languagenavigation__item.cmp-languagenavigation__item--langcode- > a.cmp-languagenavigation__item-link",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite/therapiegebiete/onkologie/eierstockkrebs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image.aem-GridColumn--default--none > div#image-05c981a58a > a.cmp-image__link",
+    "x": 130,
+    "y": 59,
+    "w": 120,
+    "h": 17,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-05c981a58a > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.cmp-megamenu__item.cmp-megamenu__item--level-0 > div.cmp-megamenu__content > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.aem-Grid.aem-Grid--12 > div.button.button--secondary > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 130,
+    "y": 91,
+    "w": 41,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 201,
+    "y": 91,
+    "w": 94,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+    "x": 325,
+    "y": 91,
+    "w": 65,
+    "h": 17,
+    "text": "oncology",
+    "href": "/en/startseite/therapiegebiete/onkologie.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.cmp-breadcrumb__list > li.cmp-breadcrumb__item.cmp-breadcrumb__item--active > span.cmp-breadcrumb--current-pagelink",
+    "x": 419,
+    "y": 91,
+    "w": 97,
+    "h": 17,
+    "text": "Ovarian cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-57b4dec360 > img.cmp-image__image.cmp-image--desktop",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 250,
+    "text": "",
+    "file": "banner-header"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-57b4dec360 > div.cmp-teaser__content > h1.cmp-teaser__title",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "ovarian cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h1.cmp-teaser__title > p",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "text": "Ovarian cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--color-title-1 > div#title-b453ff5dc2 > h2.cmp-title__text.cmp-title__text--h2",
+    "x": 130,
+    "y": 404,
+    "w": 1180,
+    "h": 50,
+    "level": 2,
+    "text": "current information about ovarian cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-b453ff5dc2 > h2.cmp-title__text.cmp-title__text--h2 > span",
+    "x": 130,
+    "y": 401,
+    "w": 860,
+    "h": 56,
+    "text": "Current information about ovarian cancer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-94336b2cdd > p",
+    "x": 130,
+    "y": 502,
+    "w": 1180,
+    "h": 48,
+    "text": "Ovarian cancer is a type of cancer that develops in the female reproductive orga"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-94336b2cdd > p",
+    "x": 130,
+    "y": 550,
+    "w": 1180,
+    "h": 48,
+    "text": "Around 90% of ovarian cancers are epithelial tumours, which mainly occur in wome"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-94336b2cdd > p",
+    "x": 130,
+    "y": 598,
+    "w": 1180,
+    "h": 48,
+    "text": ". Less than half of patients survive more than five years after diagnosis. The s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-94336b2cdd > p",
+    "x": 130,
+    "y": 646,
+    "w": 1180,
+    "h": 48,
+    "text": "as the disease is usually asymptomatic in the early stages and the symptoms are "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-94336b2cdd > p",
+    "x": 130,
+    "y": 694,
+    "w": 1180,
+    "h": 48,
+    "text": "and 390 women die from the disease. According to current Swiss figures, the 5-ye"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-94336b2cdd > p",
+    "x": 130,
+    "y": 742,
+    "w": 1180,
+    "h": 48,
+    "text": ". Genetic risk factors include mutations in the BRCA1 or BRCA2 genes (21% of pat"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-94336b2cdd > p",
+    "x": 130,
+    "y": 790,
+    "w": 1180,
+    "h": 48,
+    "text": "In addition, a high number of ovulations over the course of life (early first pe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-7cd46cc4a7 > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 878,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "mortality-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-7cd46cc4a7 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 270,
+    "y": 1058,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 270,
+    "y": 1058,
+    "w": 107,
+    "h": 34,
+    "text": "Mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 154,
+    "y": 1108,
+    "w": 339,
+    "h": 72,
+    "text": "Worldwide, there were more than 200,000 deaths from ovarian cancer in 2022"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-a242c0213e > img.cmp-image__image.cmp-image--desktop",
+    "x": 527,
+    "y": 878,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "switzerland-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-a242c0213e > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 650,
+    "y": 1058,
+    "w": 140,
+    "h": 34,
+    "level": 4,
+    "text": "switzerland"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 650,
+    "y": 1058,
+    "w": 140,
+    "h": 34,
+    "text": "Switzerland"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 551,
+    "y": 1108,
+    "w": 339,
+    "h": 72,
+    "text": "Ovarian cancer is the sixth most common cause of death due to cancer in women in"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-9c688a909a > img.cmp-image__image.cmp-image--desktop",
+    "x": 923,
+    "y": 878,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "poorprognsis-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-9c688a909a > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 1028,
+    "y": 1058,
+    "w": 177,
+    "h": 34,
+    "level": 4,
+    "text": "poor prognosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 1028,
+    "y": 1058,
+    "w": 177,
+    "h": 34,
+    "text": "Poor prognosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 947,
+    "y": 1108,
+    "w": 339,
+    "h": 48,
+    "text": "Over 75% of affected women are only diagnosed at an advanced stage"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-b21f9e53e2 > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 1284,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "symtom-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-b21f9e53e2 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 1284,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 1284,
+    "w": 126,
+    "h": 34,
+    "text": "Symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1334,
+    "w": 575,
+    "h": 48,
+    "text": "Ovarian cancer is often only diagnosed at an advanced stage because there are no"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 1382,
+    "w": 575,
+    "h": 24,
+    "text": "Possible symptoms include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1410,
+    "w": 555,
+    "h": 24,
+    "text": "Pain in the abdomen or pelvic area (39.5%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1434,
+    "w": 555,
+    "h": 24,
+    "text": "Increase in abdominal girth (39.2%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1458,
+    "w": 555,
+    "h": 24,
+    "text": "Change in bowel activity (20.0%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1482,
+    "w": 555,
+    "h": 24,
+    "text": "Loss of appetite/feeling of fullness (14.6%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1506,
+    "w": 555,
+    "h": 24,
+    "text": "Weight loss (11.7%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1530,
+    "w": 555,
+    "h": 24,
+    "text": "Cell mass that the woman can feel (7.8%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1554,
+    "w": 555,
+    "h": 24,
+    "text": "Respiratory symptoms (7.7%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1578,
+    "w": 555,
+    "h": 24,
+    "text": "Vaginal bleeding (7.7%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1602,
+    "w": 555,
+    "h": 24,
+    "text": "Micturition frequency (6.8%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 1626,
+    "w": 555,
+    "h": 24,
+    "text": "Nausea (5.9%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--t-space-0 > div#text-d6e1b6d37b > p",
+    "x": 130,
+    "y": 1662,
+    "w": 1180,
+    "h": 24,
+    "text": "There is no effective screening test, so the most important prospect for early d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-7862e71b4b > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 1762,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "diagnose-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-7862e71b4b > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 735,
+    "y": 1762,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 735,
+    "y": 1762,
+    "w": 119,
+    "h": 34,
+    "text": "Diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 1812,
+    "w": 575,
+    "h": 48,
+    "text": "If an ovarian mass is suspected, a gynaecological examination and transvaginal u"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 1860,
+    "w": 575,
+    "h": 72,
+    "text": "Reversible functional cysts often occur during premenopause. Surgical exploratio"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 735,
+    "y": 1932,
+    "w": 575,
+    "h": 96,
+    "text": "Further diagnostics include imaging procedures, usually computed tomography, to "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-48d375bb24 > p",
+    "x": 130,
+    "y": 2059,
+    "w": 1180,
+    "h": 24,
+    "text": "At diagnosis, a test for BRCA mutations is recommended regardless of the stage."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#text-48d375bb24 > p",
+    "x": 130,
+    "y": 2083,
+    "w": 1180,
+    "h": 72,
+    "text": "The stage of ovarian cancer determines treatment and is also the most important "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__image-desktop > div#image-3a005025a4 > img.cmp-image__image.cmp-image--desktop",
+    "x": 735,
+    "y": 2215,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "behandlung-desktop"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#teaser-3a005025a4 > div.cmp-teaser__content > h4.cmp-teaser__title",
+    "x": 130,
+    "y": 2215,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > h4.cmp-teaser__title > p",
+    "x": 130,
+    "y": 2215,
+    "w": 121,
+    "h": 34,
+    "text": "Treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2265,
+    "w": 575,
+    "h": 96,
+    "text": "The treatment of ovarian cancer usually consists of surgery, possibly followed b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2361,
+    "w": 575,
+    "h": 24,
+    "text": "Maintenance therapy may include the following:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2389,
+    "w": 555,
+    "h": 24,
+    "text": "Anti-angiogenesis inhibitors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__description > ul > li",
+    "x": 150,
+    "y": 2413,
+    "w": 555,
+    "h": 24,
+    "text": "Poly (ADP)-ribose polymerase (PARP) inhibitors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-3ed0e6d2d6 > p > b",
+    "x": 130,
+    "y": 2537,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2575,
+    "w": 1160,
+    "h": 20,
+    "text": "Ovarian Cancer, last revised in 2024. Available online at: . Last accessed on: 0"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 473,
+    "y": 2577,
+    "w": 369,
+    "h": 15,
+    "text": "https://www.mdanderson.org/cancer-types/ovarian-cancer.html",
+    "href": "/cancer-types/ovarian-cancer.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2595,
+    "w": 1160,
+    "h": 20,
+    "text": "Doubeni CA, et al. Diagnosis and Management of Ovarian Cancer. Am Farn Physician"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2615,
+    "w": 1160,
+    "h": 20,
+    "text": "Gajjar K, et al. Symptoms and risk factors of ovarian cancer: a survey in primar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2635,
+    "w": 1160,
+    "h": 40,
+    "text": "Cancer in Switzerland: key figures; Swiss Cancer League, last revised in Novembe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 2637,
+    "w": 936,
+    "h": 35,
+    "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee",
+    "href": "/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2675,
+    "w": 1160,
+    "h": 20,
+    "text": "Harter P, et al. Prevalence of deleterious germline variants in risk genes inclu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2695,
+    "w": 1160,
+    "h": 40,
+    "text": "Swiss Cancer Report 2021, Federal Office of Public Health, published on 14/10/20"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 915,
+    "y": 2697,
+    "w": 266,
+    "h": 15,
+    "text": "https://www.bfs.admin.ch/asset/de/19305696",
+    "href": "/asset/de/19305696"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2735,
+    "w": 1160,
+    "h": 20,
+    "text": "Bray F, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2755,
+    "w": 1160,
+    "h": 40,
+    "text": "Dilley J, et al. Ovarian cancer symptoms, routes to diagnosis and survival - Pop"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2795,
+    "w": 1160,
+    "h": 20,
+    "text": "NCCN Guidelines for Patients, last revised in 2025. Available online at: . Last "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ol > li > a",
+    "x": 553,
+    "y": 2797,
+    "w": 430,
+    "h": 15,
+    "text": "https://www.nccn.org/patients/guidelines/content/pdf/ovarian-patient.pdf",
+    "href": "/patients/guidelines/content/PDF/ovarian-patient.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#text-1dec3c9f06 > ol > li",
+    "x": 150,
+    "y": 2815,
+    "w": 1160,
+    "h": 20,
+    "text": "O'Shea AS. Clinical Staging of Ovarian Cancer. Methods Mol Biol. 2022;2424:3-10."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.title.title--mobile-center > div#title-0b1f4efd44 > h3.cmp-title__text.cmp-title__text--h3",
+    "x": 130,
+    "y": 2887,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div#title-0b1f4efd44 > h3.cmp-title__text.cmp-title__text--h3 > span",
+    "x": 130,
+    "y": 2885,
+    "w": 439,
+    "h": 43,
+    "text": "Useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__description > p",
+    "x": 130,
+    "y": 2967,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.cmp-teaser__content > div.cmp-teaser__action-container > a.cmp-teaser__action-link",
+    "x": 130,
+    "y": 3055,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.text.text--b-space-0 > div#vivo-id-wrap > p",
+    "x": 1057,
+    "y": 3437,
+    "w": 253,
+    "h": 24,
+    "text": "CH-12868 Revision date 06/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.image > div#image-af2899e61c > a.cmp-image__link",
+    "x": 130,
+    "y": 3203,
+    "w": 165,
+    "h": 20,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#image-af2899e61c > a.cmp-image__link > img.cmp-image__image.cmp-image--desktop",
+    "x": 130,
+    "y": 3178,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "astrazeneca-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.text > div#text-64c18f9b11 > p",
+    "x": 130,
+    "y": 3235,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a.CookieReportsLink",
+    "x": 571,
+    "y": 3180,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3228,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3276,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-8118c2f60b > p > a",
+    "x": 571,
+    "y": 3324,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3180,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3228,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#text-7f6219f367 > p > a",
+    "x": 1011,
+    "y": 3276,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 114,
+    "controls": 25,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--63d55235--aemcoder.aem.page/en/startseite/therapiegebiete/onkologie/eierstockkrebs",
+  "at": "2026-12-10T11:17:20.035Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3485,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "de",
+    "href": "/de/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.active > a",
+    "x": 1234,
+    "y": 8,
+    "w": 26,
+    "h": 13,
+    "text": "en",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1261,
+    "y": 8,
+    "w": 25,
+    "h": 13,
+    "text": "fr",
+    "href": "/fr/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1287,
+    "y": 8,
+    "w": 22,
+    "h": 13,
+    "text": "it",
+    "href": "/it/startseite.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-inner > div.header-logo > a",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 43,
+    "w": 120,
+    "h": 29,
+    "text": "astrazeneca logo",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "text": "our medicines"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 559,
+    "y": 48,
+    "w": 111,
+    "h": 17,
+    "label": "trigger",
+    "value": "our medicines",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "text": "therapeutic areas"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > span.megamenu-toggle",
+    "x": 701,
+    "y": 48,
+    "w": 134,
+    "h": 17,
+    "label": "trigger",
+    "value": "therapeutic areas",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.megamenu-bar > li.megamenu-item.level-0 > a",
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17,
+    "text": "contact us",
+    "href": "/en/startseite/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header-login > p > a#loginHeader",
+    "x": 1244,
+    "y": 41,
+    "w": 66,
+    "h": 34,
+    "text": "login",
+    "href": "/en/user/login.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "text": "enter search term"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.searchbox > form.searchbox-field > button.searchbox-toggle",
+    "x": 1198,
+    "y": 38,
+    "w": 40,
+    "h": 40,
+    "label": "enter search term",
+    "value": "enter search term",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17,
+    "text": "home",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17,
+    "text": "therapy areas",
+    "href": "/en/startseite/therapiegebiete.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 315,
+    "y": 91,
+    "w": 61,
+    "h": 17,
+    "text": "oncology",
+    "href": "/en/startseite/therapiegebiete/onkologie.html"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 405,
+    "y": 86,
+    "w": 97,
+    "h": 28,
+    "label": "current",
+    "value": "ovarian cancer",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav > ul > li",
+    "x": 405,
+    "y": 86,
+    "w": 97,
+    "h": 28,
+    "text": "Ovarian cancer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 0,
+    "y": 114,
+    "w": 1440,
+    "h": 250,
+    "text": "",
+    "file": "media_1b138e7f00942bd2a5b125cbcb1cd58d6c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-hero-content > div.page-hero-title > h1#ovarian-cancer",
+    "x": 130,
+    "y": 209,
+    "w": 1180,
+    "h": 60,
+    "level": 1,
+    "text": "ovarian cancer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > h2#current-information-about-ovarian-cancer",
+    "x": 130,
+    "y": 404,
+    "w": 1180,
+    "h": 50,
+    "level": 2,
+    "text": "current information about ovarian cancer"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-like > div.social-actions-button",
+    "x": 1182,
+    "y": 454,
+    "w": 36,
+    "h": 32,
+    "text": "like"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-share > div.social-actions-button",
+    "x": 1274,
+    "y": 454,
+    "w": 36,
+    "h": 32,
+    "text": "share"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.social-actions-list > li.social-actions-item.social-actions-item-save > div.social-actions-button",
+    "x": 1228,
+    "y": 454,
+    "w": 36,
+    "h": 32,
+    "text": "save"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 502,
+    "w": 1180,
+    "h": 48,
+    "text": "Ovarian cancer is a type of cancer that develops in the female reproductive orga"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 550,
+    "w": 1180,
+    "h": 48,
+    "text": "Around 90% of ovarian cancers are epithelial tumours, which mainly occur in wome"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 598,
+    "w": 1180,
+    "h": 48,
+    "text": ". Less than half of patients survive more than five years after diagnosis. The s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 646,
+    "w": 1180,
+    "h": 48,
+    "text": "as the disease is usually asymptomatic in the early stages and the symptoms are "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 694,
+    "w": 1180,
+    "h": 48,
+    "text": "and 390 women die from the disease. According to current Swiss figures, the 5-ye"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 742,
+    "w": 1180,
+    "h": 48,
+    "text": ". Genetic risk factors include mutations in the BRCA1 or BRCA2 genes (21% of pat"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article.title-t-space-md > div.default-content-wrapper > p",
+    "x": 130,
+    "y": 790,
+    "w": 1180,
+    "h": 48,
+    "text": "In addition, a high number of ovulations over the course of life (early first pe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 878,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_14c97ff7fb1097bd761af7408a59b16d87"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#mortality",
+    "x": 270,
+    "y": 1058,
+    "w": 107,
+    "h": 34,
+    "level": 4,
+    "text": "mortality"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 154,
+    "y": 1108,
+    "w": 339,
+    "h": 72,
+    "text": "Worldwide, there were more than 200,000 deaths from ovarian cancer in 2022"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 527,
+    "y": 878,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_1db156574f88437f7c78e3964c1c3aea8f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#switzerland",
+    "x": 650,
+    "y": 1058,
+    "w": 140,
+    "h": 34,
+    "level": 4,
+    "text": "switzerland"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 551,
+    "y": 1108,
+    "w": 339,
+    "h": 72,
+    "text": "Ovarian cancer is the sixth most common cause of death due to cancer in women in"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 923,
+    "y": 878,
+    "w": 387,
+    "h": 156,
+    "text": "",
+    "file": "media_14f1b8186721bd1e990982ee1278fc5808"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-title > h4#poor-prognosis",
+    "x": 1028,
+    "y": 1058,
+    "w": 177,
+    "h": 34,
+    "level": 4,
+    "text": "poor prognosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div.card-description > p",
+    "x": 947,
+    "y": 1108,
+    "w": 339,
+    "h": 48,
+    "text": "Over 75% of affected women are only diagnosed at an advanced stage"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 1284,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "media_1adda131c32dd5d12381de8e30fa9b2041"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#symptoms",
+    "x": 130,
+    "y": 1284,
+    "w": 126,
+    "h": 34,
+    "level": 4,
+    "text": "symptoms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1334,
+    "w": 575,
+    "h": 48,
+    "text": "Ovarian cancer is often only diagnosed at an advanced stage because there are no"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 1382,
+    "w": 575,
+    "h": 24,
+    "text": "Possible symptoms include:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1410,
+    "w": 555,
+    "h": 24,
+    "text": "Pain in the abdomen or pelvic area (39.5%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1434,
+    "w": 555,
+    "h": 24,
+    "text": "Increase in abdominal girth (39.2%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1458,
+    "w": 555,
+    "h": 24,
+    "text": "Change in bowel activity (20.0%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1482,
+    "w": 555,
+    "h": 24,
+    "text": "Loss of appetite/feeling of fullness (14.6%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1506,
+    "w": 555,
+    "h": 24,
+    "text": "Weight loss (11.7%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1530,
+    "w": 555,
+    "h": 24,
+    "text": "Cell mass that the woman can feel (7.8%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1554,
+    "w": 555,
+    "h": 24,
+    "text": "Respiratory symptoms (7.7%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1578,
+    "w": 555,
+    "h": 24,
+    "text": "Vaginal bleeding (7.7%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1602,
+    "w": 555,
+    "h": 24,
+    "text": "Micturition frequency (6.8%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 1626,
+    "w": 555,
+    "h": 24,
+    "text": "Nausea (5.9%)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.image-right > div.media-text-row-text > p",
+    "x": 130,
+    "y": 1662,
+    "w": 1180,
+    "h": 24,
+    "text": "There is no effective screening test, so the most important prospect for early d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 130,
+    "y": 1746,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "media_1fcac40429546df37976ac1f19bb7880dd"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#diagnosis",
+    "x": 735,
+    "y": 1746,
+    "w": 119,
+    "h": 34,
+    "level": 4,
+    "text": "diagnosis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 1796,
+    "w": 575,
+    "h": 48,
+    "text": "If an ovarian mass is suspected, a gynaecological examination and transvaginal u"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 1844,
+    "w": 575,
+    "h": 72,
+    "text": "Reversible functional cysts often occur during premenopause. Surgical exploratio"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 735,
+    "y": 1916,
+    "w": 575,
+    "h": 96,
+    "text": "Further diagnostics include imaging procedures, usually computed tomography, to "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.space > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2027,
+    "w": 1180,
+    "h": 24,
+    "text": "At diagnosis, a test for BRCA mutations is recommended regardless of the stage."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row.space > div.media-text-row-text > p",
+    "x": 130,
+    "y": 2051,
+    "w": 1180,
+    "h": 72,
+    "text": "The stage of ovarian cancer determines treatment and is also the most important "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-desktop > picture > img",
+    "x": 735,
+    "y": 2183,
+    "w": 575,
+    "h": 281,
+    "text": "",
+    "file": "media_19ffc293790c67cfbbdb7dffd1e50099bc"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-title > h4#treatment",
+    "x": 130,
+    "y": 2183,
+    "w": 121,
+    "h": 34,
+    "level": 4,
+    "text": "treatment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2233,
+    "w": 575,
+    "h": 96,
+    "text": "The treatment of ovarian cancer usually consists of surgery, possibly followed b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-content > div.media-text-row-body > p",
+    "x": 130,
+    "y": 2329,
+    "w": 575,
+    "h": 24,
+    "text": "Maintenance therapy may include the following:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2357,
+    "w": 555,
+    "h": 24,
+    "text": "Anti-angiogenesis inhibitors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-text-row-body > ul > li",
+    "x": 150,
+    "y": 2381,
+    "w": 555,
+    "h": 24,
+    "text": "Poly (ADP)-ribose polymerase (PARP) inhibitors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-item-first > p > strong",
+    "x": 130,
+    "y": 2505,
+    "w": 70,
+    "h": 15,
+    "text": "References:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2543,
+    "w": 1160,
+    "h": 20,
+    "text": "Ovarian Cancer, last revised in 2024. Available online at: . Last accessed on: 0"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 473,
+    "y": 2545,
+    "w": 369,
+    "h": 15,
+    "text": "https://www.mdanderson.org/cancer-types/ovarian-cancer.html",
+    "href": "/cancer-types/ovarian-cancer.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2563,
+    "w": 1160,
+    "h": 20,
+    "text": "Doubeni CA, et al. Diagnosis and Management of Ovarian Cancer. Am Farn Physician"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2583,
+    "w": 1160,
+    "h": 20,
+    "text": "Gajjar K, et al. Symptoms and risk factors of ovarian cancer: a survey in primar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2603,
+    "w": 1160,
+    "h": 40,
+    "text": "Cancer in Switzerland: key figures; Swiss Cancer League, last revised in Novembe"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 150,
+    "y": 2605,
+    "w": 936,
+    "h": 35,
+    "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee",
+    "href": "/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/sheets/zahlen-krebs-in-der-schweiz.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2643,
+    "w": 1160,
+    "h": 20,
+    "text": "Harter P, et al. Prevalence of deleterious germline variants in risk genes inclu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2663,
+    "w": 1160,
+    "h": 40,
+    "text": "Swiss Cancer Report 2021, Federal Office of Public Health, published on 14/10/20"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 915,
+    "y": 2665,
+    "w": 266,
+    "h": 15,
+    "text": "https://www.bfs.admin.ch/asset/de/19305696",
+    "href": "/asset/de/19305696"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2703,
+    "w": 1160,
+    "h": 20,
+    "text": "Bray F, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence an"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2723,
+    "w": 1160,
+    "h": 40,
+    "text": "Dilley J, et al. Ovarian cancer symptoms, routes to diagnosis and survival - Pop"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2763,
+    "w": 1160,
+    "h": 20,
+    "text": "NCCN Guidelines for Patients, last revised in 2025. Available online at: . Last "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol > li > a",
+    "x": 553,
+    "y": 2765,
+    "w": 430,
+    "h": 15,
+    "text": "https://www.nccn.org/patients/guidelines/content/pdf/ovarian-patient.pdf",
+    "href": "/patients/guidelines/content/PDF/ovarian-patient.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.references-item.references-list > ol > li",
+    "x": 150,
+    "y": 2783,
+    "w": 1160,
+    "h": 20,
+    "text": "O'Shea AS. Clinical Staging of Ovarian Cancer. Methods Mol Biol. 2022;2424:3-10."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.title-center.section > div.default-content-wrapper > h3#useful-product-information",
+    "x": 130,
+    "y": 2871,
+    "w": 1180,
+    "h": 40,
+    "level": 3,
+    "text": "useful product information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-content > div.cta-band-description > p",
+    "x": 130,
+    "y": 2951,
+    "w": 575,
+    "h": 72,
+    "text": "We apply our broad expertise in the areas of research and development throughout"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band-action > p.button-wrapper > a.button.primary",
+    "x": 130,
+    "y": 3039,
+    "w": 140,
+    "h": 42,
+    "text": "discover now",
+    "href": "/en/startseite/produkte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.approval-code.block > div.approval-code-text > p",
+    "x": 1057,
+    "y": 3421,
+    "w": 253,
+    "h": 24,
+    "text": "CH-12868 Revision date 06/2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > a",
+    "x": 130,
+    "y": 3162,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "href": "/en/startseite"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 130,
+    "y": 3162,
+    "w": 165,
+    "h": 40,
+    "text": "connessiallasalute.it",
+    "file": "media_14df11cf47f351dc533eefcfc50bf73e61"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-col.footer-brand > div.footer-text > p",
+    "x": 130,
+    "y": 3220,
+    "w": 300,
+    "h": 48,
+    "text": "This website is intended for healthcare professionals in Switzerland only."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3164,
+    "w": 102,
+    "h": 20,
+    "text": "cookie policy",
+    "href": "/b50c8635-en-gb.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3212,
+    "w": 60,
+    "h": 20,
+    "text": "contact",
+    "href": "/en/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3260,
+    "w": 107,
+    "h": 20,
+    "text": "privacy notice",
+    "href": "/europe/switzerland/ch-en/privacy-notices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 571,
+    "y": 3308,
+    "w": 98,
+    "h": 20,
+    "text": "terms of use",
+    "href": "/en/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3164,
+    "w": 144,
+    "h": 20,
+    "text": "report side effects",
+    "href": "/content/astrazeneca-champion/global/en/amp-form.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3212,
+    "w": 184,
+    "h": 20,
+    "text": "report quality complaint",
+    "href": "Swiss-QA@astrazeneca.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-text > p > a",
+    "x": 1011,
+    "y": 3260,
+    "w": 132,
+    "h": 20,
+    "text": "medical enquiries",
+    "href": "medinfo.ch@astrazeneca.com"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 116,
+    "controls": 29,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 8,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 45,
+    "textHidden": 0,
+    "image": 7,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"ovarian cancer\" (y 209) has no origin heading",
+   "text": "ovarian cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"current information about ovarian cancer\" (y 404) has no origin heading",
+   "text": "current information about ovarian cancer"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"useful product information\" (y 2871) has no origin heading",
+   "text": "useful product information"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"home\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "home"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"therapy areas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "therapy areas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"oncology\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "oncology"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"like\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "like"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"share\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "share"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"save\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "save"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.mdanderson.org/cancer-types/ovarian-cancer.html\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.mdanderson.org/cancer-types/ovarian-cancer.html"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.krebsliga.ch/ueber-krebs/zahlen-fakten/-dl-/fileadmin/downloads/shee"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.bfs.admin.ch/asset/de/19305696\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.bfs.admin.ch/asset/de/19305696"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.nccn.org/patients/guidelines/content/pdf/ovarian-patient.pdf\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "https://www.nccn.org/patients/guidelines/content/pdf/ovarian-patient.pdf"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"discover now\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "discover now"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 45 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 45,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 7 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 7,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 11,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 16,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 201,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 325,
+    "y": 91,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 419,
+    "y": 91,
+    "w": 97,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 386,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 401,
+    "w": 860,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 504,
+    "w": 1127,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 528,
+    "w": 445,
+    "h": 20
+   },
+   {
+    "x": 575,
+    "y": 527,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 552,
+    "w": 1167,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 576,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 456,
+    "y": 575,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 600,
+    "w": 481,
+    "h": 20
+   },
+   {
+    "x": 611,
+    "y": 600,
+    "w": 539,
+    "h": 20
+   },
+   {
+    "x": 1151,
+    "y": 599,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1157,
+    "y": 600,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 624,
+    "w": 898,
+    "h": 20
+   },
+   {
+    "x": 1028,
+    "y": 623,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 648,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 683,
+    "y": 648,
+    "w": 616,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 672,
+    "w": 345,
+    "h": 20
+   },
+   {
+    "x": 475,
+    "y": 671,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 696,
+    "w": 572,
+    "h": 20
+   },
+   {
+    "x": 702,
+    "y": 696,
+    "w": 588,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 720,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 335,
+    "y": 719,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 744,
+    "w": 868,
+    "h": 20
+   },
+   {
+    "x": 998,
+    "y": 744,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 1003,
+    "y": 743,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1009,
+    "y": 744,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 768,
+    "w": 361,
+    "h": 20
+   },
+   {
+    "x": 491,
+    "y": 767,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 792,
+    "w": 1144,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 816,
+    "w": 593,
+    "h": 20
+   },
+   {
+    "x": 723,
+    "y": 815,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 270,
+    "y": 1059,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 198,
+    "y": 1110,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 177,
+    "y": 1134,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 301,
+    "y": 1158,
+    "w": 39,
+    "h": 20
+   },
+   {
+    "x": 340,
+    "y": 1158,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 650,
+    "y": 1059,
+    "w": 140,
+    "h": 32
+   },
+   {
+    "x": 564,
+    "y": 1110,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 562,
+    "y": 1134,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 672,
+    "y": 1158,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 761,
+    "y": 1158,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1028,
+    "y": 1059,
+    "w": 177,
+    "h": 32
+   },
+   {
+    "x": 975,
+    "y": 1110,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 990,
+    "y": 1134,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 1237,
+    "y": 1134,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1285,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1336,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1360,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 420,
+    "y": 1360,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1384,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 340,
+    "y": 1384,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1412,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1436,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1460,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1484,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1508,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1532,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1556,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1580,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1604,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1628,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1664,
+    "w": 1007,
+    "h": 20
+   },
+   {
+    "x": 1137,
+    "y": 1664,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1763,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 1814,
+    "w": 501,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1838,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 1029,
+    "y": 1838,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1862,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1886,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1910,
+    "w": 352,
+    "h": 20
+   },
+   {
+    "x": 1087,
+    "y": 1910,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1934,
+    "w": 502,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1958,
+    "w": 573,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1982,
+    "w": 524,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 2006,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 813,
+    "y": 2006,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2061,
+    "w": 611,
+    "h": 20
+   },
+   {
+    "x": 741,
+    "y": 2061,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2085,
+    "w": 751,
+    "h": 20
+   },
+   {
+    "x": 881,
+    "y": 2085,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 892,
+    "y": 2085,
+    "w": 390,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2109,
+    "w": 1103,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2133,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 200,
+    "y": 2133,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2216,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2267,
+    "w": 520,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2291,
+    "w": 471,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 2291,
+    "w": 9,
+    "h": 12
+   },
+   {
+    "x": 610,
+    "y": 2291,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2315,
+    "w": 520,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2339,
+    "w": 474,
+    "h": 20
+   },
+   {
+    "x": 604,
+    "y": 2339,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2363,
+    "w": 361,
+    "h": 20
+   },
+   {
+    "x": 491,
+    "y": 2363,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2391,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2415,
+    "w": 358,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2537,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2577,
+    "w": 323,
+    "h": 15
+   },
+   {
+    "x": 473,
+    "y": 2577,
+    "w": 369,
+    "h": 15
+   },
+   {
+    "x": 842,
+    "y": 2577,
+    "w": 186,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2597,
+    "w": 640,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2617,
+    "w": 722,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2637,
+    "w": 623,
+    "h": 15
+   },
+   {
+    "x": 773,
+    "y": 2637,
+    "w": 313,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2657,
+    "w": 377,
+    "h": 15
+   },
+   {
+    "x": 527,
+    "y": 2657,
+    "w": 182,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2677,
+    "w": 1011,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2697,
+    "w": 765,
+    "h": 15
+   },
+   {
+    "x": 915,
+    "y": 2697,
+    "w": 266,
+    "h": 15
+   },
+   {
+    "x": 1181,
+    "y": 2697,
+    "w": 110,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2717,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2737,
+    "w": 948,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2757,
+    "w": 1147,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2777,
+    "w": 192,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2797,
+    "w": 403,
+    "h": 15
+   },
+   {
+    "x": 553,
+    "y": 2797,
+    "w": 430,
+    "h": 15
+   },
+   {
+    "x": 983,
+    "y": 2797,
+    "w": 165,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2817,
+    "w": 470,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2885,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 2969,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2993,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3017,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 3066,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1057,
+    "y": 3439,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3237,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3261,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3180,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3228,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3276,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3324,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3180,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3228,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3276,
+    "w": 132,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 1213,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1240,
+    "y": 8,
+    "w": 14,
+    "h": 13
+   },
+   {
+    "x": 1267,
+    "y": 8,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 1293,
+    "y": 8,
+    "w": 10,
+    "h": 13
+   },
+   {
+    "x": 559,
+    "y": 48,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 701,
+    "y": 48,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 868,
+    "y": 48,
+    "w": 68,
+    "h": 17
+   },
+   {
+    "x": 1261,
+    "y": 50,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 91,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 196,
+    "y": 91,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 315,
+    "y": 91,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 405,
+    "y": 91,
+    "w": 97,
+    "h": 17
+   },
+   {
+    "x": 130,
+    "y": 205,
+    "w": 386,
+    "h": 67
+   },
+   {
+    "x": 130,
+    "y": 401,
+    "w": 860,
+    "h": 56
+   },
+   {
+    "x": 130,
+    "y": 504,
+    "w": 1127,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 528,
+    "w": 445,
+    "h": 20
+   },
+   {
+    "x": 575,
+    "y": 527,
+    "w": 5,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 552,
+    "w": 1167,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 576,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 456,
+    "y": 575,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 600,
+    "w": 481,
+    "h": 20
+   },
+   {
+    "x": 611,
+    "y": 600,
+    "w": 539,
+    "h": 20
+   },
+   {
+    "x": 1151,
+    "y": 599,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1157,
+    "y": 600,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 624,
+    "w": 898,
+    "h": 20
+   },
+   {
+    "x": 1028,
+    "y": 623,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 648,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 683,
+    "y": 648,
+    "w": 616,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 672,
+    "w": 345,
+    "h": 20
+   },
+   {
+    "x": 475,
+    "y": 671,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 696,
+    "w": 572,
+    "h": 20
+   },
+   {
+    "x": 702,
+    "y": 696,
+    "w": 588,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 720,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 335,
+    "y": 719,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 744,
+    "w": 868,
+    "h": 20
+   },
+   {
+    "x": 998,
+    "y": 744,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 1003,
+    "y": 743,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1009,
+    "y": 744,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 768,
+    "w": 361,
+    "h": 20
+   },
+   {
+    "x": 491,
+    "y": 767,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 792,
+    "w": 1144,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 816,
+    "w": 593,
+    "h": 20
+   },
+   {
+    "x": 723,
+    "y": 815,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 270,
+    "y": 1059,
+    "w": 107,
+    "h": 32
+   },
+   {
+    "x": 198,
+    "y": 1110,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 177,
+    "y": 1134,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 301,
+    "y": 1158,
+    "w": 39,
+    "h": 20
+   },
+   {
+    "x": 340,
+    "y": 1158,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 650,
+    "y": 1059,
+    "w": 140,
+    "h": 32
+   },
+   {
+    "x": 564,
+    "y": 1110,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 562,
+    "y": 1134,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 672,
+    "y": 1158,
+    "w": 89,
+    "h": 20
+   },
+   {
+    "x": 761,
+    "y": 1158,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 1028,
+    "y": 1059,
+    "w": 177,
+    "h": 32
+   },
+   {
+    "x": 975,
+    "y": 1110,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 990,
+    "y": 1134,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 1237,
+    "y": 1134,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1285,
+    "w": 126,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 1336,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1360,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 420,
+    "y": 1360,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 1384,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 340,
+    "y": 1384,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 1412,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1436,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1460,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1484,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1508,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1532,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1556,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1580,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1604,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 1628,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 1664,
+    "w": 1007,
+    "h": 20
+   },
+   {
+    "x": 1137,
+    "y": 1664,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1747,
+    "w": 119,
+    "h": 32
+   },
+   {
+    "x": 735,
+    "y": 1798,
+    "w": 501,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1822,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 1029,
+    "y": 1822,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1846,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1870,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1894,
+    "w": 352,
+    "h": 20
+   },
+   {
+    "x": 1087,
+    "y": 1894,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 735,
+    "y": 1918,
+    "w": 502,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1942,
+    "w": 573,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1966,
+    "w": 524,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1990,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 813,
+    "y": 1990,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2029,
+    "w": 611,
+    "h": 20
+   },
+   {
+    "x": 741,
+    "y": 2029,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2053,
+    "w": 751,
+    "h": 20
+   },
+   {
+    "x": 881,
+    "y": 2053,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 892,
+    "y": 2053,
+    "w": 390,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2077,
+    "w": 1103,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2101,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 200,
+    "y": 2101,
+    "w": 11,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2184,
+    "w": 121,
+    "h": 32
+   },
+   {
+    "x": 130,
+    "y": 2235,
+    "w": 520,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2259,
+    "w": 471,
+    "h": 20
+   },
+   {
+    "x": 601,
+    "y": 2259,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 607,
+    "y": 2259,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2283,
+    "w": 520,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2307,
+    "w": 474,
+    "h": 20
+   },
+   {
+    "x": 604,
+    "y": 2307,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 130,
+    "y": 2331,
+    "w": 361,
+    "h": 20
+   },
+   {
+    "x": 491,
+    "y": 2331,
+    "w": 6,
+    "h": 12
+   },
+   {
+    "x": 150,
+    "y": 2359,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 150,
+    "y": 2383,
+    "w": 358,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2505,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2545,
+    "w": 323,
+    "h": 15
+   },
+   {
+    "x": 473,
+    "y": 2545,
+    "w": 369,
+    "h": 15
+   },
+   {
+    "x": 842,
+    "y": 2545,
+    "w": 186,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2565,
+    "w": 640,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2585,
+    "w": 722,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2605,
+    "w": 623,
+    "h": 15
+   },
+   {
+    "x": 773,
+    "y": 2605,
+    "w": 313,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2625,
+    "w": 377,
+    "h": 15
+   },
+   {
+    "x": 527,
+    "y": 2625,
+    "w": 182,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2645,
+    "w": 1011,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2665,
+    "w": 765,
+    "h": 15
+   },
+   {
+    "x": 915,
+    "y": 2665,
+    "w": 266,
+    "h": 15
+   },
+   {
+    "x": 1181,
+    "y": 2665,
+    "w": 110,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2685,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2705,
+    "w": 948,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2725,
+    "w": 1147,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2745,
+    "w": 192,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2765,
+    "w": 403,
+    "h": 15
+   },
+   {
+    "x": 553,
+    "y": 2765,
+    "w": 430,
+    "h": 15
+   },
+   {
+    "x": 983,
+    "y": 2765,
+    "w": 165,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 2785,
+    "w": 470,
+    "h": 15
+   },
+   {
+    "x": 130,
+    "y": 2869,
+    "w": 439,
+    "h": 43
+   },
+   {
+    "x": 130,
+    "y": 2953,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 2977,
+    "w": 559,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3001,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 147,
+    "y": 3050,
+    "w": 106,
+    "h": 20
+   },
+   {
+    "x": 1057,
+    "y": 3423,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3222,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 130,
+    "y": 3246,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3164,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3212,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3260,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 571,
+    "y": 3308,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3164,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3212,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 1011,
+    "y": 3260,
+    "w": 132,
+    "h": 20
+   }
+  ]
+ }
+}

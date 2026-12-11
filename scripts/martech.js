@@ -11,6 +11,21 @@ const CONFIG = {
     event: null,
   },
   routes: [],
+  aemMartech: {
+    module: '../plugins/martech/src/index.js',
+    webSdk: {
+      clickCollectionEnabled: false,
+      orgId: '5A4521B65E37CAFC0A495FA6@AdobeOrg',
+      datastreamId: '1805ccec-b53d-4fb2-afd4-84c3d1d6a0de',
+      defaultConsent: 'in',
+    },
+    options: {
+      alloyInstanceName: 'alloy',
+      launchUrls: [],
+      personalization: false,
+    },
+    category: null,
+  },
 };
 
 const params = new URLSearchParams(window.location.search);
@@ -62,12 +77,31 @@ export function hasConsent() {
   return on;
 }
 
-export function loadConsent() {
-  if (!on || !CONFIG.cmp?.enabled) return;
-  load(CONFIG.cmp.src, CONFIG.cmp.attrs);
+let webSdk = null;
+
+async function startWebSdk() {
+  const martech = await import(CONFIG.aemMartech.module);
+  await martech.initMartech(CONFIG.aemMartech.webSdk, CONFIG.aemMartech.options);
+  await martech.martechEager();
+  return martech;
 }
 
-export function loadAnalytics() {}
+export function loadConsent() {
+  if (!on) return;
+  if (CONFIG.cmp?.enabled) load(CONFIG.cmp.src, CONFIG.cmp.attrs);
+  webSdk = startWebSdk();
+}
+
+let analytics = null;
+
+export function loadAnalytics() {
+  analytics = analytics || webSdk?.then(async (martech) => {
+    if (CONFIG.aemMartech.category) whenGranted(CONFIG.aemMartech.category, () => martech.updateUserConsent({ collect: true }));
+    await martech.martechLazy();
+    return martech;
+  }) || null;
+  return analytics;
+}
 
 export function loadTags() {
   if (!on) return;
@@ -78,4 +112,5 @@ export function loadTags() {
     }
     load(src);
   }));
+  loadAnalytics()?.then((martech) => martech.martechDelayed());
 }

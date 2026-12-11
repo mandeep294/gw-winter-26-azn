@@ -162,6 +162,7 @@ export function decorateMain(main) {
  */
 async function loadEager(doc) {
   import('./martech.js').then((m) => m.loadConsent());
+  import('./analytics-config.js').then(({ default: c }) => import('./analytics-events.js').then((m) => m.default(c)));
   // a page in another locale (e.g. German chrome) names it in its Language metadata
   document.documentElement.lang = getMetadata('language') || 'en';
   decorateTemplateAndTheme();
@@ -197,6 +198,7 @@ async function loadLazy(doc) {
   if (hash && element) element.scrollIntoView();
 
   loadFooter(doc.querySelector('body > footer'));
+  import('./martech.js').then((m) => m.loadAnalytics());
 
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
   loadFonts();
